@@ -28,7 +28,7 @@ class BiomarkerState(TypedDict):
 
     # Final processing status
     status: str
-
+    confidence_threshold: float
 
 # -----------------------------------------
 # Stage 1: QC and Rewrite Node
@@ -135,7 +135,7 @@ def evidence_validation_node(state: BiomarkerState) -> dict:
                     f"{item['field']}: {item['judgment']}"
                 )
 
-            if item["confidence"] < 0.8:
+            if item["confidence"] < state.get("confidence_threshold", 0.8):
                 review_reasons.append(
                     f"{item['field']}: low confidence "
                     f"({item['confidence']:.2f})"
@@ -246,12 +246,19 @@ def build_graph(checkpointer=None):
 
 # Persistent Checkpointing
 
-def build_persistent_graph():
+def build_persistent_graph(checkpoint_file=None):
 
-    checkpoint_dir = Path("recuration_pipeline/checkpoints")
-    checkpoint_dir.mkdir(parents=True, exist_ok=True)
+    if checkpoint_file is None:
+        checkpoint_file = Path(
+            "recuration_pipeline/checkpoints/week8_checkpoints.sqlite"
+        )
 
-    db_path = checkpoint_dir / "week8_checkpoints.sqlite"
+    db_path = Path(checkpoint_file)
+
+    db_path.parent.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
     connection = sqlite3.connect(
         str(db_path),

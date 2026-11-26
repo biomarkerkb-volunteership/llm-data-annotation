@@ -1,8 +1,8 @@
 import re
 import pandas as pd
 
-from record_loader import load_records
-from vocab_loader import load_vocabulary
+from recuration_pipeline.record_loader import load_records
+from recuration_pipeline.vocab_loader import load_vocabulary
 
 
 # -------------------------------------------------
