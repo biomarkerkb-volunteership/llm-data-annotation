@@ -1,0 +1,134 @@
+{
+  "record": {
+    "biomarker_id": "BD0259-1",
+    "biomarker_index": "2",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRCA1",
+    "assessed_biomarker_entity_id": "NCBI:672",
+    "assessed_entity_type": "gene",
+    "condition": "ovarian cancer",
+    "condition_id": "DOID:2394",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:21862407",
+    "evidence": "In a study of 63 patients with ovarian cancer, 17 patients had BRCA1 or BRCA2 mutations and 46 patients had no BRCA mutations. Of the BRCA-positive patients, 7/17(41%; 95%CI 22-64) showed objective response to olaparib whereas only 11/46 BRCA-negative patients (24%; 95%CI 14-38) showed objective response to olaparib.",
+    "biomarker": "presence of mutation in BRCA1",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::presence:of:mutation:in sequence variation in gene BRCA1/NCBI:672",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0259-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 2,
+      "biomarker_id": "BD0259-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "mod_type_vocab is 'sequence variation' and the biomarker is 'presence of mutation in BRCA1', so aspect_type should be 'sequence variation' rather than 'not_specified'."
+    }
+  ],
+  "paper": {
+    "pmid": "21862407",
+    "pmcid": null,
+    "title": "Olaparib in patients with recurrent high-grade serous or poorly differentiated ovarian carcinoma or triple-negative breast cancer: a phase 2, multicentre, open-label, non-randomised study.",
+    "abstract": "Olaparib (AZD2281) is a small-molecule, potent oral poly(ADP-ribose) polymerase (PARP) inhibitor. We aimed to assess the safety and tolerability of this drug in patients without BRCA1 or BRCA2 mutations with advanced triple-negative breast cancer or high-grade serous and/or undifferentiated ovarian cancer.\nIn this phase 2, multicentre, open-label, non-randomised study, women with advanced high-grade serous and/or undifferentiated ovarian carcinoma or triple-negative breast cancer were enrolled and received olaparib 400 mg twice a day. Patients were stratified according to whether they had a BRCA1 or BRCA2 mutation or not. The primary endpoint was objective response rate by Response Evaluation Criteria In Solid Tumors (RECIST). All patients who received treatment were included in the analysis of toxic effects, and patients who had measurable lesions at baseline were included in the primary efficacy analysis. This trial is registered at ClinicalTrials.gov, number NCT00679783.\n91 patients were enrolled (65 with ovarian cancer and 26 breast cancer) and 90 were treated between July 8, 2008, and Sept 24, 2009. In the ovarian cancer cohorts, 64 patients received treatment. 63 patients had target lesions and therefore were evaluable for objective response as per RECIST. In these patients, confirmed objective responses were seen in seven (41%; 95% CI 22-64) of 17 patients with BRCA1 or BRCA2 mutations and 11 (24%; 14-38) of 46 without mutations. No confirmed objective responses were reported in patients with breast cancer. The most common adverse events were fatigue (45 [70%] of patients with ovarian cancer, 13 [50%] of patients with breast cancer), nausea (42 [66%] and 16 [62%]), vomiting (25 [39%] and nine [35%]), and decreased appetite (23 [36%] and seven [27%]).\nOur study suggests that olaparib is a promising treatment for women with ovarian cancer and further assessment of the drug in clinical trials is needed.\nAstraZeneca.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "BRCA1 or BRCA2",
+      "supporting_sentence": "In these patients, confirmed objective responses were seen in seven (41%; 95% CI 22-64) of 17 patients with BRCA1 or BRCA2 mutations and 11 (24%; 14-38) of 46 without mutations.",
+      "confidence": 0.65,
+      "reason": "The paper reports results pooled for patients with BRCA1 or BRCA2 mutations together. It does not provide results for BRCA1 alone, so the record's claim that the assessed biomarker entity is BRCA1 (alone) is not fully supported. A correct rewrite reflecting the paper is 'BRCA1 or BRCA2'."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Patients were stratified according to whether they had a BRCA1 or BRCA2 mutation or not.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly describes stratification by BRCA1/BRCA2 mutation status, supporting that the assessed entity type is a gene (mutation status)."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this phase 2, multicentre, open-label, non-randomised study, women with advanced high-grade serous and/or undifferentiated ovarian carcinoma or triple-negative breast cancer were enrolled and received olaparib 400 mg twice a day.",
+      "confidence": 0.9,
+      "reason": "The study population explicitly includes advanced high-grade serous and/or undifferentiated ovarian carcinoma, which supports the condition 'ovarian cancer' in the record."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "In these patients, confirmed objective responses were seen in seven (41%; 95% CI 22-64) of 17 patients with BRCA1 or BRCA2 mutations and 11 (24%; 14-38) of 46 without mutations.",
+      "confidence": 0.85,
+      "reason": "The paper reports differential objective response to olaparib by mutation status (a predictive association for treatment response). It does not present evidence that mutation status is prognostic of disease outcome independent of treatment or that it is a 'risk' biomarker. Therefore 'prognostic;risk' is not supported; 'predictive' better reflects the study's findings."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of mutation in BRCA1 or BRCA2",
+      "supporting_sentence": "In these patients, confirmed objective responses were seen in seven (41%; 95% CI 22-64) of 17 patients with BRCA1 or BRCA2 mutations and 11 (24%; 14-38) of 46 without mutations.",
+      "confidence": 0.65,
+      "reason": "The paper evaluates presence of BRCA1 or BRCA2 mutations combined. The record states 'presence of mutation in BRCA1' (BRCA1 only), which is not specifically supported because results are reported for BRCA1 or BRCA2 together, not BRCA1 alone."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Patients were stratified according to whether they had a BRCA1 or BRCA2 mutation or not.",
+      "confidence": 0.9,
+      "reason": "The study compares patients with versus without BRCA mutations (presence versus absence). The controlled-vocabulary term 'presence of' correctly represents the tested change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "Patients were stratified according to whether they had a BRCA1 or BRCA2 mutation or not.",
+      "confidence": 0.7,
+      "reason": "The record lists 'not_specified', which is not one of the allowed controlled vocabulary values (level, expression, sequence variation, modification). The paper describes mutation status, which corresponds to the allowed term 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "63 patients had target lesions and therefore were evaluable for objective response as per RECIST. In these patients, confirmed objective responses were seen in seven (41%; 95% CI 22-64) of 17 patients with BRCA1 or BRCA2 mutations and 11 (24%; 14-38) of 46 without mutations.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly reports the sample of 63 evaluable ovarian cancer patients and the counts and percentages (7/17 = 41% [95% CI 22-64] and 11/46 = 24% [95% CI 14-38]) for objective response by BRCA mutation status, matching the record's numerical claims."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "assessed_biomarker_entity: low confidence (0.65)",
+    "best_biomarker_role: unsupported",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.65)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.70)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

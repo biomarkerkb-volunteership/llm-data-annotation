@@ -160,6 +160,26 @@ Weeks 4 through 10 are my plan, not a commitment. PubMed retrieval in particular
 tends to take longer than it looks because of the records that do not resolve
 cleanly, so if something slips, it slips there and weeks 9 and 10 get shorter.
 
+## Running the Recuration Pipeline
+
+Activate the virtual environment, install the required dependencies and set the `OPENAI_API_KEY` environment variable.
+
+Run from the repository root:
+
+```bash
+python -m recuration_pipeline.run_pipeline --config recuration_pipeline/configs/top50.json --limit 2
+
+python -m recuration_pipeline.run_pipeline --config recuration_pipeline/configs/edrn.json --limit 5
+```
+
+Remove `--limit` to process the entire dataset.
+
+To add a new dataset, copy an existing configuration from `recuration_pipeline/configs/` and update the input file, delimiter, column mapping, output directory, checkpoint path and thread prefix.
+
+The workflow was tested on the Top 50 and EDRN datasets. QC checks identified 60 issues across 96 Top 50 rows and 624 issues across 312 EDRN rows.
+
+End-to-end processing was tested on selected rows. A modified five-row EDRN sample was also successfully processed using CSV format and renamed columns without changing the Python implementation.
+
 ## Links
 
 - Data: https://data.biomarkerkb.org/

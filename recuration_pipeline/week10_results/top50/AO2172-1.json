@@ -1,0 +1,132 @@
+{
+  "record": {
+    "biomarker_id": "AO2172-1",
+    "biomarker_index": "1",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "TP53",
+    "assessed_biomarker_entity_id": "dbSNP:rs78378222",
+    "assessed_entity_type": "gene",
+    "condition": "basal cell carcinoma",
+    "condition_id": "DOID:2513",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:23742673",
+    "evidence": "",
+    "biomarker": "presence of rs78378222 mutation in TP53",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of dbSNP:rs78378222 sequence variation in gene TP53/NCBI:7157",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AO2172-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 1,
+      "biomarker_id": "AO2172-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "The biomarker and mod_type_vocab indicate a specific sequence variation (rs78378222) in TP53, so aspect_type should be 'sequence variation' rather than 'not_specified'."
+    }
+  ],
+  "paper": {
+    "pmid": "23742673",
+    "pmcid": "PMC3729608",
+    "title": "Association between a rare novel TP53 variant (rs78378222) and melanoma, squamous cell carcinoma of head and neck and lung cancer susceptibility in non-Hispanic Whites.",
+    "abstract": "Recently, several studies have investigated the association between a newly reported rare functional single nucleotide polymorphism (SNP) in TP53 (rs78378222) and cancer risk, but generated inconsistent findings. The present study further investigated this association with risk of melanoma, squamous cell carcinoma of head and neck (SCCHN) and lung cancer. Using volunteers of non-Hispanic Whites recruited for three large case-control studies, we genotyped the TP53 rs78378222 SNP in 1329 patients with melanoma, 1096 with SCCHN, 1013 with lung cancer and 3000 cancer-free controls. Overall, we did not observe any variant homozygotes in this study population, nor significant associations between the TP53 rs78378222AC genotype or C allele and risk for melanoma (P = 0.680 and 0.682 respectively) and lung cancer (P = 0.379 and 0.382 respectively), but a protection against SCCHN (P = 0.008 and 0.008 respectively), compared with the AA genotype or A allele. An additional meta-analysis including 19,423 cancer patients and 54,050 controls did not support such a risk association either. Our studies did not provide statistical evidence of an association between this rare TP53 variant and increased risk of melanoma, nor of lung cancer, but a possible protection against SCCHN.",
+    "full_text": "Rare variants are more likely to have a functional impact and tend to have a greater effect size than do common variants 1, 2. Thus, rare variants are likely to be a crucial genetic factor for human diseases, including cancer, and collectively they may contribute to a significant proportion of inherited susceptibility to cancer 3, 4. The TP53 rs78378222, located in the 3′-untranslated region, is a newly identified rare SNP that is reportedly associated with risk of several cancers recently 5–7. This rare variant is within the sole polyadenylation signal of TP53, with an A-to-C change in the sequence AATAAA to AATACA. This A-to-C sequence change may result in impairing proper termination and polyadenylation of the TP53 transcript and thus may alter cancer risk 6.\n\nThe first comprehensive and multi-institutional study identified a significant association between the TP53 rare rs78378222C allele and risk of prostate cancer, glioma and colorectal adenoma in Caucasian populations but not with risk of colorectal cancer, breast cancer and melanoma in the same study populations 6. Subsequently, another two studies have reported that this variant allele is associated with significantly increased risk of oesophageal cancer in a Chinese population 7 and glioma in Caucasians 5. In the present study, we tested the hypothesis that the TP53 rare rs78378222 SNP is associated with risk of aerodigestive tract cancers of the head and neck and lung, which share similar risk factors with oesophageal cancer, such as smoking, in our ongoing case–control studies of non-Hispanic Whites. In addition, we also tested the same hypothesis in our ongoing melanoma case–control study as well.\n\nDetails of the recruitment of cases and controls have been reported elsewhere 8–10. Briefly, the non-Hispanic White volunteers with histologically diagnosed melanoma (n = 1329) as well as SCCHN (n = 1096) and lung cancer (n = 1013), were recruited at The University of Texas MD Anderson Cancer Center between October 1999 and October 2007; the participation rate of eligible incident cases was approximately 95% of those who were initially contacted for participation. An additional 1926 cancer-free controls for both SCCHN and melanoma studies were recruited from among hospital visitors at MD Anderson Cancer Center during the same time period, and another 1074 cancer-free controls for lung cancer from the Kelsey-Seybold Clinics, Houston's largest private multispecialty physician group. Cases and controls were frequency matched by age (±5 years), sex and ethnicity in each study. The study design, selection criteria, blood collection and DNA extraction have been described elsewhere 11.\n\nGenotyping for the TP53 rs78378222 SNP was performed using the TaqMan assay with the Sequence Detection Software on an ABIPrism7900 (Applied Biosystems, Foster City, CA, USA), the widely used genotyping platform. Primers and probes were supplied by Applied Biosystems. For all genotypes, the assay success rate was more than 99%, and the results of repeated assays for 10% of samples were 100% concordant. Associations between variant allele/genotypes and cancer risk were estimated by computing odds ratios (ORs) and their 95% confidence intervals (CIs) from both univariate and multivariable logistic regression models with or without adjustment for age, sex, smoking and drinking status. We performed the sequencing analysis for selected samples with different genotype as shown in Figure 1.\n\nSelected sequencing samples with different genotypes of TP53 rs78378222.\n\nBecause the association between TP53 rs78378222 SNP and cancer risk has been tested in several case–control studies with inconsistent results, we summarized published case–control association studies of TP53 variant rs78378222 and cancer risk, then conducted a meta-analysis for all published studies of Caucasians (excluded one Chinese study) 7, using the published data sets in addition to our data. All statistical methods were described elsewhere for association analysis 11 and for meta-analysis 12.\n\nDifferences in selected demographic variables, smoking status and alcohol use between cases and controls were evaluated by the chi-square test. The associations between TP53 rs78378222 SNP and cancer risk were estimated by computing ORs and their 95% CIs from both univariate and multivariate logistic regression models in case–control analysis. All tests were two-sided, and P < 0.05 was considered statistically significant. All statistical analyses were performed with SAS software (version 9.1.3; SAS Institute Inc., Cary, NC, USA), unless stated otherwise.\n\nAs shown in Table 1, there were no significant differences in distributions of age between controls and cases of SCCHN (P = 0.722), lung cancer (P = 0.537), melanoma (P = 0.641) and all cases combined (P = 0.790), nor in distributions of sex for SCCHN (P = 0.537), lung cancer (P = 0.521), melanoma (P = 0.247). Among the combined cases, 2073 (60.2%) were male, whereas 1686 (55.9%) were male in all the controls. The genotype frequencies of the TP53 rs78378222 SNP in both cases and controls were in agreement with the Hardy–Weinberg equilibrium.\n\nFrequency distributions of age and sex between cancer patients and cancer-free controls\n\nSCCHN: squamous cell carcinoma of head and neck.\n\nChi-Square test.\n\nFour hundred and fifty-eight controls overlapped between HN and melanoma studies.\n\nAs shown in Table 2, TP53 rs78378222 was not associated with overall cancer risk (OR = 0.80; 95% CI = 0.58–1.11) in all cases combined, nor for risk of lung cancer (OR = 0.85; 95% CI = 0.48–1.53) and melanoma (OR = 1.10; 95%; CI = 0.68–1.77). However, this variant was protective for SCCHN risk (OR = 0.41; 95% CI = 0.21–0.79), a finding apparently not to be consistent with those reported in the literature.\n\nAssociation between TP53 rs78378222 SNP and cancer risk*\n\nWe then conducted a mini meta-analysis of available data from published studies on the association between TP53 variant rs78378222 and cancer risk. Only three studies of Caucasian populations in addition to our data were included 5, 6, a Chinese study with small sample data set was excluded 7. As a result, we found that, overall, the pooled data showed that TP53 rare variant was not significantly associated with cancer risk (OR = 1.20; 95% CI = 0.93–1.54; Fig. 2).\n\nMeta-analysis of association between TP53 variant rs78378222 and cancer risk. OR and 95% CI were calculated using an allelic model for rs2736098. Guan X1-3 represented for SCCHN, lung cancer and melanoma studies, respectively; Stacey SN1-5 represented studies for prostate, glioma, colorectal, breast, melanoma and basal cell carcinoma cancers respectively.\n\nIn this study of an association between the newly reported TP53 rs78378222 SNP (or C allele) and risk of melanoma as well as SCCHN and lung cancer in a non-Hispanic White population, we did not find a statistical evidence of an association between this rare TP53 SNP and increased risk of melanoma, nor for lung cancer. However, we did observe a protection against SCCHN risk, although this finding needs to be further validated in large studies.\n\nIn previously published studies, the newly reported TP53 variant rs78378222C allele was found to be associated with significantly increased risk of prostate cancer, glioma and colorectal adenoma, but not of colorectal cancer in Caucasian populations 6, and subsequent studies also confirmed the association for glioma in 566 cases and 603 controls in Caucasians 5 and reported an additional association with oesophageal cancer of the aerodigestive tract in 405 cases and 810 controls of a Chinese population 7.\n\nIn the present study, we intended to replicate the reported associations for melanoma and oesophageal cancer. A null association with melanoma risk is like to be true, given the findings from our meta-analysis. However, our findings of no association with lung cancer but a protection against SCCHN are quite different from that of oesophageal cancer. Obviously, such an association is far from established, which may be explained by several possibilities. First, numerous mechanisms involved in dysfunction of p53 and its molecular network 13, 14, which are likely to have a more functional impact on carcinogenesis than this rare variant alone. Second, a spectrum of TP53 somatic mutations has likely participated in tumour promotion and progression that may be different in cancers of different origins 15. Third, it is likely that the very same variant in the 3′-untranslated region of TP53 has a different role in somatic cells of different target tissues and in concert with different carcinogens exposed. Finally, there may be ethnic and geographic differences in the aetiology of different cancers, aerodigestive cancers in particular, in addition to cancer risk associated with this variant.\n\nIn our post-hoc power calculation (Table 2), we found that our sample size could detect minimal ORs of, 0.489 or 1.666 for melanoma, 0.441 or 1.739 for lung cancer and 0.455 or 1.716 of SCCHN with a statistic power of 0.8, suggesting that our findings could be by chance, although the reported positive ORs ranged from 1.60 to 3.54 5–7. In conclusion, our results suggest that the novel but rare variant of TP53 is not associated with risk of melanoma, which is similar to the finding of a meta-analysis including 19,423 cancer patients and 54,050 controls; nor a risk association for lung cancer but a possible protection against SCCHN. However, larger and well-designed prospective studies are warranted to confirm our findings.",
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The TP53 rs78378222, located in the 3′-untranslated region, is a newly identified rare SNP that is reportedly associated with risk of several cancers recently 5–7.",
+      "confidence": 0.95,
+      "reason": "The paper repeatedly and explicitly refers to the variant as being in TP53; the cited sentence names the TP53 rs78378222 variant directly, supporting that the assessed biomarker entity is TP53."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "This rare variant is within the sole polyadenylation signal of TP53, with an A-to-C change in the sequence AATAAA to AATACA.",
+      "confidence": 0.9,
+      "reason": "The text refers to the 3′-untranslated region and polyadenylation signal of TP53, indicating TP53 is a gene; the supplied entity type 'gene' matches the paper's usage."
+    },
+    {
+      "field": "condition",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "melanoma",
+      "supporting_sentence": "Meta-analysis of association between TP53 variant rs78378222 and cancer risk. OR and 95% CI were calculated using an allelic model for rs2736098. Guan X1-3 represented for SCCHN, lung cancer and melanoma studies, respectively; Stacey SN1-5 represented studies for prostate, glioma, colorectal, breast, melanoma and basal cell carcinoma cancers respectively.",
+      "confidence": 0.6,
+      "reason": "The record lists 'basal cell carcinoma' as the condition for this biomarker, but the paper does not present new association results for basal cell carcinoma. The paper studies melanoma, SCCHN and lung cancer; basal cell carcinoma appears only as part of a list describing other published studies (a cited study), not as a finding established by this paper. Per the validation rules, a condition must be supported by the current paper's findings; that is not the case here. A more accurate condition from this paper would be 'melanoma' (the paper explicitly tests melanoma)."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The TP53 rs78378222, located in the 3′-untranslated region, is a newly identified rare SNP that is reportedly associated with risk of several cancers recently 5–7.",
+      "confidence": 0.85,
+      "reason": "The paper explicitly frames rs78378222 in terms of cancer 'risk' (susceptibility) and performs case–control analyses of association with cancer risk; therefore classifying the biomarker role as 'risk' is supported by the article's focus and language."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": "presence of TP53 rs78378222 C allele (rs78378222 variant in TP53)",
+      "supporting_sentence": "Genotyping for the TP53 rs78378222 SNP was performed using the TaqMan assay with the Sequence Detection Software on an ABIPrism7900 (Applied Biosystems, Foster City, CA, USA), the widely used genotyping platform.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly genotyped the TP53 rs78378222 SNP and describes the variant (A-to-C change). The record's description ('presence of rs78378222 mutation in TP53') aligns with the paper's study of the rs78378222 variant; a clearer phrasing is to specify the C allele."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Genotyping for the TP53 rs78378222 SNP was performed using the TaqMan assay with the Sequence Detection Software on an ABIPrism7900 (Applied Biosystems, Foster City, CA, USA), the widely used genotyping platform.",
+      "confidence": 0.9,
+      "reason": "The study assayed presence/absence of the rs78378222 variant via genotyping; the controlled-vocabulary value 'presence of' appropriately describes the change type assessed in the paper."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "The TP53 rs78378222, located in the 3′-untranslated region, is a newly identified rare SNP that is reportedly associated with risk of several cancers recently 5–7.",
+      "confidence": 0.9,
+      "reason": "The supplied value 'not_specified' is not among the allowed vocabulary values (level, expression, sequence variation, modification). The paper clearly investigates a single-nucleotide polymorphism (a sequence variant), so the correct allowed value is 'sequence variation'. Per the rules, because the record's value is outside the allowed vocabulary, this must be marked insufficient_evidence with a recommended rewrite."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "As shown in Table 2, TP53 rs78378222 was not associated with overall cancer risk (OR = 0.80; 95% CI = 0.58–1.11) in all cases combined, nor for risk of lung cancer (OR = 0.85; 95% CI = 0.48–1.53) and melanoma (OR = 1.10; 95%; CI = 0.68–1.77).",
+      "supporting_sentence": "As shown in Table 2, TP53 rs78378222 was not associated with overall cancer risk (OR = 0.80; 95% CI = 0.58–1.11) in all cases combined, nor for risk of lung cancer (OR = 0.85; 95% CI = 0.48–1.53) and melanoma (OR = 1.10; 95%; CI = 0.68–1.77).",
+      "confidence": 0.75,
+      "reason": "The record's 'evidence' field is empty, so there is no provided evidence to verify the claims. The paper contains specific experimental details and quantitative results (genotyping method, assay success, ORs and 95% CIs) that should be cited in the evidence field; the proposed rewrite supplies a representative sentence with key numerical results. Note that Table 2 itself is referenced for additional details which are not reproduced in the provided text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: insufficient_evidence",
+    "condition: low confidence (0.60)",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.75)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

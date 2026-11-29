@@ -1,0 +1,43 @@
+{
+    "dataset_name": "edrn_schema_test",
+    "input_file": "edrn_schema_test.csv",
+    "delimiter": ",",
+    "output_dir": "week10_results/edrn_schema_test",
+    "qc_file": "week10_results/edrn_schema_test/qc_report.csv",
+    "checkpoint_file": "checkpoints/edrn_schema_test.sqlite",
+    "thread_prefix": "edrn_schema_test",
+    "confidence_threshold": 0.8,
+    "column_mapping": {
+        "biomarker_id": "record_id",
+        "biomarker_index": "biomarker_index",
+        "component_index": "component_index",
+        "entity_index": "entity_index",
+        "assessed_biomarker_entity": "entity_name",
+        "assessed_biomarker_entity_id": "assessed_biomarker_entity_id",
+        "assessed_entity_type": "assessed_entity_type",
+        "change_type_vocab": "change_type_vocab",
+        "aspect_type_vocab": "aspect_type_vocab",
+        "biomarker_controlled_vocab": "biomarker_controlled_vocab",
+        "condition": "condition",
+        "condition_id": "condition_id",
+        "specimen_id": "specimen_id",
+        "best_biomarker_role": "best_biomarker_role",
+        "biomarker": "biomarker",
+        "evidence": "evidence",
+        "evidence_source": "reference_source"
+    },
+    "required_fields": [
+        "biomarker_index",
+        "component_index",
+        "entity_index",
+        "assessed_biomarker_entity_id",
+        "assessed_biomarker_entity",
+        "assessed_entity_type",
+        "biomarker_controlled_vocab"
+    ],
+    "vocabulary_files": {
+        "assessed_entity_type": "controlled_vocab/entity_type.txt",
+        "change_type_vocab": "controlled_vocab/change_type.txt",
+        "aspect_type_vocab": "controlled_vocab/aspect_type.txt"
+    }
+}

@@ -1,0 +1,150 @@
+{
+  "record": {
+    "biomarker_id": "AH0909-1",
+    "biomarker_index": "1",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "osteopontin",
+    "assessed_biomarker_entity_id": "UPKB:P10451",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18292776",
+    "evidence": "The family of glycophosphoproteins comprising osteopontin, bone sialoprotein, dentin matrix protein 1, dentin sialophosphoprotein and matrix extracellular phosphoglycoprotein - small integrin-binding ligand N-linked glycoproteins (SIBLINGs) - are emerging as important players in many stages of cance",
+    "biomarker": "differential level of osteopontin",
+    "biomarker_controlled_vocab": "differential level of osteopontin [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 4,
+      "biomarker_id": "AH0909-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 4,
+      "biomarker_id": "AH0909-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "differential",
+      "reason": "Record text and controlled_vocab state 'differential level of osteopontin', so change type should be 'differential'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "Record describes a 'differential level of osteopontin' (change in amount), so the aspect is 'level'."
+    }
+  ],
+  "paper": {
+    "pmid": "18292776",
+    "pmcid": "PMC2484121",
+    "title": "Small integrin-binding ligand N-linked glycoproteins (SIBLINGs): multifunctional proteins in cancer.",
+    "abstract": "Numerous components and pathways are involved in the complex interplay between cancer cells and their environment. The family of glycophosphoproteins comprising osteopontin, bone sialoprotein, dentin matrix protein 1, dentin sialophosphoprotein and matrix extracellular phosphoglycoprotein - small integrin-binding ligand N-linked glycoproteins (SIBLINGs) - are emerging as important players in many stages of cancer progression. From their detection in various human cancers to the demonstration of their key functional roles during malignant transformation, invasion and metastasis, the SIBLINGs are proteins with potential as diagnostic and prognostic tools, as well as new therapeutic targets.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The family of glycophosphoproteins comprising osteopontin, bone sialoprotein, dentin matrix protein 1, dentin sialophosphoprotein and matrix extracellular phosphoglycoprotein - small integrin-binding ligand N-linked glycoproteins (SIBLINGs) - are emerging as important players in many stages of cancer progression.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly names osteopontin as a member of the SIBLING family."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "From their detection in various human cancers to the demonstration of their key functional roles during malignant transformation, invasion and metastasis, the SIBLINGs are proteins with potential as diagnostic and prognostic tools, as well as new therapeutic targets.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly states that the SIBLINGs (which include osteopontin) are proteins."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "various human cancers",
+      "supporting_sentence": "From their detection in various human cancers to the demonstration of their key functional roles during malignant transformation, invasion and metastasis, the SIBLINGs are proteins with potential as diagnostic and prognostic tools, as well as new therapeutic targets.",
+      "confidence": 0.2,
+      "reason": "The record specifies 'breast cancer' but the supplied text only refers to 'various human cancers' and cancer progression in general; there is no mention of breast cancer specifically."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.3,
+      "reason": "No biomarker role is provided in the record to validate, and the paper only generically states potential diagnostic and prognostic utility without assigning a specific 'best' role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "detection of osteopontin (potential diagnostic/prognostic marker)",
+      "supporting_sentence": "From their detection in various human cancers to the demonstration of their key functional roles during malignant transformation, invasion and metastasis, the SIBLINGs are proteins with potential as diagnostic and prognostic tools, as well as new therapeutic targets.",
+      "confidence": 0.4,
+      "reason": "The record states 'differential level of osteopontin.' The paper supports that osteopontin is detected in cancers and has potential diagnostic/prognostic value, but it does not state or provide data that osteopontin shows a 'differential level' (i.e., specific increased or decreased levels) in cancer."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.3,
+      "reason": "The record value 'not_specified' is not one of the allowed controlled-vocabulary values, and the paper does not specify any of the allowed change types (increased, decreased, presence of, absence of, differential)."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.3,
+      "reason": "The record value 'not_specified' is not one of the allowed controlled-vocabulary values (level, expression, sequence variation, modification), and the paper does not specify which aspect is being referred to."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The family of glycophosphoproteins comprising osteopontin, bone sialoprotein, dentin matrix protein 1, dentin sialophosphoprotein and matrix extracellular phosphoglycoprotein - small integrin-binding ligand N-linked glycoproteins (SIBLINGs) - are emerging as important players in many stages of cancer progression.",
+      "confidence": 0.85,
+      "reason": "The supplied evidence text (though truncated in the record) matches the paper text which lists those SIBLING proteins, including osteopontin, and states they are emerging as important players in multiple stages of cancer progression."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: unsupported",
+    "condition: low confidence (0.20)",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.30)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.40)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.30)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.30)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

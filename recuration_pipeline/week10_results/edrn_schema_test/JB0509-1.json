@@ -1,0 +1,145 @@
+{
+  "record": {
+    "biomarker_id": "JB0509-1",
+    "biomarker_index": "3",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "MMP9",
+    "assessed_biomarker_entity_id": "UPKB:P14780",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18403633",
+    "evidence": "We have previously reported that MMP9 induces the release of tumor VEGF, promoting ascites formation in human ovarian carcinoma xenografts.",
+    "biomarker": "differential level of MMP9",
+    "biomarker_controlled_vocab": "differential level of MMP9 [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 2,
+      "biomarker_id": "JB0509-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 2,
+      "biomarker_id": "JB0509-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "differential",
+      "reason": "Record's biomarker and biomarker_controlled_vocab state 'differential level of MMP9', indicating a differential change."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "The biomarker is described as a \"differential level of MMP9,\" so the aspect pertains to the measured level/amount."
+    }
+  ],
+  "paper": {
+    "pmid": "18403633",
+    "pmcid": null,
+    "title": "Vascular endothelial growth factor stimulates organ-specific host matrix metalloproteinase-9 expression and ovarian cancer invasion.",
+    "abstract": "Vascular endothelial growth factor (VEGF) and matrix metalloproteinases (MMP) regulate each other, contributing to tumor progression. We have previously reported that MMP9 induces the release of tumor VEGF, promoting ascites formation in human ovarian carcinoma xenografts. The aim of this study was to investigate whether tumor-derived VEGF regulated the expression of gelatinase by the stroma, influencing the invasive properties of ovarian tumors. Tumor variants derived from 1A9 human ovarian carcinoma, stably expressing VEGF(121) in the sense (1A9-VS-1) and antisense orientations (1A9-VAS-3), were used. In vivo, zymographic analysis of tumors from 1A9-VS-1 implanted in the peritoneal cavity of nude mice showed higher levels of gelatinases, particularly murine MMP9, indicating that VEGF stimulates host expression of the matrix-degrading enzyme. Murine MMP9 expression was also high in the ovaries of mice bearing 1A9-VS-1 tumors. The effect on host MMP9 activity was organ-specific. The levels of host pro-MMP9 in ovaries correlated with the plasma levels of tumor VEGF and with the selective invasion of the ovaries. Induction of host MMP9 expression in tumors and ovaries was independent of the site of tumor growth as it was seen in mice carrying both intraperitoneal and subcutaneous tumors. The anti-VEGF antibody bevacizumab (Avastin) inhibited MMP9 expression and tumor invasion in the ovaries of mice bearing 1A9-VS-1 tumors. These findings point to a complex cross-talk between VEGF and MMPs in the progression of ovarian tumor and suggest the possibility of using VEGF inhibitors to affect MMP-dependent tumor invasion.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In vivo, zymographic analysis of tumors from 1A9-VS-1 implanted in the peritoneal cavity of nude mice showed higher levels of gelatinases, particularly murine MMP9, indicating that VEGF stimulates host expression of the matrix-degrading enzyme.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names MMP9 (murine MMP9) and reports measurements of its levels in the experimental tumors/ovaries."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": "protein",
+      "supporting_sentence": "In vivo, zymographic analysis of tumors from 1A9-VS-1 implanted in the peritoneal cavity of nude mice showed higher levels of gelatinases, particularly murine MMP9, indicating that VEGF stimulates host expression of the matrix-degrading enzyme.",
+      "confidence": 0.85,
+      "reason": "The paper refers to MMP9 as a matrix-degrading enzyme (matrix metalloproteinase), which supports classification as a protein."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.9,
+      "reason": "The cited paper studies ovarian cancer (ovarian tumors, ovarian carcinoma xenografts), not breast cancer. There is no mention of breast cancer in the supplied text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In vivo, zymographic analysis of tumors from 1A9-VS-1 implanted in the peritoneal cavity of nude mice showed higher levels of gelatinases, particularly murine MMP9, indicating that VEGF stimulates host expression of the matrix-degrading enzyme.",
+      "confidence": 0.9,
+      "reason": "The paper reports altered (higher) levels of MMP9 in host tissues, supporting the characterization of 'differential level of MMP9' as a biomarker in this study context."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.9,
+      "reason": "No biomarker role (e.g., diagnostic/prognostic/monitoring) is provided in the record to validate against the paper; the field is empty so there is nothing in the record to support."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "unsupported",
+      "proposed_rewrite": "increased",
+      "supporting_sentence": "In vivo, zymographic analysis of tumors from 1A9-VS-1 implanted in the peritoneal cavity of nude mice showed higher levels of gelatinases, particularly murine MMP9, indicating that VEGF stimulates host expression of the matrix-degrading enzyme.",
+      "confidence": 0.9,
+      "reason": "The record value 'not_specified' is not one of the allowed controlled-vocabulary values. The source shows higher levels of MMP9, so the appropriate controlled-vocabulary rewrite is 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "unsupported",
+      "proposed_rewrite": "expression",
+      "supporting_sentence": "Murine MMP9 expression was also high in the ovaries of mice bearing 1A9-VS-1 tumors.",
+      "confidence": 0.9,
+      "reason": "The record value 'not_specified' is not an allowed controlled-vocabulary value. The paper repeatedly refers to 'MMP9 expression' and reports its levels, so 'expression' is the appropriate aspect term from the allowed vocabulary."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We have previously reported that MMP9 induces the release of tumor VEGF, promoting ascites formation in human ovarian carcinoma xenografts.",
+      "confidence": 0.8,
+      "reason": "The evidence sentence appears verbatim in the paper but refers to the authors' prior report rather than presenting new data in this paper. Per rule 5, findings stated as previous reports are not established by the current paper; the current paper does not present experimental details here to verify that MMP9 induces tumor VEGF release or promotes ascites formation in human ovarian carcinoma xenografts."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: unsupported",
+    "best_biomarker_role: unsupported",
+    "change_type_vocab: unsupported",
+    "aspect_type_vocab: unsupported",
+    "evidence: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

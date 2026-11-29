@@ -1,0 +1,143 @@
+{
+  "record": {
+    "biomarker_id": "CF4393-1",
+    "biomarker_index": "4",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "PCA3",
+    "assessed_biomarker_entity_id": "NCBI:50652",
+    "assessed_entity_type": "gene",
+    "condition": "prostate cancer",
+    "condition_id": "DOID:10283",
+    "best_biomarker_role": "diagnostic",
+    "specimen": "urine",
+    "specimen_id": "UBERON:0001088",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18245462",
+    "evidence": "Emerging evidence suggests that monitoring the noncoding RNA transcript PCA3 in urine may be useful in detecting prostate cancer in patients with elevated PSA levels.",
+    "biomarker": "increased expression of PCA3",
+    "biomarker_controlled_vocab": "increased expression of PCA3 [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 3,
+      "biomarker_id": "CF4393-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 3,
+      "biomarker_id": "CF4393-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "increased",
+      "reason": "Record biomarker and biomarker_controlled_vocab explicitly state 'increased expression of PCA3', so change type is 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "expression",
+      "reason": "The record describes \"increased expression of PCA3,\" so the aspect pertains to expression."
+    }
+  ],
+  "paper": {
+    "pmid": "18245462",
+    "pmcid": "PMC2998181",
+    "title": "A first-generation multiplex biomarker analysis of urine for the early detection of prostate cancer.",
+    "abstract": "Although prostate-specific antigen (PSA) serum level is currently the standard of care for prostate cancer screening in the United States, it lacks ideal specificity and additional biomarkers are needed to supplement or potentially replace serum PSA testing. Emerging evidence suggests that monitoring the noncoding RNA transcript PCA3 in urine may be useful in detecting prostate cancer in patients with elevated PSA levels. Here, we show that a multiplex panel of urine transcripts outperforms PCA3 transcript alone for the detection of prostate cancer. We measured the expression of seven putative prostate cancer biomarkers, including PCA3, in sedimented urine using quantitative PCR on a cohort of 234 patients presenting for biopsy or radical prostatectomy. By univariate analysis, we found that increased GOLPH2, SPINK1, and PCA3 transcript expression and TMPRSS2:ERG fusion status were significant predictors of prostate cancer. Multivariate regression analysis showed that a multiplexed model, including these biomarkers, outperformed serum PSA or PCA3 alone in detecting prostate cancer. The area under the receiver-operating characteristic curve was 0.758 for the multiplexed model versus 0.662 for PCA3 alone (P = 0.003). The sensitivity and specificity for the multiplexed model were 65.9% and 76.0%, respectively, and the positive and negative predictive values were 79.8% and 60.8%, respectively. Taken together, these results provide the framework for the development of highly optimized, multiplex urine biomarker tests for more accurate detection of prostate cancer.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We measured the expression of seven putative prostate cancer biomarkers, including PCA3, in sedimented urine using quantitative PCR on a cohort of 234 patients presenting for biopsy or radical prostatectomy.",
+      "confidence": 0.92,
+      "reason": "The paper explicitly names PCA3 as one of the measured biomarkers."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "RNA",
+      "supporting_sentence": "Emerging evidence suggests that monitoring the noncoding RNA transcript PCA3 in urine may be useful in detecting prostate cancer in patients with elevated PSA levels.",
+      "confidence": 0.86,
+      "reason": "The source text describes PCA3 as a 'noncoding RNA transcript', not explicitly as a 'gene'. The controlled vocabulary allows 'RNA', which is directly supported by the sentence above."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "By univariate analysis, we found that increased GOLPH2, SPINK1, and PCA3 transcript expression and TMPRSS2:ERG fusion status were significant predictors of prostate cancer.",
+      "confidence": 0.92,
+      "reason": "The paper explicitly links PCA3 transcript expression to prediction of prostate cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Here, we show that a multiplex panel of urine transcripts outperforms PCA3 transcript alone for the detection of prostate cancer.",
+      "confidence": 0.9,
+      "reason": "The paper frames the biomarkers in the context of detecting prostate cancer, supporting a diagnostic role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "By univariate analysis, we found that increased GOLPH2, SPINK1, and PCA3 transcript expression and TMPRSS2:ERG fusion status were significant predictors of prostate cancer.",
+      "confidence": 0.9,
+      "reason": "The paper reports that increased PCA3 transcript expression was a significant predictor of prostate cancer in univariate analysis."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "increased",
+      "supporting_sentence": "By univariate analysis, we found that increased GOLPH2, SPINK1, and PCA3 transcript expression and TMPRSS2:ERG fusion status were significant predictors of prostate cancer.",
+      "confidence": 0.87,
+      "reason": "The record lists 'not_specified' but the source explicitly reports an 'increased' PCA3 transcript expression; the controlled vocabulary value 'increased' is supported and should replace 'not_specified'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "expression",
+      "supporting_sentence": "By univariate analysis, we found that increased GOLPH2, SPINK1, and PCA3 transcript expression and TMPRSS2:ERG fusion status were significant predictors of prostate cancer.",
+      "confidence": 0.87,
+      "reason": "The record gives 'not_specified' but the source refers specifically to 'transcript expression', so the controlled vocabulary value 'expression' is supported and should replace 'not_specified'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Emerging evidence suggests that monitoring the noncoding RNA transcript PCA3 in urine may be useful in detecting prostate cancer in patients with elevated PSA levels.",
+      "confidence": 0.93,
+      "reason": "The evidence sentence in the record is quoted directly from the paper's text and is fully supported by the source."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "change_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

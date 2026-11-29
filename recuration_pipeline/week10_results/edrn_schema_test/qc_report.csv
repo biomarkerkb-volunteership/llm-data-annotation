@@ -1,0 +1,11 @@
+row_number,biomarker_id,field,current_value,issue
+1,AH0909-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+1,AH0909-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+2,JB0509-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+2,JB0509-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+3,CF4393-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+3,CF4393-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+4,NZ4938-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+4,NZ4938-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+5,KC9013-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+5,KC9013-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value

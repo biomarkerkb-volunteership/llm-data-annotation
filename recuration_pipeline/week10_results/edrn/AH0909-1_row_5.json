@@ -1,0 +1,145 @@
+{
+  "record": {
+    "biomarker_id": "AH0909-1",
+    "biomarker_index": "1",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "osteopontin",
+    "assessed_biomarker_entity_id": "UPKB:P10451",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18972404",
+    "evidence": "Lentiviral-mediated miRNA against osteopontin suppresses tumor growth and metastasis of human hepatocellular carcinoma.",
+    "biomarker": "differential level of osteopontin",
+    "biomarker_controlled_vocab": "differential level of osteopontin [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 5,
+      "biomarker_id": "AH0909-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 5,
+      "biomarker_id": "AH0909-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "differential",
+      "reason": "Record describes a 'differential level of osteopontin' (biomarker_controlled_vocab indicates 'differential level'), so change type should be 'differential'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "The biomarker is described as a \"differential level of osteopontin\" (biomarker_controlled_vocab), so the aspect refers to the measured level/amount of the protein."
+    }
+  ],
+  "paper": {
+    "pmid": "18972404",
+    "pmcid": null,
+    "title": "Lentiviral-mediated miRNA against osteopontin suppresses tumor growth and metastasis of human hepatocellular carcinoma.",
+    "abstract": "In our previous study, osteopontin (OPN) was identified as one of the leading genes that promote the metastasis of hepatocellular carcinoma (HCC). However, the mechanism by which OPN promotes metastasis of HCC is not understood. In this study, RNA interference mediated by viral vectors-which could induce a long-lasting down-regulation in gene expression-was applied to analyze the role of OPN in metastasis of HCC. Three lentiviral vectors encoding microRNA against OPN, Lenti.OPNi-1, Lenti.OPNi-2, and Lenti.OPNi-3, were constructed and found to down-regulate the OPN level by 62%, 78%, and 95%, respectively, in HCCLM3 cells which had an overexpression of OPN and a higher metastatic potential. Consequently, both Lenti.OPNi-2 and Lenti.OPNi-3 induced a significant decrease in matrix metalloproteinase (MMP)-2 and urokinase plasminogen activator expression, and led to an obvious inhibition of both in vitro invasion and in vivo lung metastasis of HCCLM3 cells (P < 0.001). Moreover, Lenti.OPNi-3, rather than Lenti.OPNi-2, could also suppress in vitro proliferation and in vivo tumor growth of HCCLM3. Smaller detectable tumors were found in only 50% of mice after implantation of Lenti.OPNi-3-transfected HCCLM3 cells (341 +/- 502.6 mm(3) versus >3500 mm(3) in controls; P < 0.001). Lenti.OPNi-3, not Lenti.OPNi-2, significantly suppressed the MEK/ERK1/2 pathway in HCCLM3 cells. Recombinant OPN was found to induce translocation of p65 into the nucleus of HCC cells and activation of MMP-2 and MEK/ERK/1/2, which were suppressed by the nuclear factor kappaB (NF-kappaB) inhibitor pyrrolidine dithiocarbamate.\nOPN plays an important role in metastasis as well as tumor growth of HCC, in which different minimum threshold levels of OPN are needed. These effects may occur through activation of the mitogen-activated protein kinase and NF-kappaB pathways, and MMP-2. OPN could be a hopeful target for the control of HCC.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In our previous study, osteopontin (OPN) was identified as one of the leading genes that promote the metastasis of hepatocellular carcinoma (HCC).",
+      "confidence": 0.95,
+      "reason": "The paper explicitly names the biomarker as osteopontin (OPN)."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Recombinant OPN was found to induce translocation of p65 into the nucleus of HCC cells and activation of MMP-2 and MEK/ERK/1/2, which were suppressed by the nuclear factor kappaB (NF-kappaB) inhibitor pyrrolidine dithiocarbamate.",
+      "confidence": 0.9,
+      "reason": "The text refers to 'recombinant OPN', indicating OPN is used as a protein in experiments; this supports the entity type 'protein'."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "hepatocellular carcinoma",
+      "supporting_sentence": "In our previous study, osteopontin (OPN) was identified as one of the leading genes that promote the metastasis of hepatocellular carcinoma (HCC).",
+      "confidence": 0.98,
+      "reason": "The paper studies hepatocellular carcinoma (HCC), not breast cancer. The provided record's condition 'breast cancer' is not supported by the source text."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "therapeutic target",
+      "supporting_sentence": "OPN could be a hopeful target for the control of HCC.",
+      "confidence": 0.7,
+      "reason": "The record left this field empty. The paper states OPN 'could be a hopeful target for the control of HCC', which supports a role as a therapeutic target; however the field was blank so the original cannot be validated. Proposed rewrite reflects the paper's statement."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Three lentiviral vectors encoding microRNA against OPN, Lenti.OPNi-1, Lenti.OPNi-2, and Lenti.OPNi-3, were constructed and found to down-regulate the OPN level by 62%, 78%, and 95%, respectively, in HCCLM3 cells which had an overexpression of OPN and a higher metastatic potential.",
+      "confidence": 0.9,
+      "reason": "The paper demonstrates manipulation of OPN levels (down-regulation by specific percentages) and discusses differing threshold levels for OPN effects, supporting the concept of 'differential level of osteopontin' as the biomarker."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "unsupported",
+      "proposed_rewrite": "decreased",
+      "supporting_sentence": "Three lentiviral vectors encoding microRNA against OPN, Lenti.OPNi-1, Lenti.OPNi-2, and Lenti.OPNi-3, were constructed and found to down-regulate the OPN level by 62%, 78%, and 95%, respectively, in HCCLM3 cells which had an overexpression of OPN and a higher metastatic potential.",
+      "confidence": 0.9,
+      "reason": "The record value is 'not_specified', but the paper explicitly reports down-regulation of OPN levels by specific percentages. The appropriate controlled-vocabulary value from the allowed list is 'decreased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "unsupported",
+      "proposed_rewrite": "level",
+      "supporting_sentence": "Three lentiviral vectors encoding microRNA against OPN, Lenti.OPNi-1, Lenti.OPNi-2, and Lenti.OPNi-3, were constructed and found to down-regulate the OPN level by 62%, 78%, and 95%, respectively, in HCCLM3 cells which had an overexpression of OPN and a higher metastatic potential.",
+      "confidence": 0.9,
+      "reason": "The record value is 'not_specified', but the paper explicitly reports changes in the 'OPN level'; the appropriate controlled-vocabulary value is 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Consequently, both Lenti.OPNi-2 and Lenti.OPNi-3 induced a significant decrease in matrix metalloproteinase (MMP)-2 and urokinase plasminogen activator expression, and led to an obvious inhibition of both in vitro invasion and in vivo lung metastasis of HCCLM3 cells (P < 0.001).",
+      "confidence": 0.9,
+      "reason": "The evidence statement ('Lentiviral-mediated miRNA against osteopontin suppresses tumor growth and metastasis of human hepatocellular carcinoma.') is supported by multiple sentences in the paper showing construction of lentiviral microRNA vectors that down-regulate OPN, decrease invasion and in vivo lung metastasis (P < 0.001), and that Lenti.OPNi-3 suppresses in vitro proliferation and in vivo tumor growth (including reported tumor volumes and percentages). Example supporting sentences are provided; they substantiate the title claim."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: unsupported",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.70)",
+    "change_type_vocab: unsupported",
+    "aspect_type_vocab: unsupported",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

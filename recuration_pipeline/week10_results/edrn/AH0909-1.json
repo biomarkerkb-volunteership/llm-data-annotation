@@ -1,0 +1,146 @@
+{
+  "record": {
+    "biomarker_id": "AH0909-1",
+    "biomarker_index": "1",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "osteopontin",
+    "assessed_biomarker_entity_id": "UPKB:P10451",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:16221779",
+    "evidence": "Serum osteopontin levels can be used to distinguish persons with exposure to asbestos who do not have cancer from those with exposure to asbestos who have pleural mesothelioma.",
+    "biomarker": "differential level of osteopontin",
+    "biomarker_controlled_vocab": "differential level of osteopontin [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 1,
+      "biomarker_id": "AH0909-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 1,
+      "biomarker_id": "AH0909-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "differential",
+      "reason": "Record describes a 'differential level of osteopontin'—change_type should be 'differential' to match the biomarker phrase."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "Record describes a 'differential level of osteopontin', indicating a change in biomarker level rather than sequence variation or modification."
+    }
+  ],
+  "paper": {
+    "pmid": "16221779",
+    "pmcid": null,
+    "title": "Asbestos exposure, pleural mesothelioma, and serum osteopontin levels.",
+    "abstract": "We investigated the presence of osteopontin in pleural mesothelioma and determined serum osteopontin levels in three populations: subjects without cancer who were exposed to asbestos, subjects without cancer who were not exposed to asbestos, and patients with pleural mesothelioma who were exposed to asbestos.\nA group of 69 subjects with asbestos-related nonmalignant pulmonary disease were compared with 45 subjects without exposure to asbestos and 76 patients with surgically staged pleural mesothelioma. Tumor tissue was examined for osteopontin by immunohistochemical analysis, and serum osteopontin levels were measured by an enzyme-linked immunosorbent assay.\nThere were no significant differences in mean (+/-SE) serum osteopontin levels between age-matched subjects with exposure to asbestos and subjects without exposure to asbestos (30+/-3 ng per milliliter and 20+/-4 ng per milliliter, respectively; P=0.06). In the group with exposure to asbestos, elevated serum osteopontin levels were associated with pulmonary plaques and fibrosis (56+/-13 ng per milliliter) but not with normal radiographic findings (21+/-5 ng per milliliter), plaques alone (23+/-3 ng per milliliter), or fibrosis alone (32+/-7 ng per milliliter) (P=0.004). Serum osteopontin levels were significantly higher in the group with pleural mesothelioma than in the group with exposure to asbestos (133+/-10 ng per milliliter vs. 30+/-3 ng per milliliter, P<0.001). Immunohistochemical analysis revealed osteopontin staining of the tumor cells in 36 of 38 samples of pleural mesothelioma. An analysis of serum osteopontin levels comparing the receiver-operating-characteristic curve in the group exposed to asbestos with that of the group with mesothelioma had a sensitivity of 77.6 percent and a specificity of 85.5 percent at a cutoff value of 48.3 ng of osteopontin per milliliter. Subgroup analysis comparing patients with stage I mesothelioma with subjects with exposure to asbestos revealed a sensitivity of 84.6 percent and a specificity of 88.4 percent at a cutoff value of 62.4 ng of osteopontin per milliliter.\nSerum osteopontin levels can be used to distinguish persons with exposure to asbestos who do not have cancer from those with exposure to asbestos who have pleural mesothelioma.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We investigated the presence of osteopontin in pleural mesothelioma and determined serum osteopontin levels in three populations: subjects without cancer who were exposed to asbestos, subjects without cancer who were not exposed to asbestos, and patients with pleural mesothelioma who were exposed to asbestos.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly names and investigates osteopontin; the quoted sentence directly refers to osteopontin being studied in the paper."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Immunohistochemical analysis revealed osteopontin staining of the tumor cells in 36 of 38 samples of pleural mesothelioma.",
+      "confidence": 0.4,
+      "reason": "The paper demonstrates osteopontin presence by immunohistochemistry (suggesting a protein target) but does not explicitly state the molecular class 'protein'. Because the field requires the controlled term 'protein' to be supported by the source text, this is insufficiently supported."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "pleural mesothelioma",
+      "supporting_sentence": "We investigated the presence of osteopontin in pleural mesothelioma and determined serum osteopontin levels in three populations: subjects without cancer who were exposed to asbestos, subjects without cancer who were not exposed to asbestos, and patients with pleural mesothelioma who were exposed to asbestos.",
+      "confidence": 0.95,
+      "reason": "The cited paper studies osteopontin in the context of pleural mesothelioma and asbestos exposure. It does not mention breast cancer; therefore the record's condition 'breast cancer' is not supported. Proposed rewrite corrects to the condition actually studied."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "diagnostic",
+      "supporting_sentence": "Serum osteopontin levels can be used to distinguish persons with exposure to asbestos who do not have cancer from those with exposure to asbestos who have pleural mesothelioma.",
+      "confidence": 0.8,
+      "reason": "The paper states that serum osteopontin can be used to distinguish asbestos-exposed persons with and without mesothelioma, which corresponds to a diagnostic role. Because the record left this field blank, I propose filling it with 'diagnostic'. The source supports a diagnostic use rather than prognostic or risk claims."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Serum osteopontin levels were significantly higher in the group with pleural mesothelioma than in the group with exposure to asbestos (133+/-10 ng per milliliter vs. 30+/-3 ng per milliliter, P<0.001).",
+      "confidence": 0.95,
+      "reason": "The paper directly reports differential serum osteopontin levels between mesothelioma patients and asbestos-exposed subjects, supporting the record's biomarker description as a differential level of osteopontin."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "increased",
+      "supporting_sentence": "Serum osteopontin levels were significantly higher in the group with pleural mesothelioma than in the group with exposure to asbestos (133+/-10 ng per milliliter vs. 30+/-3 ng per milliliter, P<0.001).",
+      "confidence": 0.9,
+      "reason": "The record currently has 'not_specified'. The source shows osteopontin levels are higher in mesothelioma versus asbestos-exposed subjects, so the appropriate controlled-vocabulary value from the allowed list is 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "level",
+      "supporting_sentence": "Serum osteopontin levels were significantly higher in the group with pleural mesothelioma than in the group with exposure to asbestos (133+/-10 ng per milliliter vs. 30+/-3 ng per milliliter, P<0.001).",
+      "confidence": 0.9,
+      "reason": "The record lists 'not_specified'. The paper measures serum osteopontin concentrations, so the correct controlled-vocabulary aspect is 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Serum osteopontin levels can be used to distinguish persons with exposure to asbestos who do not have cancer from those with exposure to asbestos who have pleural mesothelioma.",
+      "confidence": 0.95,
+      "reason": "The record's evidence sentence is verbatim from the paper and is supported by the reported group comparisons and ROC analysis (sensitivity/specificity) given in the source text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.40)",
+    "condition: unsupported",
+    "best_biomarker_role: insufficient_evidence",
+    "change_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

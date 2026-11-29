@@ -1,0 +1,61 @@
+row_number,biomarker_id,field,current_value,issue
+1,AO2172-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+2,BD0259-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+3,BA8025-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+5,AN5533-5,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+6,AN6485-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+6,AN6485-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+8,AN4975-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+12,AN6753-1,assessed_entity_type,protein complex,invalid controlled vocabulary value
+15,BD0262-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+16,AN5328-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+17,BA9732-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+18,AN5334-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+19,AN6435-1,assessed_entity_type,lipoprotein,invalid controlled vocabulary value
+20,BD0263-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+21,BD0264-1,assessed_entity_type,amino acid,invalid controlled vocabulary value
+22,AN5337-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+23,BA8610-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+24,AO1439-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+27,BD0267-1,change_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+27,BD0267-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+31,AN6284-1,assessed_entity_type,protein complex,invalid controlled vocabulary value
+32,AN6745-1,assessed_entity_type,protein complex,invalid controlled vocabulary value
+33,BA8126-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+35,AN4808-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+37,AN5331-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+39,BA7410-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+40,BA7827-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+41,AN5333-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+42,AN5170-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+43,AN5170-3,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+44,BA6766-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+45,AV7770-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+46,AN5335-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+47,AN4775-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+48,AN5325-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+49,AN5332-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+50,BA7537-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+52,AN5587-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+53,AN4974-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+56,AN4998-4,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+57,AN4998-3,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+58,AN4998-2,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+59,AN4998-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+60,AN5027-4,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+61,BA6984-5,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+62,AO2881-3,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+63,BA7264-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+64,AN4881-3,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+65,BA7268-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+78,BD0274-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+81,AN4808-5,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+82,AN7363-3,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+83,AN4811-7,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+84,BA9211-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+88,BD0279-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+89,BD0280-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+90,BD0259-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+94,AN4675-4,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+95,BD0283-1,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value
+96,AN4811-7,aspect_type_vocab,not_specified,invalid or unresolved controlled vocabulary value

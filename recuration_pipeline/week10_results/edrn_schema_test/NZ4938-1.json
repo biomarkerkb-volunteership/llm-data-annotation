@@ -1,0 +1,148 @@
+{
+  "record": {
+    "biomarker_id": "NZ4938-1",
+    "biomarker_index": "5",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "SLPI",
+    "assessed_biomarker_entity_id": "UPKB:P03973",
+    "assessed_entity_type": "protein",
+    "condition": "ovarian cancer",
+    "condition_id": "DOID:5683",
+    "best_biomarker_role": "diagnostic",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18388126",
+    "evidence": "Use of an immunoaffinity-mass spectrometry-based approach for the quantification of protein biomarkers from serum samples of lung cancer patients.",
+    "biomarker": "increased expression of SLPI",
+    "biomarker_controlled_vocab": "increased expression of SLPI [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 4,
+      "biomarker_id": "NZ4938-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 4,
+      "biomarker_id": "NZ4938-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "increased",
+      "reason": "Record states 'increased expression of SLPI' and biomarker_controlled_vocab indicates increased expression, so change_type should be 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "expression",
+      "reason": "Record describes 'increased expression of SLPI', so the aspect type should be 'expression' rather than 'not_specified'."
+    }
+  ],
+  "paper": {
+    "pmid": "18388126",
+    "pmcid": null,
+    "title": "Use of an immunoaffinity-mass spectrometry-based approach for the quantification of protein biomarkers from serum samples of lung cancer patients.",
+    "abstract": "It is a challenging task to verify and quantify potential biomarkers expressed at elevated levels in sera from cancer patients. An immunoaffinity-mass spectrometry-based approach has been developed using antibodies to enrich proteins of interest from sera followed by mass spectrometry-based quantification. Antibodies specific to the protein of interest were immobilized to hydrazide resin via the carbohydrate moiety on the Fc region of the antibody. Captured proteins were eluted, reduced, alkylated, and digested with trypsin. Peptides were analyzed by LC coupled with multiple reaction monitoring approach, and quantification was achieved by the addition of stable isotope-labeled (heavy) standard peptides. Using this methodology, we were able to achieve a linear response from 15 to 250 ng/ml for carcinoembryonic antigen (CEA), a known tumor biomarker. Moreover we observed elevated levels of CEA in sera samples from lung cancer patients that to our knowledge is the first time that circulating CEA has been detected by mass spectrometry-based analysis. This approach was further applied to potential protein biomarkers discovered from tumor cell lines and tumor tissues. A linear response was obtained from a multiplex spiking experiment in normal human sera for secretory leukocyte peptidase inhibitor (4-500 ng/ml), tissue factor pathway inhibitor (TFPI) (42-1000 ng/ml), tissue factor pathway inhibitor 2 (TFPI2) (2-250 ng/ml), and metalloproteinase inhibitor 1 (TIMP1) (430-1000 ng/ml). A replicate experiment for a single concentration value yielded a relative coefficient of variation better than 11% for TFPI, secretory leukocyte peptidase inhibitor, and TFPI2. The expression level of the proteins in lung cancer patient sera was assayed by an immunoaffinity-multiple reaction monitoring method, and the results were comparable with those obtained from ELISA. This immunoaffinity-mass spectrometry-based quantification approach thus provides a specific and accurate assay for verifying the expression of potential biomarkers in patient serum samples especially for those proteins for which the necessary reagents for ELISA development are unavailable.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "A linear response was obtained from a multiplex spiking experiment in normal human sera for secretory leukocyte peptidase inhibitor (4-500 ng/ml), tissue factor pathway inhibitor (TFPI) (42-1000 ng/ml), tissue factor pathway inhibitor 2 (TFPI2) (2-250 ng/ml), and metalloproteinase inhibitor 1 (TIMP1) (430-1000 ng/ml).",
+      "confidence": 0.88,
+      "reason": "The paper explicitly names and reports analytical results for 'secretory leukocyte peptidase inhibitor', which is the full name of SLPI."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "An immunoaffinity-mass spectrometry-based approach has been developed using antibodies to enrich proteins of interest from sera followed by mass spectrometry-based quantification.",
+      "confidence": 0.9,
+      "reason": "The paper describes the targets as 'proteins of interest' and reports quantification of specific protein analytes including secretory leukocyte peptidase inhibitor."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "lung cancer",
+      "supporting_sentence": "The expression level of the proteins in lung cancer patient sera was assayed by an immunoaffinity-multiple reaction monitoring method, and the results were comparable with those obtained from ELISA.",
+      "confidence": 0.92,
+      "reason": "The cited paper studies serum proteins from lung cancer patients; it does not mention ovarian cancer. The correct condition supported by the text is lung cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "This immunoaffinity-mass spectrometry-based quantification approach thus provides a specific and accurate assay for verifying the expression of potential biomarkers in patient serum samples especially for those proteins for which the necessary reagents for ELISA development are unavailable.",
+      "confidence": 0.6,
+      "reason": "The paper describes a measurement/verification assay for candidate protein biomarkers in serum but does not claim or demonstrate that SLPI (or other proteins) functions as a diagnostic biomarker (i.e., that it discriminates cases from controls clinically). Therefore 'diagnostic' is not supported by the provided text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "quantification/assay of secretory leukocyte peptidase inhibitor in serum (no direction of change stated)",
+      "supporting_sentence": "A linear response was obtained from a multiplex spiking experiment in normal human sera for secretory leukocyte peptidase inhibitor (4-500 ng/ml), tissue factor pathway inhibitor (TFPI) (42-1000 ng/ml), tissue factor pathway inhibitor 2 (TFPI2) (2-250 ng/ml), and metalloproteinase inhibitor 1 (TIMP1) (430-1000 ng/ml).",
+      "confidence": 0.65,
+      "reason": "The paper reports the ability to quantify SLPI in serum and that expression levels in lung cancer patient sera were assayed, but it does not state that SLPI expression is increased in patient samples. The specific claim 'increased expression of SLPI' is not supported by the provided text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The expression level of the proteins in lung cancer patient sera was assayed by an immunoaffinity-multiple reaction monitoring method, and the results were comparable with those obtained from ELISA.",
+      "confidence": 0.6,
+      "reason": "The supplied value 'not_specified' is outside the allowed controlled vocabulary. The paper reports quantification/assay of protein levels but does not state a directional change (increased/decreased) for SLPI, so none of the specific controlled values (increased, decreased, presence of, absence of, differential) can be confidently assigned based on the text alone."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "expression",
+      "supporting_sentence": "The expression level of the proteins in lung cancer patient sera was assayed by an immunoaffinity-multiple reaction monitoring method, and the results were comparable with those obtained from ELISA.",
+      "confidence": 0.85,
+      "reason": "The original value 'not_specified' is not an allowed controlled-vocabulary value. The paper explicitly refers to 'expression level' of proteins in sera, so the allowed aspect 'expression' (or 'level') is supported; I propose 'expression' to match the phrasing in the text."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "An immunoaffinity-mass spectrometry-based approach has been developed using antibodies to enrich proteins of interest from sera followed by mass spectrometry-based quantification.",
+      "confidence": 0.9,
+      "reason": "The provided evidence statement matches the paper's description: an immunoaffinity-mass spectrometry-based method was used to quantify protein biomarkers from serum samples (the paper applies this to sera from lung cancer patients). Specific methodological details and comparisons to ELISA are present in the text and are consistent with the evidence sentence."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: unsupported",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.60)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.65)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.60)",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

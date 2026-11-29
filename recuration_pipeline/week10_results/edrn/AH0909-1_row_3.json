@@ -1,0 +1,151 @@
+{
+  "record": {
+    "biomarker_id": "AH0909-1",
+    "biomarker_index": "1",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "osteopontin",
+    "assessed_biomarker_entity_id": "UPKB:P10451",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18258665",
+    "evidence": "None of the biomarkers by themselves were good enough to differentiate healthy versus cancer cells.",
+    "biomarker": "differential level of osteopontin",
+    "biomarker_controlled_vocab": "differential level of osteopontin [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 3,
+      "biomarker_id": "AH0909-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 3,
+      "biomarker_id": "AH0909-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "differential",
+      "reason": "The biomarker is described as 'differential level of osteopontin', so 'differential' matches the record's wording."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "The biomarker is described as a \"differential level of osteopontin,\" so the aspect refers to the analyte level."
+    }
+  ],
+  "paper": {
+    "pmid": "18258665",
+    "pmcid": null,
+    "title": "Diagnostic markers for early detection of ovarian cancer.",
+    "abstract": "Early detection would significantly decrease the mortality rate of ovarian cancer. In this study, we characterize and validate the combination of six serum biomarkers that discriminate between disease-free and ovarian cancer patients with high efficiency.\nWe analyzed 362 healthy controls and 156 newly diagnosed ovarian cancer patients. Concentrations of leptin, prolactin, osteopontin, insulin-like growth factor II, macrophage inhibitory factor, and CA-125 were determined using a multiplex, bead-based, immunoassay system. All six markers were evaluated in a training set (181 samples from the control group and 113 samples from OC patients) and a test set (181 sample control group and 43 ovarian cancer).\nMultiplex and ELISA exhibited the same pattern of expression for all the biomarkers. None of the biomarkers by themselves were good enough to differentiate healthy versus cancer cells. However, the combination of the six markers provided a better differentiation than CA-125. Four models with <2% classification error in training sets all had significant improvement (sensitivity 84%-98% at specificity 95%) over CA-125 (sensitivity 72% at specificity 95%) in the test set. The chosen model correctly classified 221 out of 224 specimens in the test set, with a classification accuracy of 98.7%.\nWe describe the first blood biomarker test with a sensitivity of 95.3% and a specificity of 99.4% for the detection of ovarian cancer. Six markers provided a significant improvement over CA-125 alone for ovarian cancer detection. Validation was performed with a blinded cohort. This novel multiplex platform has the potential for efficient screening in patients who are at high risk for ovarian cancer.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Concentrations of leptin, prolactin, osteopontin, insulin-like growth factor II, macrophage inhibitory factor, and CA-125 were determined using a multiplex, bead-based, immunoassay system.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly lists osteopontin among the measured markers."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.35,
+      "reason": "The source text lists osteopontin as a measured marker but does not state its molecular type (e.g., protein). The paper does not provide text explicitly declaring osteopontin to be a 'protein', so this field cannot be verified from the supplied text alone."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "ovarian cancer",
+      "supporting_sentence": "We analyzed 362 healthy controls and 156 newly diagnosed ovarian cancer patients.",
+      "confidence": 0.95,
+      "reason": "The paper addresses ovarian cancer (not breast cancer). The supplied record's condition ('breast cancer') is contradicted by the source; 'ovarian cancer' is the correct condition supported by the text."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.3,
+      "reason": "The field is empty in the record and the source text does not make a statement that fills this field (e.g., diagnostic/prognostic/risk). No claim to validate."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "osteopontin included in a six-marker panel that together differentiated ovarian cancer from healthy controls",
+      "supporting_sentence": "Concentrations of leptin, prolactin, osteopontin, insulin-like growth factor II, macrophage inhibitory factor, and CA-125 were determined using a multiplex, bead-based, immunoassay system.",
+      "confidence": 0.6,
+      "reason": "The paper shows osteopontin was measured and was part of a six-marker panel that improved discrimination, but it does not state that osteopontin alone has a differential level that distinguishes healthy vs cancer. The original phrase 'differential level of osteopontin' implies osteopontin alone differentiates cases, which is not supported by the supplied text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.4,
+      "reason": "The source does not specify whether any individual marker (including osteopontin) is increased, decreased, present/absent, or otherwise directionally changed. Therefore no controlled-vocabulary change_type can be confirmed from the supplied text."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "level",
+      "supporting_sentence": "Concentrations of leptin, prolactin, osteopontin, insulin-like growth factor II, macrophage inhibitory factor, and CA-125 were determined using a multiplex, bead-based, immunoassay system.",
+      "confidence": 0.75,
+      "reason": "The paper reports measured 'concentrations' of the markers, which corresponds to the controlled vocabulary term 'level'. However the original record value ('not_specified') is not an allowed vocabulary term, so the field as given is not supported and a rewrite to 'level' is proposed."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "None of the biomarkers by themselves were good enough to differentiate healthy versus cancer cells.",
+      "confidence": 0.9,
+      "reason": "The supplied evidence statement matches a sentence verbatim from the source text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.35)",
+    "condition: unsupported",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.30)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.60)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.40)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.75)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

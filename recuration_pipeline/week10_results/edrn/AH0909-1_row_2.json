@@ -1,0 +1,149 @@
+{
+  "record": {
+    "biomarker_id": "AH0909-1",
+    "biomarker_index": "1",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "osteopontin",
+    "assessed_biomarker_entity_id": "UPKB:P10451",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:16795078",
+    "evidence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+    "biomarker": "differential level of osteopontin",
+    "biomarker_controlled_vocab": "differential level of osteopontin [biomarker_term_in_review]",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "no_legacy_biomarker_id",
+    "tag": "",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 2,
+      "biomarker_id": "AH0909-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 2,
+      "biomarker_id": "AH0909-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "differential",
+      "reason": "The biomarker and controlled_vocab state 'differential level of osteopontin', so the change type should be 'differential'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "The biomarker is described as a 'differential level of osteopontin', so the aspect pertains to the analyte's level."
+    }
+  ],
+  "paper": {
+    "pmid": "16795078",
+    "pmcid": "PMC2766267",
+    "title": "Cellular and molecular parameters of mesothelioma.",
+    "abstract": "Malignant mesotheliomas (MM) are neoplasms arising from mesothelial cells that line the body cavities, most commonly the pleural and peritoneal cavities. Although traditionally recognized as associated with occupational asbestos exposures, MMs can appear in individuals with no documented exposures to asbestos fibers, and emerging data suggest that genetic susceptibility and simian virus 40 (SV40) infections also facilitate the development of MMs. Both asbestos exposure and transfection of human mesothelial cells with SV40 large and small antigens (Tag, tag) cause genetic modifications and cell signaling events, most notably the induction of cell survival pathways and activation of receptors, and other proteins that favor the growth and establishment of MMs as well as their resistance to chemotherapy. Recent advances in high-throughput technologies documenting gene and protein expression in patients and animal models of MMs can now be validated in human MM tissue arrays. These have revealed expression profiles that allow more accurate diagnosis and prognosis of MMs. More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs. These mechanistic approaches offer new hope for early detection and treatment of these devastating tumors.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "ncbi"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly names osteopontin as one of two serum proteomics candidates potentially useful for screening for malignant mesothelioma."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.8,
+      "reason": "The entity was identified by 'serum proteomics' and is listed alongside 'serum mesothelin-related protein', indicating the paper treats osteopontin as a protein-level candidate."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "Malignant mesotheliomas (MM)",
+      "supporting_sentence": "Malignant mesotheliomas (MM) are neoplasms arising from mesothelial cells that line the body cavities, most commonly the pleural and peritoneal cavities.",
+      "confidence": 0.95,
+      "reason": "The cited paper discusses malignant mesotheliomas (MM); it does not mention breast cancer. The record's condition 'breast cancer' is not supported by the source text."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "screening",
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.7,
+      "reason": "The paper states the candidates are 'potentially useful in screening individuals for MMs', which suggests a screening role; however the record left this field empty, so it cannot be considered supported as-is. I propose setting the role to 'screening' to match the paper's language."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "osteopontin (serum biomarker candidate for malignant mesothelioma)",
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.6,
+      "reason": "The paper names osteopontin as a candidate identified by serum proteomics and potentially useful for screening MMs, but it does not state 'differential level of osteopontin' or provide details about the nature of the change (e.g., increased or decreased levels). Thus the specific phrasing 'differential level of osteopontin' is not supported."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "differential",
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.6,
+      "reason": "The record's value 'not_specified' is outside the allowed controlled vocabulary. The paper does not specify directionality (increased/decreased) or presence/absence; it only reports candidates from proteomics. 'Differential' is the closest allowed term but the paper does not explicitly state a differential change or its direction."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "level",
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.6,
+      "reason": "The original value 'not_specified' is not in the allowed vocabulary. The paper refers to serum proteomics identifying candidate proteins, which implies measurement of protein 'level' in serum; however the paper does not explicitly state 'level' vs. other aspects, so this assignment is a best-fit rather than explicitly stated."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "More importantly, serum proteomics has revealed two new candidates (osteopontin and serum mesothelin-related protein or SMRP) potentially useful in screening individuals for MMs.",
+      "confidence": 0.95,
+      "reason": "The evidence string is verbatim present in the source text and the factual claims in that sentence (identification by serum proteomics of osteopontin and SMRP as candidates potentially useful for screening for MMs) are directly supported by the paper."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: unsupported",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.70)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.60)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.60)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.60)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}
