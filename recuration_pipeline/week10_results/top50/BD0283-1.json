@@ -1,0 +1,130 @@
+{
+  "record": {
+    "biomarker_id": "BD0283-1",
+    "biomarker_index": "90",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:21890455",
+    "evidence": "TLR9 agonist immunomodulatory oligonucleotide (IMO) led to inhibited survival of LS174T colorectal cancer and AsPC1 pancreatic cancer cell lines with KRAS mutations.",
+    "biomarker": "presence of mutation in KRAS",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::presence:of:mutation:in sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0283-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 95,
+      "biomarker_id": "BD0283-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a mutation in KRAS and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "21890455",
+    "pmcid": null,
+    "title": "Toll-like receptor 9 agonist IMO cooperates with cetuximab in K-ras mutant colorectal and pancreatic cancers.",
+    "abstract": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer. We previously showed that the novel Toll-like receptor 9 (TLR9) agonist immunomodulatory oligonucleotide (IMO) has a strong in vivo activity in colorectal cancer models by interfering with EGFR-related signaling and synergizing with the anti-EGFR monoclonal antibody cetuximab.\nIn the present study, we investigated, both in vitro and in vivo, the antitumor effect of IMO alone or in combination with cetuximab in subcutaneous colon and orthotopic pancreatic cancer models harboring K-Ras mutations and resistance to EGFR inhibitors.\nWe showed that IMO was able to significantly restore the sensitivity of K-Ras mutant cancer cells to cetuximab, producing a marked inhibition of cell survival and a complete suppression of mitogen-activated protein kinase phosphorylation, when used in combination with cetuximab. IMO interfered with EGFR-dependent signaling, modulating the functional interaction between TLR9 and EGFR. In vivo, IMO plus cetuximab combination caused a potent and long-lasting cooperative antitumor activity in LS174T colorectal cancer and in orthotopic AsPC1 pancreatic cancer. The capability of IMO to restore cetuximab sensitivity was further confirmed by using K-Ras mutant colorectal cancer cell models obtained through homologous recombination technology.\nWe showed that IMO markedly inhibits growth of K-Ras mutant colon and pancreatic cancers in vitro and in nude mice and cooperates with cetuximab via multiple mechanisms of action. Therefore, we propose IMO plus cetuximab as a therapeutic strategy for K-Ras wild-type as well for K-Ras mutant, cetuximab-resistant colorectal and pancreatic cancers.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly discusses K-Ras somatic mutations as a biomarker; the entity 'KRAS' (K-Ras) is clearly the subject of the study."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The text refers to K-Ras somatic mutations and K-Ras mutant cancer cells, which indicates the entity is a gene (sequence variation in K-Ras)."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In vivo, IMO plus cetuximab combination caused a potent and long-lasting cooperative antitumor activity in LS174T colorectal cancer and in orthotopic AsPC1 pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly studies K-Ras mutations in colorectal cancer (LS174T model is named) among other cancer types."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive (resistance to EGFR inhibitors)",
+      "supporting_sentence": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The paper describes K-Ras somatic mutations as a predictive biomarker for resistance to EGFR inhibitors, not as a 'risk' biomarker. 'Risk' implies association with disease occurrence or susceptibility, which is not stated here."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names K-Ras somatic mutations as the biomarker; 'presence of mutation in KRAS' corresponds to this."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The paper refers to the presence of somatic mutations in K-Ras; 'presence of' is consistent with the text."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "K-Ras somatic mutations are a strong predictive biomarker for resistance to epidermal growth factor receptor (EGFR) inhibitors in patients with colorectal and pancreatic cancer.",
+      "confidence": 0.85,
+      "reason": "The record used 'not_specified', which is not an allowed vocabulary value. The paper specifically discusses 'somatic mutations' (sequence variations), so the appropriate allowed value would be 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "IMO inhibited growth of K-Ras mutant colon and pancreatic cancers in vitro and in vivo, and IMO plus cetuximab caused potent antitumor activity in LS174T (colorectal) and AsPC1 (pancreatic) models; the marked inhibition of cell survival was reported when IMO was used in combination with cetuximab.",
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The submitted evidence statement claims that IMO alone 'led to inhibited survival of LS174T colorectal cancer and AsPC1 pancreatic cancer cell lines with KRAS mutations.' The paper supports that: (a) IMO inhibits growth of K-Ras mutant cancers in vitro and in vivo, (b) IMO plus cetuximab caused potent antitumor activity in LS174T and AsPC1 models, and (c) marked inhibition of cell survival is reported when IMO is used in combination with cetuximab. However, the paper does not clearly support the specific claim that IMO alone inhibited survival of the named cell lines in vitro as stated (the named models LS174T and AsPC1 are described in the context of in vivo models and the pronounced inhibition of cell survival is described for the combination with cetuximab). The evidence string also omits experimental details (e.g., doses, whether LS174T and AsPC1 effects were observed in vitro cell lines vs in vivo models, and whether inhibition was due to IMO alone or the IMO+cetuximab combination). Those specifics cannot be verified from the supplied text. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,131 @@
+{
+  "record": {
+    "biomarker_id": "BD0263-1",
+    "biomarker_index": "20",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRAF",
+    "assessed_biomarker_entity_id": "NCBI:673",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:25673558",
+    "evidence": "Predictive role of BRAF mutations in patients with advanced colorectal cancer receiving cetuximab and panitumumab: a meta-analysis",
+    "biomarker": "presence of mutation in BRAF",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::presence:of:mutation:in sequence variation in gene BRAF/NCBI:673",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0263-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 20,
+      "biomarker_id": "BD0263-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "The biomarker is described as 'presence of mutation in BRAF' and mod_type_vocab is 'sequence variation', so the aspect refers to a sequence variation."
+    }
+  ],
+  "paper": {
+    "pmid": "25673558",
+    "pmcid": null,
+    "title": "Predictive role of BRAF mutations in patients with advanced colorectal cancer receiving cetuximab and panitumumab: a meta-analysis.",
+    "abstract": "Wild type RAS (RAS-wt) status is predictive of the activities of the anti-epidermal growth factor receptor (EGFR) monoclonal antibodies cetuximab (C) and panitumumab (P). We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.\nRandomised trials that compared C or P plus chemotherapy (or C or P monotherapy) with standard therapy or best supportive care (BSC) were included. We used published hazard ratios (HRs) if they were available, or we derived treatment estimates from other survival data. Pooled estimates of the treatment efficacy of anti-EGFR-based therapy with C or P for the RAS-wt/BRAF-mut subgroup were calculated with the random-effect inverse variance weighted method. All statistical tests were two-sided.\nNine phase III trials and one phase II trial (six first-line and two second-line trials, plus two trials involving chemorefractory patients), that included 463 RAS-wt/BRAF-mut CRC patients, were analysed. Overall, the addition of C or P treatment in the BRAF-mut subgroup did not significantly improve PFS (HR, 0.88; 95% confidence interval (CI), 0.67-1.14; p=0.33), OS (HR, 0.91; 95% CI, 0.62-1.34; p=0.63) and ORR (relative risk, 1.31; 95% CI 0.83-2.08, p=0.25) compared with control regimens.\nC- or P-based therapy did not increase the benefit of standard therapy or the BSC in RAS-wt/BRAF-mut CRC patients. These findings support BRAF mutation assessment before initiation of treatment with anti-EGFR monoclonal antibodies.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly refers to BRAF-mutant (BRAF-mut) status in the patient population."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.",
+      "confidence": 0.8,
+      "reason": "The paper discusses BRAF in the context of mutations (BRAF-mutant), which indicates the gene context; 'gene' is an appropriate entity type."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.",
+      "confidence": 0.95,
+      "reason": "The study population is explicitly 'advanced colorectal cancer (CRC) patients.'"
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "C- or P-based therapy did not increase the benefit of standard therapy or the BSC in RAS-wt/BRAF-mut CRC patients.",
+      "confidence": 0.7,
+      "reason": "The record labels the role as 'prognostic;risk'. The paper investigates whether BRAF mutation status predicts benefit from anti-EGFR therapy (a predictive role) and does not present evidence of a prognostic or 'risk' association. A more accurate role based on this paper is 'predictive'."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.",
+      "confidence": 0.9,
+      "reason": "The paper specifically studies patients with BRAF-mutant status (presence of BRAF mutation)."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.",
+      "confidence": 0.9,
+      "reason": "The study concerns the presence of BRAF mutations (i.e., presence of sequence variants), so the controlled term 'presence of' is appropriate and supported."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "We examined the impact of C and P on progression-free survival (PFS), overall survival (OS) and overall response rate (ORR) in advanced colorectal cancer (CRC) patients who have RAS-wt/BRAF-mutant (BRAF-mut) status.",
+      "confidence": 0.85,
+      "reason": "'not_specified' is not an allowed value in the controlled vocabulary (allowed values: level, expression, sequence variation, modification). The paper is about BRAF mutations, which maps to the allowed value 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "Meta-analysis found no significant benefit of cetuximab or panitumumab in RAS-wt/BRAF-mut advanced colorectal cancer (PFS HR 0.88; 95% CI 0.67-1.14; OS HR 0.91; 95% CI 0.62-1.34; ORR RR 1.31; 95% CI 0.83-2.08).",
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The record's evidence string (the paper title) implies a 'predictive role' for BRAF mutations. The paper itself reports pooled estimates showing no significant improvement in PFS, OS, or ORR with anti-EGFR therapy in RAS-wt/BRAF-mut patients, so the title alone overstates a positive predictive effect. The proposed rewrite summarizes the paper's actual findings with reported effect estimates. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "best_biomarker_role: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

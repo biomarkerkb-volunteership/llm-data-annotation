@@ -1,0 +1,59 @@
+{
+  "record": {
+    "biomarker_id": "AN5332-1",
+    "biomarker_index": "49",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:",
+    "evidence": "In KRAS wild types, carriers of BRAF and NRAS mutations had a significantly lower response rate than did BRAF and NRAS wild types, with a response rate of 8.3% (2/24) in carriers of BRAF mutations versus 38.0% in BRAF wild types (124/326; OR 0.15, 95% CI 0.02-0.51; p=0.0012); and 7.7% (1/13) in carriers of NRAS mutations versus 38.1% in NRAS wild types (110/289; OR 0.14, 0.007-0.70; p=0.013).",
+    "biomarker": "KRAS G12A mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::G12A sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5332-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 49,
+      "biomarker_id": "AN5332-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a G12A sequence variation in gene KRAS and mod_type_vocab is 'sequence variation', so the aspect measured is the sequence variation."
+    }
+  ],
+  "paper": {
+    "status": "unresolved",
+    "reason": "missing_pmid",
+    "evidence_source": "PubMed:"
+  },
+  "validation_results": [],
+  "needs_human_review": true,
+  "review_reasons": [
+    "PubMed retrieval failed: missing_pmid",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,116 @@
+{
+  "record": {
+    "biomarker_id": "AN6697-1",
+    "biomarker_index": "36",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Insulin-like growth factor 2 mRNA-binding protein 3",
+    "assessed_biomarker_entity_id": "UPKB:O00425",
+    "assessed_entity_type": "protein",
+    "condition": "kidney cancer",
+    "condition_id": "DOID:263",
+    "best_biomarker_role": "prognostic",
+    "specimen": "kidney",
+    "specimen_id": "UBERON:0002113",
+    "loinc_code": "",
+    "evidence_source": "PubMed:30650187",
+    "evidence": "IMP3 concentration was significantly elevated in plasma samples of tumor patients compared to healthy controls (p=0.015). IMP3 mRNA expression was significantly higher in Renal Cell Carcinoma (RCC) tissues compared to tumor neighboring normal tissues (p=0.001). high IMP3 plasma concentration was an independent risk factor of Overall Survival, OS, (p=0.002) and DSS (p=0.039) and elevated IMP3 mRNA expression levels were independently associated with poor DSS (p=0.047).",
+    "biomarker": "increased IGF2BP3 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein IGF2BP3/UPKB:O00425",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6697-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "30650187",
+    "pmcid": null,
+    "title": "Circulating and tissue IMP3 levels are correlated with poor survival in renal cell carcinoma.",
+    "abstract": "Tissue protein expression of IMP3 is emerging as a promising prognostic factor in renal cell carcinoma (RCC). The most commonly used immunohistochemical (IHC) antibody has been criticized for its low specificity. In addition, blood levels of IMP3 have not yet been analyzed in RCC. Therefore, we compared the prognostic performance of two different IMP3 IHC antibodies and assessed the prognostic relevance of IMP3 plasma levels in RCC. IMP3 levels were assessed in an overall number of 425 RCC (344× clear cell [ccRCC], 63× papillary [pRCC], 18× chromophobe [chRCC]) patients in three partly overlapping cohorts. Plasma IMP3 concentrations were determined by ELISA in 98 RCC (79× ccRCC, 15× pRCC, 4× chRCC) patients and 20 controls. IMP3 mRNA expression levels were analyzed in 73 frozen tissue samples (55× ccRCC, 12× pRCC, 6× chRCC), while protein expressions were assessed in 366 FFPE samples (294× ccRCC, 56× pRCC, 16× chRCC) using the M3626 and N-19 antibodies. IMP3 plasma and mRNA expression levels were significantly higher in patients compared to controls and in high-grade compared to low-grade tumors. In addition, IMP3 plasma and tissue protein levels (by M3626) were higher and IMP3 mRNA expression levels tended to be higher in patients with distant metastasis. Multivariate analyses in clear cell RCC revealed high IMP3 plasma concentration and mRNA expression as independent predictors of disease-specific survival. IMP3 immunostainings by M3626 but not by N-19 were independently associated with poor overall and disease-specific survival. High plasma and tissue levels of IMP3 are independently associated with poor RCC prognosis. The applied antibody significantly impacts the prognostic performance of analysis. IMP3 analysis may improve risk-stratification of RCC patients and therefore could help to optimize therapeutic and follow-up decisions.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "IMP3",
+      "supporting_sentence": "Tissue protein expression of IMP3 is emerging as a promising prognostic factor in renal cell carcinoma (RCC).",
+      "confidence": 0.8,
+      "reason": "The paper repeatedly refers to IMP3, but the full name 'Insulin-like growth factor 2 mRNA-binding protein 3' (IGF2BP3) is not written out in the supplied text. Because the exact full name in the record is not present in the source, the record's full entity string cannot be fully verified. The suggested rewrite uses the exact term used in the paper."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Tissue protein expression of IMP3 is emerging as a promising prognostic factor in renal cell carcinoma (RCC).",
+      "confidence": 0.9,
+      "reason": "The source explicitly describes IMP3 in the context of 'Tissue protein expression', supporting that the assessed entity type is 'protein'."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Tissue protein expression of IMP3 is emerging as a promising prognostic factor in renal cell carcinoma (RCC).",
+      "confidence": 0.9,
+      "reason": "The paper studies IMP3 in renal cell carcinoma (RCC), which corresponds to the record's 'kidney cancer' condition."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "High plasma and tissue levels of IMP3 are independently associated with poor RCC prognosis.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly characterizes IMP3 levels as being 'independently associated with poor RCC prognosis' and discusses prognostic performance, supporting the 'prognostic' role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "increased IMP3 level",
+      "supporting_sentence": "IMP3 plasma and mRNA expression levels were significantly higher in patients compared to controls and in high-grade compared to low-grade tumors.",
+      "confidence": 0.75,
+      "reason": "The paper reports increased IMP3 (the acronym used throughout) plasma and mRNA levels in patients versus controls, which supports the concept of increased IMP3 levels. However, the record uses the name 'IGF2BP3' which is not spelled out in the supplied text; therefore the exact biomarker string ('IGF2BP3') cannot be fully verified. The proposed rewrite matches the paper's terminology ('IMP3')."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "IMP3 plasma and mRNA expression levels were significantly higher in patients compared to controls and in high-grade compared to low-grade tumors.",
+      "confidence": 0.9,
+      "reason": "The source states IMP3 levels/expressions were 'significantly higher' in patients vs controls and in high-grade vs low-grade tumors, supporting the controlled-vocabulary value 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "IMP3 plasma and mRNA expression levels were significantly higher in patients compared to controls and in high-grade compared to low-grade tumors.",
+      "confidence": 0.9,
+      "reason": "The paper discusses 'levels' and 'mRNA expression levels' of IMP3, which matches the controlled-vocabulary aspect 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "IMP3 plasma and mRNA expression levels were significantly higher in patients compared to controls and in high-grade compared to low-grade tumors.",
+      "confidence": 0.6,
+      "reason": "Several specific factual claims in the record cannot be verified from the supplied text. The paper does support that IMP3 plasma concentrations were measured in 98 RCC patients and 20 controls and that 'IMP3 plasma and mRNA expression levels were significantly higher in patients compared to controls' and that 'Multivariate analyses in clear cell RCC revealed high IMP3 plasma concentration and mRNA expression as independent predictors of disease-specific survival.' However, the supplied text does NOT include the numerical p-values reported in the record (p=0.015, p=0.001, p=0.002, p=0.039, p=0.047), does not explicitly state a comparison of IMP3 mRNA expression in 'RCC tissues compared to tumor neighboring normal tissues' (the text only gives overall sample counts and comparisons to controls/high-grade vs low-grade), and does not state that high IMP3 plasma concentration was an independent risk factor for Overall Survival (OS) — the text only links IMP3 immunostaining by one antibody to poor overall survival. Because these specific numerical results and some exact comparisons are absent from the supplied excerpt, the evidence field cannot be fully verified."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.75)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.60)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

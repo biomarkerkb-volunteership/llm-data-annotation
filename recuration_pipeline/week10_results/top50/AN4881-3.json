@@ -1,0 +1,131 @@
+{
+  "record": {
+    "biomarker_id": "AN4881-3",
+    "biomarker_index": "64",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "CDKN2A",
+    "assessed_biomarker_entity_id": "NCBI:1029",
+    "assessed_entity_type": "gene",
+    "condition": "pancreatic cancer",
+    "condition_id": "DOID:1793",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:35100714",
+    "evidence": "Palbociclib monotherapy does not have clinical activity in patients with advanced pancreatic or biliary cancers with CDKN2A loss or mutation",
+    "biomarker": "CDKN2A mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::mutation sequence variation in gene CDKN2A/NCBI:1029",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4881-3",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 64,
+      "biomarker_id": "AN4881-3",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record indicates a mutation/sequence variation in CDKN2A (biomarker_controlled_vocab and mod_type_vocab = 'sequence variation'), so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "35100714",
+    "pmcid": null,
+    "title": "Palbociclib in Patients With Pancreatic and Biliary Cancer With CDKN2A Alterations: Results From the Targeted Agent and Profiling Utilization Registry Study.",
+    "abstract": "The Targeted Agent and Profiling Utilization Registry (TAPUR) Study identifies signals of antitumor activity of commercially available targeted agents in patients with advanced cancers that harbor genomic alterations known as drug targets. In this article, data from two cohorts of patients with pancreatic and biliary cancers with CDKN2A loss or mutation treated with palbociclib are reported.\nEligible patients age 12 years and older with advanced measurable or evaluable solid tumors are provided treatment according to protocol-specified genomic matching rules. The primary study end point is objective response or stable disease of at least 16 weeks duration. For each cohort, a Simon two-stage design was used with a futility evaluation after 10 patients. Secondary end points include safety, progression-free survival (PFS), and overall survival (OS).\nBetween July 2016 and November 2017, 12 and 10 patients with pancreatic and biliary cancer, respectively, with CDKN2A loss or mutation were treated with palbociclib. Twenty evaluable patients (10 per cohort) were included in the analysis. No patients had objective response or stable disease at 16 weeks, and both cohorts were closed. Two patients, neither with response, were determined to be ineligible. All patients were evaluated for safety, PFS, and OS. A median PFS of 7.2 weeks (90% CI, 4.0 to 8.0 weeks) and median OS of 12.4 weeks (90% CI, 4.7 to 23.1 weeks) were observed in the pancreatic cohort. A median PFS of 7.3 weeks (90% CI, 3.9 to 7.9 weeks) and median OS of 11.1 weeks (90% CI, 5.1 to 14.0 weeks) were observed in the biliary cohort. No unexpected toxicities were observed.\nPalbociclib monotherapy does not have clinical activity in patients with advanced pancreatic or biliary cancers with CDKN2A loss or mutation. Toxicity is similar to reported experience with palbociclib in other tumor types.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this article, data from two cohorts of patients with pancreatic and biliary cancers with CDKN2A loss or mutation treated with palbociclib are reported.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly focuses on CDKN2A alterations (loss or mutation) in the studied cohorts."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "gene",
+      "supporting_sentence": "The Targeted Agent and Profiling Utilization Registry (TAPUR) Study identifies signals of antitumor activity of commercially available targeted agents in patients with advanced cancers that harbor genomic alterations known as drug targets.",
+      "confidence": 0.4,
+      "reason": "The paper describes CDKN2A alterations and genomic alterations generally but does not explicitly label CDKN2A as a 'gene' in the supplied text. The proposed rewrite 'gene' fits domain knowledge but is not explicitly stated in the provided excerpts."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Between July 2016 and November 2017, 12 and 10 patients with pancreatic and biliary cancer, respectively, with CDKN2A loss or mutation were treated with palbociclib.",
+      "confidence": 0.95,
+      "reason": "The paper reports a pancreatic cancer cohort (12 patients) with CDKN2A loss or mutation treated with palbociclib."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.9,
+      "reason": "The paper reports treatment outcomes (lack of clinical activity of palbociclib) in patients with CDKN2A alterations; it does not present evidence that CDKN2A alterations function as a 'risk' biomarker (i.e., associate with disease risk). The study addresses treatment response, not risk of disease occurrence."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this article, data from two cohorts of patients with pancreatic and biliary cancers with CDKN2A loss or mutation treated with palbociclib are reported.",
+      "confidence": 0.9,
+      "reason": "The source explicitly refers to CDKN2A loss or mutation as the genomic alteration evaluated; 'CDKN2A mutation' is directly mentioned as part of the cohorts."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Between July 2016 and November 2017, 12 and 10 patients with pancreatic and biliary cancer, respectively, with CDKN2A loss or mutation were treated with palbociclib.",
+      "confidence": 0.9,
+      "reason": "The paper describes the presence of CDKN2A loss or mutation in enrolled patients, consistent with the 'presence of' change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "In this article, data from two cohorts of patients with pancreatic and biliary cancers with CDKN2A loss or mutation treated with palbociclib are reported.",
+      "confidence": 0.85,
+      "reason": "The supplied vocabulary does not include 'not_specified'. The paper describes 'loss or mutation', which corresponds to the allowed aspect 'sequence variation'; therefore 'sequence variation' is the appropriate rewrite. The paper does not use the controlled-vocabulary term itself."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Palbociclib monotherapy does not have clinical activity in patients with advanced pancreatic or biliary cancers with CDKN2A loss or mutation.",
+      "confidence": 0.95,
+      "reason": "The exact sentence appears in the source text and supports the evidence claim that palbociclib monotherapy lacked clinical activity in these patients."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.40)",
+    "best_biomarker_role: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

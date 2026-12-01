@@ -1,0 +1,130 @@
+{
+  "record": {
+    "biomarker_id": "AN5337-2",
+    "biomarker_index": "22",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:20978259",
+    "evidence": "Association of KRAS p.G13D mutation with outcome in patients with chemotherapy-refractory metastatic colorectal cancer treated with cetuximab",
+    "biomarker": "KRAS G12V mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::G12V sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5337-2",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 22,
+      "biomarker_id": "AN5337-2",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of the KRAS G12V mutation and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "20978259",
+    "pmcid": null,
+    "title": "Association of KRAS p.G13D mutation with outcome in patients with chemotherapy-refractory metastatic colorectal cancer treated with cetuximab.",
+    "abstract": "Patients with metastatic colorectal cancer who have KRAS codon 12- or KRAS codon 13-mutated tumors are presently excluded from treatment with the anti-epidermal growth factor receptor monoclonal antibody cetuximab.\nTo test the hypothesis that KRAS codon 13 mutations are associated with a better outcome after treatment with cetuximab than observed with other KRAS mutations.\nWe studied the association between KRAS mutation status (p.G13D vs other KRAS mutations) and response and survival in a pooled data set of 579 patients with chemotherapy-refractory colorectal cancer treated with cetuximab between 2001 and 2008. Patients were included in the CO.17, BOND, MABEL, EMR202600, EVEREST, BABEL, or SALVAGE clinical trials or received off-study treatment. Univariate and multivariate analyses, adjusting for possible prognostic factors and data set, were performed. The effect of the different mutations was studied in vitro by constructing isogenic cell lines with wild-type KRAS, p.G12V, or p.G13D mutant alleles and treating them with cetuximab.\nThe main efficacy end point was overall survival. Secondary efficacy end points were response rate and progression-free survival.\nIn comparison with patients with other KRAS-mutated tumors, patients with p.G13D-mutated tumors (n = 32) treated with cetuximab had longer overall survival (median, 7.6 [95% confidence interval {CI}, 5.7-20.5] months vs 5.7 [95% CI, 4.9-6.8] months; adjusted hazard ratio [HR], 0.50; 95% CI, 0.31-0.81; P = .005) and longer progression-free survival (median, 4.0 [95% CI, 1.9-6.2] months vs 1.9 [95% CI, 1.8-2.8] months; adjusted HR, 0.51; 95% CI, 0.32-0.81; P = .004). There was a significant interaction between KRAS mutation status (p.G13D vs other KRAS mutations) and overall survival benefit with cetuximab treatment (adjusted HR, 0.30; 95% CI, 0.14-0.67; P = .003). In vitro and mouse model analysis showed that although p.G12V-mutated colorectal cells were insensitive to cetuximab, p.G13D-mutated cells were sensitive, as were KRAS wild-type cells.\nIn this analysis, use of cetuximab was associated with longer overall and progression-free survival among patients with chemotherapy-refractory colorectal cancer with p.G13D-mutated tumors than with other KRAS-mutated tumors. Evaluation of cetuximab therapy in these tumors in prospective randomized trials may be warranted.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Patients with metastatic colorectal cancer who have KRAS codon 12- or KRAS codon 13-mutated tumors are presently excluded from treatment with the anti-epidermal growth factor receptor monoclonal antibody cetuximab.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly discusses KRAS codon 12 and 13 mutations and refers to KRAS across the study, so the assessed biomarker entity 'KRAS' is directly supported."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We studied the association between KRAS mutation status (p.G13D vs other KRAS mutations) and response and survival in a pooled data set of 579 patients with chemotherapy-refractory colorectal cancer treated with cetuximab between 2001 and 2008.",
+      "confidence": 0.9,
+      "reason": "The paper discusses 'KRAS mutation status' and specific KRAS mutant alleles (p.G13D, p.G12V), which supports treating KRAS as a gene-level entity."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We studied the association between KRAS mutation status (p.G13D vs other KRAS mutations) and response and survival in a pooled data set of 579 patients with chemotherapy-refractory colorectal cancer treated with cetuximab between 2001 and 2008.",
+      "confidence": 0.95,
+      "reason": "The study population is explicitly described as patients with chemotherapy-refractory colorectal cancer, matching the condition."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "In this analysis, use of cetuximab was associated with longer overall and progression-free survival among patients with chemotherapy-refractory colorectal cancer with p.G13D-mutated tumors than with other KRAS-mutated tumors.",
+      "confidence": 0.9,
+      "reason": "The paper reports that KRAS p.G13D status is associated with differential benefit from cetuximab (treatment outcome), which indicates a predictive (or possibly prognostic) role. It does not support labeling the biomarker role as 'risk' (which implies association with disease incidence or likelihood), so 'risk' is not supported. 'Predictive' is a more accurate rewrite."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": "KRAS p.G13D mutation",
+      "supporting_sentence": "In vitro and mouse model analysis showed that although p.G12V-mutated colorectal cells were insensitive to cetuximab, p.G13D-mutated cells were sensitive, as were KRAS wild-type cells.",
+      "confidence": 0.9,
+      "reason": "The record names 'KRAS G12V mutation' as the biomarker, but the paper's main positive association is for p.G13D (patients with p.G13D-mutated tumors had better outcomes), while p.G12V-mutated cells were described as insensitive to cetuximab. Therefore the specific claim that KRAS G12V is the relevant biomarker is not supported; 'KRAS p.G13D mutation' is the supported biomarker in this paper."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Patients with metastatic colorectal cancer who have KRAS codon 12- or KRAS codon 13-mutated tumors are presently excluded from treatment with the anti-epidermal growth factor receptor monoclonal antibody cetuximab.",
+      "confidence": 0.9,
+      "reason": "The paper discusses the presence of KRAS codon 12/13 mutations (i.e., presence of a sequence variation), so 'presence of' is an appropriate and supported change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "We studied the association between KRAS mutation status (p.G13D vs other KRAS mutations) and response and survival in a pooled data set of 579 patients with chemotherapy-refractory colorectal cancer treated with cetuximab between 2001 and 2008.",
+      "confidence": 0.8,
+      "reason": "The submitted value 'not_specified' is not among the allowed vocabulary values (level, expression, sequence variation, modification). The paper describes specific KRAS mutations, so 'sequence variation' would be the correct controlled-vocabulary aspect. Because the record uses a disallowed value, this field cannot be accepted as-is."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In comparison with patients with other KRAS-mutated tumors, patients with p.G13D-mutated tumors (n = 32) treated with cetuximab had longer overall survival (median, 7.6 [95% confidence interval {CI}, 5.7-20.5] months vs 5.7 [95% CI, 4.9-6.8] months; adjusted hazard ratio [HR], 0.50; 95% CI, 0.31-0.81; P = .005) and longer progression-free survival (median, 4.0 [95% CI, 1.9-6.2] months vs 1.9 [95% CI, 1.8-2.8] months; adjusted HR, 0.51; 95% CI, 0.32-0.81; P = .004).",
+      "confidence": 0.95,
+      "reason": "The evidence statement claims an association of KRAS p.G13D mutation with outcome in chemotherapy-refractory metastatic colorectal cancer patients treated with cetuximab; the paper explicitly reports longer overall and progression-free survival for p.G13D-mutated tumors treated with cetuximab and provides the relevant statistics, so the evidence summary is supported."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "biomarker: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,129 @@
+{
+  "record": {
+    "biomarker_id": "AN4998-4",
+    "biomarker_index": "56",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "EGFR",
+    "assessed_biomarker_entity_id": "NCBI:1956",
+    "assessed_entity_type": "gene",
+    "condition": "lung non-small cell carcinoma",
+    "condition_id": "DOID:3908",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:24457318",
+    "evidence": "In NSCLC patients treated with EGFR tyrosine kinase inhibitors, the presence of L858R mutation is prognostic for better progression free survival.",
+    "biomarker": "EGFR L858R mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::L858R sequence variation in gene EGFR/NCBI:1956",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4998-4",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 56,
+      "biomarker_id": "AN4998-4",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "The biomarker is an EGFR L858R mutation and mod_type_vocab/biomarker_controlled_vocab indicate a sequence variation, so aspect_type should be 'sequence variation' rather than 'not_specified'."
+    }
+  ],
+  "paper": {
+    "pmid": "24457318",
+    "pmcid": null,
+    "title": "Clinical predictors of response to EGFR tyrosine kinase inhibitors in patients with EGFR-mutant non-small cell lung cancer.",
+    "abstract": "The presence of EGFR (epidermal growth factor receptor) mutations is a robust predictor of EGFR tyrosine kinase inhibitor (TKI) responsiveness. Predictors of EGFR-TKI responsiveness in EGFR-mutant non-small cell lung cancer (NSCLC) patients, however, have not been well investigated. The purpose of this study is to examine predictors of EGFR-TKI responsiveness in EGFR-mutant NSCLC patients.\nSeventy EGFR-mutant NSCLC patients who received EGFR-TKIs in our institution between April 2007 and March 2013 were analyzed retrospectively.\nThe objective response rate was 50.0% (95% confidence interval, CI, 38.6-61.4%) and the disease control rate was 91.4% (95% CI, 82.5-96.0%). The median progression-free survival (PFS) and overall survival were 9.0 (95% CI, 3.92-14.08) and 20.8 months (95% CI, 14.56-27.04), respectively. In multivariate analysis, adenocarcinoma (hazard ratio, HR, 12.25; 95% CI, 37.7-41.10; p < 0.001) and major mutations (deletions in exon 19 and L858R point mutation in exon 21; HR, 2.46; 95% CI, 1.14-5.28; p = 0.022) were significant predictors of longer PFS.\nMajor mutations and adenocarcinoma histology were independent predictors of better treatment outcome in EGFR-mutant NSCLC patients who received EGFR-TKIs. Further well-controlled prospective studies are warranted to confirm our findings.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The presence of EGFR (epidermal growth factor receptor) mutations is a robust predictor of EGFR tyrosine kinase inhibitor (TKI) responsiveness.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly discusses EGFR and EGFR mutations as the entity under study."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The presence of EGFR (epidermal growth factor receptor) mutations is a robust predictor of EGFR tyrosine kinase inhibitor (TKI) responsiveness.",
+      "confidence": 0.8,
+      "reason": "The text refers to EGFR mutations (sequence changes), which supports treating the assessed entity as a gene (sequence-bearing entity)."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Predictors of EGFR-TKI responsiveness in EGFR-mutant non-small cell lung cancer (NSCLC) patients, however, have not been well investigated.",
+      "confidence": 0.9,
+      "reason": "The paper specifically studies EGFR-mutant non-small cell lung cancer (NSCLC) patients."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "prognostic",
+      "supporting_sentence": "In multivariate analysis, adenocarcinoma (hazard ratio, HR, 12.25; 95% CI, 37.7-41.10; p < 0.001) and major mutations (deletions in exon 19 and L858R point mutation in exon 21; HR, 2.46; 95% CI, 1.14-5.28; p = 0.022) were significant predictors of longer PFS.",
+      "confidence": 0.85,
+      "reason": "The paper supports a prognostic role (predictor of longer PFS) for major mutations including L858R. It does not provide evidence that the marker functions as a 'risk' biomarker (i.e., indicating increased risk of an outcome) — risk was not demonstrated or discussed separately."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In multivariate analysis, adenocarcinoma (hazard ratio, HR, 12.25; 95% CI, 37.7-41.10; p < 0.001) and major mutations (deletions in exon 19 and L858R point mutation in exon 21; HR, 2.46; 95% CI, 1.14-5.28; p = 0.022) were significant predictors of longer PFS.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names the L858R point mutation as one of the 'major mutations' associated with longer PFS in patients treated with EGFR-TKIs."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The presence of EGFR (epidermal growth factor receptor) mutations is a robust predictor of EGFR tyrosine kinase inhibitor (TKI) responsiveness.",
+      "confidence": 0.9,
+      "reason": "The study evaluates the presence of EGFR mutations (presence vs absence) as the variable associated with outcome."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "In multivariate analysis, adenocarcinoma (hazard ratio, HR, 12.25; 95% CI, 37.7-41.10; p < 0.001) and major mutations (deletions in exon 19 and L858R point mutation in exon 21; HR, 2.46; 95% CI, 1.14-5.28; p = 0.022) were significant predictors of longer PFS.",
+      "confidence": 0.9,
+      "reason": "The paper studies specific mutations (deletions, point mutation), which corresponds to the controlled vocabulary term 'sequence variation'. The submitted value 'not_specified' is not among the allowed ontology terms, so a rewrite to 'sequence variation' is recommended."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In multivariate analysis, adenocarcinoma (hazard ratio, HR, 12.25; 95% CI, 37.7-41.10; p < 0.001) and major mutations (deletions in exon 19 and L858R point mutation in exon 21; HR, 2.46; 95% CI, 1.14-5.28; p = 0.022) were significant predictors of longer PFS.",
+      "confidence": 0.9,
+      "reason": "The evidence statement claims that presence of L858R is prognostic for better progression-free survival in NSCLC patients treated with EGFR-TKIs; the paper's multivariate analysis explicitly reports that major mutations including L858R predict longer PFS in patients who received EGFR-TKIs."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

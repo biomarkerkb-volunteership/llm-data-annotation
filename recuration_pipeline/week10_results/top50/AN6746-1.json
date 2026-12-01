@@ -1,0 +1,121 @@
+{
+  "record": {
+    "biomarker_id": "AN6746-1",
+    "biomarker_index": "87",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Mucin-16",
+    "assessed_biomarker_entity_id": "UPKB:Q8WXI7",
+    "assessed_entity_type": "protein",
+    "condition": "ovarian cancer",
+    "condition_id": "DOID:2394",
+    "best_biomarker_role": "monitoring",
+    "specimen": "serum",
+    "specimen_id": "UBERON:0001977",
+    "loinc_code": "10334-1",
+    "evidence_source": "PubMed:36189508",
+    "evidence": "HE4 and CA125 serum biomarker monitoring in women with epithelial ovarian cancer",
+    "biomarker": "increased CA-125 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein MUC16/UPKB:Q8WXI7",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0282-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "36189508",
+    "pmcid": null,
+    "title": "HE4 and CA125 serum biomarker monitoring in women with epithelial ovarian cancer.",
+    "abstract": "CA125 is the gold standard serum biomarker for monitoring patients with epithelial ovarian cancer (EOC). Human epididymal protein 4 (HE4) is a novel serum biomarker for EOC patients.\nThe objective of this trial was to examine the utility of measuring serum HE4 levels for monitoring EOC patients and to compare HE4 performance parameters to serum CA125.\nA retrospective trial using residual longitudinal serum samples drawn during treatment and monitoring from EOC patients. Serum CA125 and HE4 levels were analyzed at each time point, and a velocity of change was calculated and correlated with clinical status. The null hypothesis was that HE4 is inferior to CA125, and this was tested using concordance and two-sided Fisher's exact testing. McNemar's test was used to assess the overall agreement of the two assays with the clinical status.\nA total of 129 patients with 272 separate clinical periods and 1739 events (serum samples) were evaluated. Using a 25% change in serum biomarker levels to indicate change in disease status, the accuracy and NPV determined for HE4 versus CA125 were 81.8% versus 82.6% (p = 0.846) and 87.4% versus 89.7% (p = 0.082), respectively. Concordance comparison of HE4 accuracy / CA125 accuracy was 0.990, indicating HE4 was not inferior to CA125 (McNemar's test p-value = 0.522). Performing a velocity of change analysis, the accuracy and NPV determined for HE4 versus CA125 were 78.3% versus 78.6% (p = 0.995) and 74.9% versus 76.3% (p = 0.815), respectively. Concordance comparison of HE4 velocity accuracy / CA125 velocity accuracy was 0.996, again indicating HE4 was not inferior to CA125 (McNemar's test p-value = 0.884). The combination of HE4 and CA125 velocity changes showed a similar accuracy of 81.3% (p = 0.797 compared to HE4 and CA125 alone) and NPV of 81.1% (p≥0.172 compared to HE4 and CA125 alone), and an increased sensitivity of 70.5% (p≤0.070 compared to HE4 and CA125 alone).\nHE4 is equivalent to CA125 for monitoring of EOC patients. The combination of CA125 and HE4 velocities is superior to either marker alone.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.78,
+      "reason": "The source text repeatedly uses the term 'CA125' but does not use the name 'Mucin-16' or explicitly state that CA125 is Mucin-16 (MUC16). The equivalence between 'CA125' and 'Mucin-16' cannot be verified from the supplied text."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Human epididymal protein 4 (HE4) is a novel serum biomarker for EOC patients.",
+      "confidence": 0.82,
+      "reason": "The paper explicitly calls HE4 a protein but does not explicitly state that CA125 or 'Mucin-16' is a protein. Because the assessed entity is 'Mucin-16' and the text does not name it or declare its entity type, the claim that the assessed entity type is 'protein' is not directly supported by the supplied text."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "CA125 is the gold standard serum biomarker for monitoring patients with epithelial ovarian cancer (EOC).",
+      "confidence": 0.96,
+      "reason": "The supplied text explicitly states the context is epithelial ovarian cancer (EOC)."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "HE4 is equivalent to CA125 for monitoring of EOC patients.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly evaluates and states that HE4 is equivalent to CA125 for monitoring EOC patients; 'monitoring' is explicitly used as the biomarker role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "change in CA125 level",
+      "supporting_sentence": null,
+      "confidence": 0.6,
+      "reason": "The text describes use of a 25% change in serum biomarker levels to indicate change in disease status and reports performance metrics for CA125, but it does not explicitly state the unqualified phrase 'increased CA-125 level' as the biomarker. The study evaluates changes (including velocity) rather than only an increase; therefore the specific directional claim ('increased') is not fully supported. Evidence quote failed verbatim verification."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "differential",
+      "supporting_sentence": null,
+      "confidence": 0.85,
+      "reason": "The paper uses a 25% change threshold and velocity-of-change analyses to indicate changes in disease status but does not specify that the pertinent change type is specifically an 'increase' (it assesses change/velocity generally). The allowed vocabulary term that better matches the paper's focus on change magnitude/direction is 'differential'. Evidence quote failed verbatim verification."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The paper explicitly refers to 'serum biomarker levels' and evaluates changes in those levels; 'level' is directly supported as the aspect. Evidence quote failed verbatim verification."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The supplied text (paper title and abstract sentences) states that CA125 is the gold-standard serum biomarker for monitoring epithelial ovarian cancer patients and that HE4 is a novel serum biomarker for EOC patients, which supports the evidence phrase describing HE4 and CA125 serum biomarker monitoring in epithelial ovarian cancer. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "assessed_biomarker_entity: low confidence (0.78)",
+    "assessed_entity_type: insufficient_evidence",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.60)",
+    "change_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.50)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

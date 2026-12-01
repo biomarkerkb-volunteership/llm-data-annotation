@@ -1,0 +1,132 @@
+{
+  "record": {
+    "biomarker_id": "AN5335-1",
+    "biomarker_index": "46",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:18316791",
+    "evidence": "The high positive predictive value (100% for lack of objective response rate) for mutant KRAS suggests that inhibition of the RAS/RAF/MAPK signaling pathway is primarily responsible for the clinical activity of panitumumab in metastatic CRC, and raises the possibility that mutant KRAS may be predictive in other tumor types.",
+    "biomarker": "KRAS G12R mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::G12R sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5335-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 46,
+      "biomarker_id": "AN5335-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Biomarker is a KRAS G12R mutation and mod_type_vocab is 'sequence variation', so the aspect type should be 'sequence variation' rather than 'not_specified'."
+    }
+  ],
+  "paper": {
+    "pmid": "18316791",
+    "pmcid": null,
+    "title": "Wild-type KRAS is required for panitumumab efficacy in patients with metastatic colorectal cancer.",
+    "abstract": "Panitumumab, a fully human antibody against the epidermal growth factor receptor (EGFR), has activity in a subset of patients with metastatic colorectal cancer (mCRC). Although activating mutations in KRAS, a small G-protein downstream of EGFR, correlate with poor response to anti-EGFR antibodies in mCRC, their role as a selection marker has not been established in randomized trials.\nKRAS mutations were detected using polymerase chain reaction on DNA from tumor sections collected in a phase III mCRC trial comparing panitumumab monotherapy to best supportive care (BSC). We tested whether the effect of panitumumab on progression-free survival (PFS) differed by KRAS status.\nKRAS status was ascertained in 427 (92%) of 463 patients (208 panitumumab, 219 BSC). KRAS mutations were found in 43% of patients. The treatment effect on PFS in the wild-type (WT) KRAS group (hazard ratio [HR], 0.45; 95% CI: 0.34 to 0.59) was significantly greater (P < .0001) than in the mutant group (HR, 0.99; 95% CI, 0.73 to 1.36). Median PFS in the WT KRAS group was 12.3 weeks for panitumumab and 7.3 weeks for BSC. Response rates to panitumumab were 17% and 0%, for the WT and mutant groups, respectively. WT KRAS patients had longer overall survival (HR, 0.67; 95% CI, 0.55 to 0.82; treatment arms combined). Consistent with longer exposure, more grade III treatment-related toxicities occurred in the WT KRAS group. No significant differences in toxicity were observed between the WT KRAS group and the overall population.\nPanitumumab monotherapy efficacy in mCRC is confined to patients with WT KRAS tumors. KRAS status should be considered in selecting patients with mCRC as candidates for panitumumab monotherapy.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "KRAS mutations were detected using polymerase chain reaction on DNA from tumor sections collected in a phase III mCRC trial comparing panitumumab monotherapy to best supportive care (BSC).",
+      "confidence": 0.95,
+      "reason": "The paper explicitly discusses KRAS and reports detection of KRAS mutations in the trial samples."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "KRAS mutations were detected using polymerase chain reaction on DNA from tumor sections collected in a phase III mCRC trial comparing panitumumab monotherapy to best supportive care (BSC).",
+      "confidence": 0.9,
+      "reason": "The paper refers to detection of KRAS mutations on DNA, which supports labeling the assessed entity type as a gene."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Panitumumab, a fully human antibody against the epidermal growth factor receptor (EGFR), has activity in a subset of patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.95,
+      "reason": "The study population is metastatic colorectal cancer (mCRC); 'colorectal cancer' is directly supported as the condition."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "Panitumumab monotherapy efficacy in mCRC is confined to patients with WT KRAS tumors.",
+      "confidence": 0.9,
+      "reason": "The paper presents KRAS status as predicting response to panitumumab (a predictive role). It does not present KRAS as a 'risk' biomarker (i.e., indicating risk of disease occurrence)."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": "KRAS mutation",
+      "supporting_sentence": "KRAS mutations were detected using polymerase chain reaction on DNA from tumor sections collected in a phase III mCRC trial comparing panitumumab monotherapy to best supportive care (BSC).",
+      "confidence": 0.85,
+      "reason": "The paper discusses KRAS mutations generally and reports frequency and response by mutant vs wild-type, but it does not mention the specific G12R substitution. The specific 'G12R' claim is not supported by the supplied text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "KRAS mutations were found in 43% of patients.",
+      "confidence": 0.9,
+      "reason": "The paper reports detection/presence of KRAS mutations (43% of patients), which supports the 'presence of' change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "Although activating mutations in KRAS, a small G-protein downstream of EGFR, correlate with poor response to anti-EGFR antibodies in mCRC, their role as a selection marker has not been established in randomized trials.",
+      "confidence": 0.9,
+      "reason": "The supplied value 'not_specified' is not among the allowed controlled vocabulary values (level, expression, sequence variation, modification). The paper discusses mutations (sequence variation), so 'sequence variation' is the appropriate allowed rewrite."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "Response rates to panitumumab were 17% and 0%, for the WT and mutant groups, respectively. Panitumumab monotherapy efficacy in mCRC is confined to patients with WT KRAS tumors.",
+      "supporting_sentence": "Response rates to panitumumab were 17% and 0%, for the WT and mutant groups, respectively.",
+      "confidence": 0.6,
+      "reason": "Part of the supplied evidence statement is supported: the paper reports 0% response in the mutant KRAS group (supporting '100% lack of objective response' for mutants). However, the paper does not contain the mechanistic claim that inhibition of the RAS/RAF/MAPK pathway is 'primarily responsible for the clinical activity of panitumumab', nor does it state that 'mutant KRAS may be predictive in other tumor types.' Those mechanistic and cross-tumor extrapolation claims are not present in the supplied text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "biomarker: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.60)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

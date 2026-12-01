@@ -1,0 +1,119 @@
+{
+  "record": {
+    "biomarker_id": "AN6539-1",
+    "biomarker_index": "29",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Interleukin-6 receptor subunit alpha",
+    "assessed_biomarker_entity_id": "UPKB:P08887",
+    "assessed_entity_type": "protein",
+    "condition": "esophageal cancer",
+    "condition_id": "DOID:5041",
+    "best_biomarker_role": "predictive",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "",
+    "evidence_source": "PubMed:31582665",
+    "evidence": "Among them, the serum levels of leucine-rich alpha-2-glycoprotein 1 (LRG1) were significantly different (p < 0.01) and well discriminated (area under the curve (AUC) of the receiver operating characteristic (ROC) curve >0.8) between responder and non-responder groups. The present results suggest that LRG1 and its combination with CRP and sIL-6R are promising biomarker candidates to predict response to PCRT in esophageal cancer patients.",
+    "biomarker": "increased sIL-6R level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein IL6R/UPKB:P08887",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6539-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "31582665",
+    "pmcid": null,
+    "title": "Leucine-Rich Alpha-2-Glycoprotein 1 in Serum Is a Possible Biomarker to Predict Response to Preoperative Chemoradiotherapy for Esophageal Cancer.",
+    "abstract": "The purpose of the present study was to identify a biomarker that can predict the response to preoperative chemoradiotherapy (PCRT) in esophageal cancer patients. Twenty-five serum samples collected from patents with esophageal cancer before PCRT (responder = 13, non-responder = 12) were analyzed by quantitative proteomics, and 248 proteins were identified. Among them, the serum levels of leucine-rich alpha-2-glycoprotein 1 (LRG1) were significantly different (p < 0.01) and well discriminated (area under the curve (AUC) of the receiver operating characteristic (ROC) curve >0.8) between responder and non-responder groups. The combination of LRG1 with C-reactive protein (CRP) and soluble interleukin-6 receptor (sIL-6R), which were previously reported as biomarkers predicting PCRT response, further improved the predictive performance, providing an AUC of greater than 0.9. The present results suggest that LRG1 and its combination with CRP and sIL-6R are promising biomarker candidates to predict response to PCRT in esophageal cancer patients.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The combination of LRG1 with C-reactive protein (CRP) and soluble interleukin-6 receptor (sIL-6R), which were previously reported as biomarkers predicting PCRT response, further improved the predictive performance, providing an AUC of greater than 0.9.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names 'soluble interleukin-6 receptor (sIL-6R)', which corresponds to Interleukin-6 receptor subunit alpha."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The combination of LRG1 with C-reactive protein (CRP) and soluble interleukin-6 receptor (sIL-6R), which were previously reported as biomarkers predicting PCRT response, further improved the predictive performance, providing an AUC of greater than 0.9.",
+      "confidence": 0.9,
+      "reason": "sIL-6R is referred to as a receptor protein; the paper treats it as a protein biomarker."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The purpose of the present study was to identify a biomarker that can predict the response to preoperative chemoradiotherapy (PCRT) in esophageal cancer patients.",
+      "confidence": 0.95,
+      "reason": "The study population is explicitly stated as esophageal cancer patients."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The present results suggest that LRG1 and its combination with CRP and sIL-6R are promising biomarker candidates to predict response to PCRT in esophageal cancer patients.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly frames LRG1 (and its combination with CRP and sIL-6R) as candidates to predict treatment response (predictive role)."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "soluble interleukin-6 receptor (sIL-6R) (predictive biomarker candidate; direction not specified)",
+      "supporting_sentence": "The combination of LRG1 with C-reactive protein (CRP) and soluble interleukin-6 receptor (sIL-6R), which were previously reported as biomarkers predicting PCRT response, further improved the predictive performance, providing an AUC of greater than 0.9.",
+      "confidence": 0.3,
+      "reason": "The paper mentions sIL-6R as part of a combination that improves predictive performance, but it does not state that sIL-6R levels are 'increased'. The directional claim 'increased sIL-6R level' is not supported by the supplied text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "differential",
+      "supporting_sentence": null,
+      "confidence": 0.25,
+      "reason": "The record lists 'increased' but the paper does not report an increase (or decrease) in sIL-6R; no direction for sIL-6R change is provided in the supplied text. 'Differential' is a conservative controlled-vocabulary alternative when direction is not specified."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.3,
+      "reason": "While the paper explicitly reports 'serum levels' for LRG1, the supplied text does not explicitly state that sIL-6R levels were measured or reported. The specific aspect 'level' for sIL-6R is not directly confirmed in the excerpt."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The quoted sentences from the paper match the factual claims in the supplied evidence (significance p < 0.01, AUC > 0.8 for LRG1, and the suggestion that LRG1 plus CRP and sIL-6R are promising predictive candidates). Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.30)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.25)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.30)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

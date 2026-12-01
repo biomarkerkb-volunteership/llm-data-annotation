@@ -1,0 +1,115 @@
+{
+  "record": {
+    "biomarker_id": "AN5009-2",
+    "biomarker_index": "55",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "EGFR",
+    "assessed_biomarker_entity_id": "NCBI:1956",
+    "assessed_entity_type": "gene",
+    "condition": "esophagus squamous cell carcinoma",
+    "condition_id": "DOID:3748",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:26459251",
+    "evidence": "55 tumor samples were analyzed for EGFR expression using IHC. The objective response rate to anti-EGFR antibody nimotuzumab did not differ significantly between EGFR high- (18 pts) and EGFR low to moderate groups (37 pts).",
+    "biomarker": "increased expression of EGFR",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased expression of gene EGFR/NCBI:1956",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "expression",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0270-3",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "26459251",
+    "pmcid": null,
+    "title": "The relation of EGFR expression by immunohistochemical staining and clinical response of combination treatment of nimotuzumab and chemotherapy in esophageal squamous cell carcinoma.",
+    "abstract": "The esophageal squamous cell carcinoma (ESCC) is the predominant pathological type and accounts for more than 80 % of esophageal cancer in China. The successful use of anti-epidermal growth factor receptor (EGFR) treatment in head and neck squamous cell carcinoma provides the rationale for introducing anti-EGFR targeting treatment in ESCC. One of our prospective phase II clinical trials analyzed the efficacy of nimotuzumab, an anti-EGFR agent, combined with chemotherapy (paclitaxel and cisplatin) to treat unresectable ESCC.\nWe analyzed the correlation of the clinical response with EGFR expression by immunohistochemical staining (IHC).\nTotally 55 tumor samples were analyzed. 18/55 (32.7 %) cases were with high EGFR expression while the other 37/55 (67.3 %) cases were with low to moderate EGFR expression. The expression of EGFR was not related to gender, age, tumor location, tumor differentiation and clinical stage of disease. The objective response rate (ORR) in high EGFR expression group was 55.6 % (10/18) while that in low to moderate EGFR expression group was 54.1 % (20/37) (P = 0.57). Both the progression-free survival (PFS) and overall survival (OS) in high EGFR expression group were much shorter than those in low to moderate EGFR expression group (PFS: 5.8 ± 0.5 vs. 11.0 ± 2.8 months, P = 0.007; OS: 9.7 ± 0.5 vs. 21.5 ± 1.5 months, P = 0.03).\nThe results showed that over-expression of EGFR was related to poor survival of ESCC. The over-expression of EGFR by IHC might not be an ideal predictive biomarker of nimotuzumab treatment. Other EGFR pathway-associated molecules should be analyzed in further studies.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We analyzed the correlation of the clinical response with EGFR expression by immunohistochemical staining (IHC).",
+      "confidence": 0.9,
+      "reason": "The paper explicitly analyzes EGFR expression and refers to EGFR throughout; the entity 'EGFR' is directly mentioned."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "protein",
+      "supporting_sentence": "We analyzed the correlation of the clinical response with EGFR expression by immunohistochemical staining (IHC).",
+      "confidence": 0.8,
+      "reason": "The study measures EGFR by IHC (a protein-level assay). The paper does not report gene-level assays or explicitly call EGFR a 'gene', so 'gene' is not supported; 'protein' better matches the evidence."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The esophageal squamous cell carcinoma (ESCC) is the predominant pathological type and accounts for more than 80 % of esophageal cancer in China.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly studies esophageal squamous cell carcinoma (ESCC), matching the record's condition."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "prognostic",
+      "supporting_sentence": "The results showed that over-expression of EGFR was related to poor survival of ESCC.",
+      "confidence": 0.85,
+      "reason": "The paper provides evidence that EGFR over-expression is associated with poorer survival (supporting a prognostic role). It does not provide evidence that EGFR is a 'risk' biomarker (risk is a distinct concept and is not established by the prognostic association in this paper)."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The results showed that over-expression of EGFR was related to poor survival of ESCC.",
+      "confidence": 0.9,
+      "reason": "The paper states that over-expression of EGFR (increased EGFR expression) is related to poor survival, directly supporting the biomarker description."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Totally 55 tumor samples were analyzed. 18/55 (32.7 %) cases were with high EGFR expression while the other 37/55 (67.3 %) cases were with low to moderate EGFR expression.",
+      "confidence": 0.85,
+      "reason": "The paper documents cases with high (over-)expression versus low/moderate expression, supporting the 'increased' change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We analyzed the correlation of the clinical response with EGFR expression by immunohistochemical staining (IHC).",
+      "confidence": 0.9,
+      "reason": "The aspect being measured is expression, as the study uses IHC to assess EGFR expression."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "All factual claims in the supplied 'evidence' string are present in the paper: 55 samples analyzed by IHC, group sizes 18 and 37, and ORR values with P=0.57 indicating no significant difference. The paper also specifies treatment with nimotuzumab combined with chemotherapy earlier. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "best_biomarker_role: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

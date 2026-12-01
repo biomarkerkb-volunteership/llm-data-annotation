@@ -1,0 +1,113 @@
+{
+  "record": {
+    "biomarker_id": "AN6278-4",
+    "biomarker_index": "67",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Interleukin-6",
+    "assessed_biomarker_entity_id": "UPKB:P05231",
+    "assessed_entity_type": "protein",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "prognostic",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "33211-4",
+    "evidence_source": "PubMed:28791816",
+    "evidence": "The study showed that IL-6, IL-8 and TNF-alpha levels correlated with clinical disease stage and lymph node metastasis as well as with ER and HER2 antigen expression. Specifically, IL-6 and IL-8 seem to have significant potential as prognostic cancer biomarkers.",
+    "biomarker": "increased IL6 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein IL6/UPKB:P05231",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6278-4",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "28791816",
+    "pmcid": null,
+    "title": "IL-6, IL-8 and TNF-α levels correlate with disease stage in breast cancer patients.",
+    "abstract": "Breast cancer is the most common cancer in Chinese women. Inflammation contributes to tumor progression and can be induced by excessive production of pro-inflammatory cytokines such as interleukin-6 (IL-6), interleukin-8 (IL-8) and tumor necrosis factor-α (TNF-α). However, how their levels relate to the expression of estrogen receptors (ER), progesterone receptors (PR) and human epidermal growth factor receptor 2 (HER2) by the tumor has not been investigated.\nThe aim of the study is to more fully understand the significance of serum IL-6, IL-8 and TNF-α in breast cancers with different ER, PR and HER2 status.\nPreoperative serum samples were collected from 110 patients diagnosed with ductal carcinoma and 30 healthy control subjects. IL-6, IL-8 and TNF-α levels were determined by enzyme-linked immunosorbent assay (ELISA). Associations of cytokine levels with clinical tumor stage were evaluated, and correlations of serum cytokine levels with ER, PR and HER2 expression were determined using the Pearson correlation coefficient.\nSerum levels of IL-6 and IL-8 were significantly higher in the subjects with ductal carcinoma than in the controls, and strongly correlated with clinical tumor stage, lymph node metastasis, and ER and HER2 antigen expression (p < 0.05). TNF-α levels in stage III carcinoma patients were significantly higher than in the controls (p < 0.01) and were associated with lymph node metastasis (p < 0.01). A strong positive correlation was found between IL-8 and TNF-α levels in the cancer patients (p < 0.0001).\nThe study showed that IL-6, IL-8 and TNF-α levels correlated with clinical disease stage and lymph node metastasis as well as with ER and HER2 antigen expression. Specifically, IL-6 and IL-8 seem to have significant potential as prognostic cancer biomarkers. Analyzing serum cytokine levels might help identify patients with a poor prognosis who may benefit from more aggressive disease management.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Inflammation contributes to tumor progression and can be induced by excessive production of pro-inflammatory cytokines such as interleukin-6 (IL-6), interleukin-8 (IL-8) and tumor necrosis factor-α (TNF-α).",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names interleukin-6 (IL-6) as one of the cytokines studied."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.25,
+      "reason": "The source text refers to IL-6 as a cytokine but does not explicitly state that it is a 'protein'. Because the record field is the controlled term 'protein' and the paper does not use that term or explicitly define cytokines as proteins, the assertion cannot be fully verified from the supplied text alone."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Breast cancer is the most common cancer in Chinese women.",
+      "confidence": 0.9,
+      "reason": "The study is explicitly about breast cancer (patients and disease stage are discussed)."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Specifically, IL-6 and IL-8 seem to have significant potential as prognostic cancer biomarkers.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly states that IL-6 (and IL-8) have potential as prognostic cancer biomarkers."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Serum levels of IL-6 and IL-8 were significantly higher in the subjects with ductal carcinoma than in the controls, and strongly correlated with clinical tumor stage, lymph node metastasis, and ER and HER2 antigen expression (p < 0.05).",
+      "confidence": 0.9,
+      "reason": "The paper reports that IL-6 serum levels are significantly higher in cancer patients versus controls and correlate with disease features, which supports the record 'increased IL6 level'."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Serum levels of IL-6 and IL-8 were significantly higher in the subjects with ductal carcinoma than in the controls, and strongly correlated with clinical tumor stage, lymph node metastasis, and ER and HER2 antigen expression (p < 0.05).",
+      "confidence": 0.9,
+      "reason": "The source explicitly reports higher (increased) IL-6 levels in patients compared to controls."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Serum levels of IL-6 and IL-8 were significantly higher in the subjects with ductal carcinoma than in the controls, and strongly correlated with clinical tumor stage, lymph node metastasis, and ER and HER2 antigen expression (p < 0.05).",
+      "confidence": 0.9,
+      "reason": "The study measures and reports 'levels' of IL-6 in serum, matching the 'level' aspect."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The study showed that IL-6, IL-8 and TNF-α levels correlated with clinical disease stage and lymph node metastasis as well as with ER and HER2 antigen expression. Specifically, IL-6 and IL-8 seem to have significant potential as prognostic cancer biomarkers.",
+      "confidence": 0.9,
+      "reason": "These two sentences are present verbatim in the source text and accurately reflect the study's reported findings. No additional numerical claims were introduced in the supplied evidence that are absent from the paper."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.25)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

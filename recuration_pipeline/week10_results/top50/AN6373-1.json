@@ -1,0 +1,115 @@
+{
+  "record": {
+    "biomarker_id": "AN6373-1",
+    "biomarker_index": "10",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Troponin I, cardiac muscle",
+    "assessed_biomarker_entity_id": "UPKB:P19429",
+    "assessed_entity_type": "protein",
+    "condition": "COVID-19",
+    "condition_id": "DOID:0080600",
+    "best_biomarker_role": "monitoring",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "10839-9",
+    "evidence_source": "PubMed:32169400",
+    "evidence": "cTnI values are significantly increased in patients with severe SARS-CoV-2 infection compared to those with milder forms of disease. It is hence reasonable to hypothesize that initial measurement of cardiac damage biomarkers immediately after hospitalization for SARS-CoV-2 infection, as well as longitudinal monitoring during hospital stay, may help identifying a subset of patients with possible cardiac injury and thereby predict the progression of COVID-19 towards a worse clinical picture.",
+    "biomarker": "increased TNNI3 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein TNNI3/UPKB:P19429",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6373-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "32169400",
+    "pmcid": "PMC7127395",
+    "title": "Cardiac troponin I in patients with coronavirus disease 2019 (COVID-19): Evidence from a meta-analysis.",
+    "abstract": "",
+    "full_text": "To the Editor:\n\nCoronavirus disease 2019 (COVID-19) is an emerging outbreak caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2). According to updated statistics released by the World Health Organization (WHO), COVID-19 has already affected over 110,000 people from over 100 countries worldwide, causing >3800 deaths.1 In up to 15% of infected patients the clinical course of this pathology may be complicated by the onset of a severe form of interstitial pneumoniae, which may then progress towards acute respiratory distress syndrome (ARDS) and/or multi organ failure (MOF) and death.2 People with underlying cardiovascular disease are among the highest risk individuals for severe disease and death. Importantly, among the COVID-19 knowledge gaps are laboratory and diagnostics issues as well as the clinical management of severe and critically ill patients.3 Since major cardiac complications have been reported to develop in a considerable number of patients with pneumonia,4 we performed an analysis of the current scientific literature to investigate whether the measurement of cardiac troponin I (cTnI) or cardiac troponin T (cTnT) may help predict clinical severity in patients with COVID-19.\n\nAn electronic search was carried out in Medline (PubMed interface), Scopus and Web of Science, using the keywords “laboratory” OR “troponin” AND “coronavirus 2019” OR “2019-nCoV” OR “SARS-CoV-2”, between 2019 and present time (i.e., March 4, 2020), without applying language restrictions. The title, abstract and full text of all documents identified with these search criteria were assessed, and those reporting information on cTnT or cTnI values in COVID-19 patients with or without severe disease (i.e., those needing mechanical ventilation, ICU admission or those who died), were included in a meta-analysis. The reference lists of all documents were also analyzed for identifying additional eligible studies. A meta-analysis was finally carried out, with calculation of standardized mean difference (SMD) and 95% confidence interval (95% CI) of cTnI or cTnT values in COVID-19 patients with or without severe disease. The statistical analysis was performed with MetaXL, software Version 5.3 (EpiGear International Pty Ltd., Sunrise Beach, Australia). Mean and standard deviation of cTnI or cTnT values were extrapolated from sample size, median and interquartile range (IQR), according to Hozo et al.5\n\nOverall, 81 documents could be initially identified based on our search criteria, 78 of which ought to be excluded after title, abstract or full text reading, since they were review articles (n = 6), commentaries or other editorial materials (n = 1), they did not deal with COVID-19 disease (n = 65), or did not expressly report the values of cTnI or cTnT in COVID-19 patients with or without severe disease (n = 6). One additional study could be identified from reading the reference list of the three selected documents, so that 4 studies were finally included in our meta-analysis.6., 7., 8., 9.\n\nAll these clinical studies used cTnI (the specific method was not described in the published articles), and all except one7 reported the use of high-sensitivity immunoassays. All studies were set in China, included a total number of 341 patients (123 with severe disease; 36%), the sample size varied between 12 and 150, whilst the clinical outcome was defined as intensive care unit (ICU) admission in 2 studies6\n,\n8 onset of ARDS in another study,7 and death in the remaining investigation.9 The SMD of the four studies is summarized in Fig. 1\n. Although the heterogeneity was considerably high (i.e., I2, 98%; p < 0.001), the values of cTnI were found to be significantly increased in COVID-19 patients with severe disease than in those without (SMD, 25.6 ng/L; 95% CI, 6.8–44.5 ng/L).Fig 1Standardized mean difference (SMD) and 95% confidence interval (95% CI) of cardiac troponin I (cTnI) values in coronavirus disease 2019 (COVID-19) patients with or without severe disease.Fig 1\n\nStandardized mean difference (SMD) and 95% confidence interval (95% CI) of cardiac troponin I (cTnI) values in coronavirus disease 2019 (COVID-19) patients with or without severe disease.\n\nRecent literature data has shown that cTnI concentration is only marginally increased in all patients with SARS-CoV-2 infection, whereby values exceeding the 99th percentile in the upper reference limit (URL) can only be observed in 8–12% of positive cases.10 Nonetheless, what seems to emerge from our results is that cTnI values are significantly increased in patients with severe SARS-CoV-2 infection compared to those with milder forms of disease. It is hence reasonable to hypothesize that initial measurement of cardiac damage biomarkers immediately after hospitalization for SARS-CoV-2 infection, as well as longitudinal monitoring during hospital stay, may help identifying a subset of patients with possible cardiac injury and thereby predict the progression of COVID-19 towards a worse clinical picture. Urgent studies shall also be planned to define whether or not echocardiographic testing and other adjunctive cardioprotective therapies such as corticosteroids, other anti-inflammatory agents, immunosuppressants, antivirals (antiviral agents and/or interferons) and/or immunomodulatory therapy (immunoglobulins) may be advisable in patients with significant elevation of cardiac injury biomarkers.\n\nNone of the authors have any conflicts of interests with regard to this publication.",
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "we performed an analysis of the current scientific literature to investigate whether the measurement of cardiac troponin I (cTnI) or cardiac troponin T (cTnT) may help predict clinical severity in patients with COVID-19.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly investigates and names cardiac troponin I (cTnI), matching the assessed biomarker entity."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "The paper repeatedly mentions 'cardiac troponin I (cTnI)' but does not explicitly state that this entity is a protein. The record's type 'protein' is plausible but not explicitly asserted in the supplied text."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Coronavirus disease 2019 (COVID-19) is an emerging outbreak caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2).",
+      "confidence": 0.95,
+      "reason": "The paper clearly refers to the disease as COVID-19 and studies troponin measurements in COVID-19 patients."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "It is hence reasonable to hypothesize that initial measurement of cardiac damage biomarkers immediately after hospitalization for SARS-CoV-2 infection, as well as longitudinal monitoring during hospital stay, may help identifying a subset of patients with possible cardiac injury and thereby predict the progression of COVID-19 towards a worse clinical picture.",
+      "confidence": 0.85,
+      "reason": "The authors explicitly propose initial measurement and longitudinal monitoring of cardiac damage biomarkers to identify patients at risk of worse outcomes, which supports a monitoring role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "increased cardiac troponin I (cTnI) level",
+      "supporting_sentence": "cTnI values are significantly increased in patients with severe SARS-CoV-2 infection compared to those with milder forms of disease.",
+      "confidence": 0.2,
+      "reason": "The paper reports increased cardiac troponin I (cTnI) values, but does not mention the gene symbol TNNI3. The record's current biomarker text ('TNNI3') refers to the gene, which is not used in the paper; a rewrite to refer to cTnI (the measured protein) is supported."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "cTnI values are significantly increased in patients with severe SARS-CoV-2 infection compared to those with milder forms of disease.",
+      "confidence": 0.9,
+      "reason": "The paper reports a statistically significant increase in cTnI values in patients with severe disease versus milder disease."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "cTnI values are significantly increased in patients with severe SARS-CoV-2 infection compared to those with milder forms of disease.",
+      "confidence": 0.85,
+      "reason": "The paper refers to 'values' and 'concentration' of cTnI, which corresponds to the 'level' aspect vocabulary."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Recent literature data has shown that cTnI concentration is only marginally increased in all patients with SARS-CoV-2 infection, whereby values exceeding the 99th percentile in the upper reference limit (URL) can only be observed in 8–12% of positive cases.10 Nonetheless, what seems to emerge from our results is that cTnI values are significantly increased in patients with severe SARS-CoV-2 infection compared to those with milder forms of disease. It is hence reasonable to hypothesize that initial measurement of cardiac damage biomarkers immediately after hospitalization for SARS-CoV-2 infection, as well as longitudinal monitoring during hospital stay, may help identifying a subset of patients with possible cardiac injury and thereby predict the progression of COVID-19 towards a worse clinical picture.",
+      "confidence": 0.9,
+      "reason": "All factual claims in the supplied 'evidence' text (cTnI marginally increased overall; 8–12% exceeding 99th percentile as cited; significantly increased in severe cases; hypothesis recommending initial and longitudinal measurement) appear verbatim in the paper. Note: numerical values (8–12%) are presented as literature data and cited; the meta-analysis result (SMD and CI) appears elsewhere in the text but the quoted evidence matches the paper."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.20)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.20)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

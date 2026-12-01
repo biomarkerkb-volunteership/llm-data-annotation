@@ -1,0 +1,133 @@
+{
+  "record": {
+    "biomarker_id": "BD0259-1",
+    "biomarker_index": "2",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRCA1",
+    "assessed_biomarker_entity_id": "NCBI:672",
+    "assessed_entity_type": "gene",
+    "condition": "ovarian cancer",
+    "condition_id": "DOID:2394",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:26740259",
+    "evidence": "BRCA1/2 mutations associated with progression-free survival in ovarian cancer patients in the AGO-OVAR 16 study",
+    "biomarker": "presence of mutation in BRCA1",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::presence:of:mutation:in sequence variation in gene BRCA1/NCBI:672",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0259-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 90,
+      "biomarker_id": "BD0259-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Biomarker and mod_type_vocab indicate presence of a mutation (sequence variation) in BRCA1, so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "26740259",
+    "pmcid": null,
+    "title": "BRCA1/2 mutations associated with progression-free survival in ovarian cancer patients in the AGO-OVAR 16 study.",
+    "abstract": "AGO-OVAR 16 demonstrated that pazopanib maintenance therapy significantly increased progression-free survival (PFS) in patients with ovarian cancer whose disease had not progressed after first-line therapy. In a sub-study, we evaluated the effect of clinically important germline BRCA1 and BRCA2 mutations on PFS.\nOf 940 AGO-OVAR 16 participants, 664 had BRCA1/2 exon sequencing data (pazopanib, n=335; placebo, n=329). A Cox model was used to test the association between genetic variants and PFS.\nNinety-seven of 664 patients (15%) carried clinically important BRCA1/2 mutations (BRCA1/2 carriers: pazopanib 14%, placebo 16%). Median PFS was longer in BRCA1/2 mutation carriers than in BRCA1/2 non-carriers in the placebo arm (30.3 vs 14.1 months, hazard ratio, 0.48; 95% confidence interval [CI]: 0.29-0.78; P=0.0031); a similar non-significant trend was noted with pazopanib (30.2 vs 17.7 months, hazard ratio, 0.64; 95% CI: 0.40-1.03; P=0.069). Among BRCA1/2 non-carriers, PFS was longer for pazopanib-treated patients than placebo-treated patients (17.7 vs 14.1 months, hazard ratio, 0.77; 95% CI: 0.62-0.97; P=0.024). Among BRCA1/2 carriers, there was no significant PFS difference between treatments, although numbers were small (pazopanib, 46; placebo, 51), resulting in a wide CI (hazard ratio, 1.36; 95% CI: 0.66-2.82).\nPatients with clinically important BRCA1/2 mutations had better prognosis. BRCA1/2 mutation status might be added as strata in future trials in primary ovarian cancer.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "BRCA1/2",
+      "supporting_sentence": "In a sub-study, we evaluated the effect of clinically important germline BRCA1 and BRCA2 mutations on PFS.",
+      "confidence": 0.6,
+      "reason": "The paper reports results for BRCA1 and BRCA2 together (BRCA1/2 carriers vs non-carriers). It does not present results for BRCA1-only, so the record's single-entity claim 'BRCA1' is not fully supported. A rewrite to 'BRCA1/2' matches the paper."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Of 940 AGO-OVAR 16 participants, 664 had BRCA1/2 exon sequencing data (pazopanib, n=335; placebo, n=329).",
+      "confidence": 0.9,
+      "reason": "The study used exon sequencing to detect germline BRCA1/2 mutations, which supports classifying the assessed entity as a gene."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "AGO-OVAR 16 demonstrated that pazopanib maintenance therapy significantly increased progression-free survival (PFS) in patients with ovarian cancer whose disease had not progressed after first-line therapy.",
+      "confidence": 0.95,
+      "reason": "The study population is explicitly patients with ovarian cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "prognostic",
+      "supporting_sentence": "Patients with clinically important BRCA1/2 mutations had better prognosis.",
+      "confidence": 0.85,
+      "reason": "The paper supports a prognostic role (mutation status associated with differences in progression-free survival). It does not provide evidence that BRCA1/2 mutation status is a 'risk' biomarker (i.e., indicating risk of developing the disease), so the combined 'prognostic;risk' designation is not fully supported."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of clinically important BRCA1/2 mutations",
+      "supporting_sentence": "Ninety-seven of 664 patients (15%) carried clinically important BRCA1/2 mutations (BRCA1/2 carriers: pazopanib 14%, placebo 16%).",
+      "confidence": 0.6,
+      "reason": "The paper reports associations for presence of BRCA1/2 mutations combined. It does not present results for presence of mutation in BRCA1 alone, so the record statement referring specifically to BRCA1 is not fully supported."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Ninety-seven of 664 patients (15%) carried clinically important BRCA1/2 mutations (BRCA1/2 carriers: pazopanib 14%, placebo 16%).",
+      "confidence": 0.9,
+      "reason": "The paper categorizes patients as carriers versus non-carriers, which corresponds to the controlled-vocabulary term 'presence of'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "In a sub-study, we evaluated the effect of clinically important germline BRCA1 and BRCA2 mutations on PFS.",
+      "confidence": 0.9,
+      "reason": "The paper studies germline 'mutations', which correspond to 'sequence variation' in the allowed vocabulary. The current value 'not_specified' is not among the permitted controlled-vocabulary terms, so it is not acceptable as-is."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Median PFS was longer in BRCA1/2 mutation carriers than in BRCA1/2 non-carriers in the placebo arm (30.3 vs 14.1 months, hazard ratio, 0.48; 95% confidence interval [CI]: 0.29-0.78; P=0.0031); a similar non-significant trend was noted with pazopanib (30.2 vs 17.7 months, hazard ratio, 0.64; 95% CI: 0.40-1.03; P=0.069).",
+      "confidence": 0.95,
+      "reason": "The statement that BRCA1/2 mutations are associated with progression-free survival in the AGO-OVAR 16 study is supported by the reported PFS comparisons and hazard ratios. The evidence text refers to BRCA1/2 combined; it does not separate BRCA1 alone."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "assessed_biomarker_entity: low confidence (0.60)",
+    "best_biomarker_role: insufficient_evidence",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.60)",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

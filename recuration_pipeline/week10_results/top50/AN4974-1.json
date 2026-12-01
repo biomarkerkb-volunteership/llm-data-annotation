@@ -1,0 +1,132 @@
+{
+  "record": {
+    "biomarker_id": "AN4974-1",
+    "biomarker_index": "53",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "EGFR",
+    "assessed_biomarker_entity_id": "NCBI:1956",
+    "assessed_entity_type": "gene",
+    "condition": "lung adenocarcinoma",
+    "condition_id": "DOID:3910",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:23816960",
+    "evidence": "A phase III clinical trial (NCT00949650) found that median progression free survival among patients with EGFR exon 19 deletion was 13.6 months for afatinib and 6.9 months for chemotherapy (HR, 0.47; 95% CI, 0.34 to 0.65; P = .001). 308 patients had either exon 19 or L858 mutations.",
+    "biomarker": "EGFR exon 19 deletion",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::exon:19:deletion sequence variation in gene EGFR/NCBI:1956",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4974-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 53,
+      "biomarker_id": "AN4974-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "The biomarker is an exon 19 deletion (a DNA sequence alteration) and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "23816960",
+    "pmcid": null,
+    "title": "Phase III study of afatinib or cisplatin plus pemetrexed in patients with metastatic lung adenocarcinoma with EGFR mutations.",
+    "abstract": "The LUX-Lung 3 study investigated the efficacy of chemotherapy compared with afatinib, a selective, orally bioavailable ErbB family blocker that irreversibly blocks signaling from epidermal growth factor receptor (EGFR/ErbB1), human epidermal growth factor receptor 2 (HER2/ErbB2), and ErbB4 and has wide-spectrum preclinical activity against EGFR mutations. A phase II study of afatinib in EGFR mutation-positive lung adenocarcinoma demonstrated high response rates and progression-free survival (PFS).\nIn this phase III study, eligible patients with stage IIIB/IV lung adenocarcinoma were screened for EGFR mutations. Mutation-positive patients were stratified by mutation type (exon 19 deletion, L858R, or other) and race (Asian or non-Asian) before two-to-one random assignment to 40 mg afatinib per day or up to six cycles of cisplatin plus pemetrexed chemotherapy at standard doses every 21 days. The primary end point was PFS by independent review. Secondary end points included tumor response, overall survival, adverse events, and patient-reported outcomes (PROs).\nA total of 1,269 patients were screened, and 345 were randomly assigned to treatment. Median PFS was 11.1 months for afatinib and 6.9 months for chemotherapy (hazard ratio [HR], 0.58; 95% CI, 0.43 to 0.78; P = .001). Median PFS among those with exon 19 deletions and L858R EGFR mutations (n = 308) was 13.6 months for afatinib and 6.9 months for chemotherapy (HR, 0.47; 95% CI, 0.34 to 0.65; P = .001). The most common treatment-related adverse events were diarrhea, rash/acne, and stomatitis for afatinib and nausea, fatigue, and decreased appetite for chemotherapy. PROs favored afatinib, with better control of cough, dyspnea, and pain.\nAfatinib is associated with prolongation of PFS when compared with standard doublet chemotherapy in patients with advanced lung adenocarcinoma and EGFR mutations.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The LUX-Lung 3 study investigated the efficacy of chemotherapy compared with afatinib, a selective, orally bioavailable ErbB family blocker that irreversibly blocks signaling from epidermal growth factor receptor (EGFR/ErbB1), human epidermal growth factor receptor 2 (HER2/ErbB2), and ErbB4 and has wide-spectrum preclinical activity against EGFR mutations.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names and describes EGFR and discusses EGFR mutations."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this phase III study, eligible patients with stage IIIB/IV lung adenocarcinoma were screened for EGFR mutations.",
+      "confidence": 0.8,
+      "reason": "The text refers to 'EGFR mutations', which supports treating EGFR as a gene-level entity."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this phase III study, eligible patients with stage IIIB/IV lung adenocarcinoma were screened for EGFR mutations.",
+      "confidence": 0.9,
+      "reason": "The study population is explicitly patients with lung adenocarcinoma."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "Median PFS among those with exon 19 deletions and L858R EGFR mutations (n = 308) was 13.6 months for afatinib and 6.9 months for chemotherapy (HR, 0.47; 95% CI, 0.34 to 0.65; P = .001).",
+      "confidence": 0.7,
+      "reason": "The paper reports differential treatment outcomes by mutation subtype (consistent with a predictive role for mutation status), but it does not support labeling the biomarker as a 'risk' marker. Rule: prognostic/treatment-association does not automatically justify 'risk'."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Mutation-positive patients were stratified by mutation type (exon 19 deletion, L858R, or other) and race (Asian or non-Asian) before two-to-one random assignment to 40 mg afatinib per day or up to six cycles of cisplatin plus pemetrexed chemotherapy at standard doses every 21 days.",
+      "confidence": 0.85,
+      "reason": "The paper explicitly identifies 'exon 19 deletion' as a mutation type used for stratification."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Mutation-positive patients were stratified by mutation type (exon 19 deletion, L858R, or other) and race (Asian or non-Asian) before two-to-one random assignment to 40 mg afatinib per day or up to six cycles of cisplatin plus pemetrexed chemotherapy at standard doses every 21 days.",
+      "confidence": 0.8,
+      "reason": "The biomarker is the presence of a specific mutation (exon 19 deletion), which the paper explicitly lists."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "Mutation-positive patients were stratified by mutation type (exon 19 deletion, L858R, or other) and race (Asian or non-Asian) before two-to-one random assignment to 40 mg afatinib per day or up to six cycles of cisplatin plus pemetrexed chemotherapy at standard doses every 21 days.",
+      "confidence": 0.75,
+      "reason": "The supplied value 'not_specified' is not one of the allowed vocabulary values (level, expression, sequence variation, modification). The paper describes mutation types (exon 19 deletion), which corresponds to 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "Median PFS among patients with exon 19 deletions and L858R EGFR mutations (n = 308) was 13.6 months for afatinib and 6.9 months for chemotherapy (HR, 0.47; 95% CI, 0.34 to 0.65; P = .001).",
+      "supporting_sentence": "Median PFS among those with exon 19 deletions and L858R EGFR mutations (n = 308) was 13.6 months for afatinib and 6.9 months for chemotherapy (HR, 0.47; 95% CI, 0.34 to 0.65; P = .001).",
+      "confidence": 0.85,
+      "reason": "The paper supports the numerical PFS, hazard ratio, confidence interval, P value, and that n = 308 refers to the combined subgroup of exon 19 deletions and L858R mutations. However, the original evidence statement incorrectly attributes the 13.6-month median PFS specifically to 'EGFR exon 19 deletion' alone (the paper reports this value for the combined exon 19 deletion + L858R group). Also, the supplied trial identifier (NCT00949650) does not appear in the provided source text and thus cannot be verified here."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "best_biomarker_role: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.75)",
+    "evidence: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

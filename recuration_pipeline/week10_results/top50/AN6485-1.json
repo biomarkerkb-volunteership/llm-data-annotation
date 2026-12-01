@@ -1,0 +1,145 @@
+{
+  "record": {
+    "biomarker_id": "AN6485-1",
+    "biomarker_index": "6",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "HOXA9",
+    "assessed_biomarker_entity_id": "NCBI:3205",
+    "assessed_entity_type": "gene",
+    "condition": "ovarian cancer",
+    "condition_id": "DOID:2394",
+    "best_biomarker_role": "predictive",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "",
+    "evidence_source": "PubMed:31865042",
+    "evidence": "Detection of HOXA9 meth-ctDNA during treatment with a PARP inhibitor was associated with worse clinical outcomes. Longitudinal monitoring of HOXA9 meth-ctDNA is clinically feasible and is strongly correlated to clinical outcomes (PFS, OS), suggesting that it may serve as a valuable predictive biomarker to inform clinical decision-making in the setting of platinum-resistant BRCA-mutated OC treated with a PARP inhibitor.",
+    "biomarker": "increased HOXA9 meth-ctDNA level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "increased HOXA9 meth-ctDNA level [biomarker_term_in_review]",
+    "change_type_vocab": "not_specified",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6485-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 6,
+      "biomarker_id": "AN6485-1",
+      "field": "change_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    },
+    {
+      "row_number": 6,
+      "biomarker_id": "AN6485-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "change_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "increased",
+      "reason": "The biomarker string is 'increased HOXA9 meth-ctDNA level', indicating an increased change in biomarker level."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "level",
+      "reason": "The biomarker is described as an 'increased ... level' (HOXA9 meth-ctDNA level), indicating a quantitative change in level rather than sequence variation, expression, or generic modification."
+    }
+  ],
+  "paper": {
+    "pmid": "31865042",
+    "pmcid": null,
+    "title": "Circulating HOXA9-methylated tumour DNA: A novel biomarker of response to poly (ADP-ribose) polymerase inhibition in BRCA-mutated epithelial ovarian cancer.",
+    "abstract": "Poly (ADP-ribose) polymerase (PARP) inhibitors have emerged as a novel treatment option in BRCA-mutated ovarian cancer (OC); however, responses are variable and there is a lack of prognostic and predictive biomarkers. We therefore investigated whether homeobox A9 (HOXA9) promoter methylation in circulating tumour DNA (meth-ctDNA) can serve as a biomarker in patients with platinum-resistant BRCA-mutated OC, undergoing treatment with a PARP inhibitor.\nPatients (n = 32) were enrolled as part of a phase II trial testing veliparib in platinum-resistant BRCA-mutated OC. HOXA9 meth-ctDNA was determined at baseline and just before each treatment cycle using digital droplet polymerase chain reaction. Methylation status and change in methylation compared with baseline were correlated with overall survival (OS) and progression-free survival (PFS).\nDetection of HOXA9 meth-ctDNA during treatment with a PARP inhibitor was associated with worse clinical outcomes. This association was apparent after the first cycle of treatment and maintained throughout treatment. After three treatment cycles, patients with detectable HOXA9 meth-ctDNA had a median PFS of 5.1 months compared with 8.3 months for patients without, and a median OS of 9.5 months compared with 19.4 months (p < 0.0001 and p = 0.002, respectively). Patients with detectable HOXA9 meth-ctDNA at baseline, but subsequent undetectable levels, had the most favourable clinical outcome, followed by patients with undetectable levels throughout. These associations were maintained in multivariate analysis.\nLongitudinal monitoring of HOXA9 meth-ctDNA is clinically feasible and is strongly correlated to clinical outcomes (PFS, OS), suggesting that it may serve as a valuable predictive biomarker to inform clinical decision-making in the setting of platinum-resistant BRCA-mutated OC treated with a PARP inhibitor.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We therefore investigated whether homeobox A9 (HOXA9) promoter methylation in circulating tumour DNA (meth-ctDNA) can serve as a biomarker in patients with platinum-resistant BRCA-mutated OC, undergoing treatment with a PARP inhibitor.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly names homeobox A9 (HOXA9) as the entity being investigated."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We therefore investigated whether homeobox A9 (HOXA9) promoter methylation in circulating tumour DNA (meth-ctDNA) can serve as a biomarker in patients with platinum-resistant BRCA-mutated OC, undergoing treatment with a PARP inhibitor.",
+      "confidence": 0.9,
+      "reason": "HOXA9 is presented as a gene (homeobox A9, HOXA9) in the paper; 'gene' is an allowed controlled vocabulary value."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Poly (ADP-ribose) polymerase (PARP) inhibitors have emerged as a novel treatment option in BRCA-mutated ovarian cancer (OC); however, responses are variable and there is a lack of prognostic and predictive biomarkers.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly studies HOXA9 meth-ctDNA in the context of BRCA-mutated ovarian cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Longitudinal monitoring of HOXA9 meth-ctDNA is clinically feasible and is strongly correlated to clinical outcomes (PFS, OS), suggesting that it may serve as a valuable predictive biomarker to inform clinical decision-making in the setting of platinum-resistant BRCA-mutated OC treated with a PARP inhibitor.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly suggests HOXA9 meth-ctDNA may serve as a predictive biomarker."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of HOXA9 meth-ctDNA (detectable HOXA9 meth-ctDNA)",
+      "supporting_sentence": "Detection of HOXA9 meth-ctDNA during treatment with a PARP inhibitor was associated with worse clinical outcomes.",
+      "confidence": 0.65,
+      "reason": "The paper reports associations for 'detection' or 'detectable' HOXA9 meth-ctDNA and changes to detectability over time (detectable vs undetectable). It does not explicitly state or quantify an 'increased ... level' (i.e., a continuous increase) as the tested variable, so the specific phrasing 'increased HOXA9 meth-ctDNA level' is not fully supported. A rewrite to indicate presence/detectability matches the paper's wording."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of",
+      "supporting_sentence": "Detection of HOXA9 meth-ctDNA during treatment with a PARP inhibitor was associated with worse clinical outcomes.",
+      "confidence": 0.8,
+      "reason": "The study frames the biomarker in terms of detection/detectable versus undetectable (presence), not explicitly as 'increased' or 'decreased'. Therefore 'presence of' is the appropriate controlled-vocabulary value supported by the text."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": "modification",
+      "supporting_sentence": "We therefore investigated whether homeobox A9 (HOXA9) promoter methylation in circulating tumour DNA (meth-ctDNA) can serve as a biomarker in patients with platinum-resistant BRCA-mutated OC, undergoing treatment with a PARP inhibitor.",
+      "confidence": 0.95,
+      "reason": "The biomarker is promoter methylation of HOXA9 in ctDNA, which corresponds to the 'modification' aspect vocabulary."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The supplied evidence text is present in the paper: the association between detectable HOXA9 meth-ctDNA and worse PFS/OS (including the numerical medians and p-values) and the concluding sentence about feasibility and predictive utility are all reported in the source. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.65)",
+    "change_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,133 @@
+{
+  "record": {
+    "biomarker_id": "AN5328-1",
+    "biomarker_index": "16",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:24559322",
+    "evidence": "Regorafenib in metastatic colorectal cancer",
+    "biomarker": "KRAS Exon 2 mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::exon:2:mutation sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5328-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 16,
+      "biomarker_id": "AN5328-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of an exon 2 mutation in KRAS (mod_type_vocab = 'sequence variation' and biomarker_controlled_vocab indicates an exon:2 mutation), so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "24559322",
+    "pmcid": null,
+    "title": "Regorafenib in metastatic colorectal cancer.",
+    "abstract": "Regorafenib is an oral multikinase inhibitor that blocks the activity of protein kinases involved in the regulation of tumor angiogenesis (VEGFR1, 2, 3; angiopoietin-1 receptor), oncogenesis (stem cell growth factor receptor; RET; BRAF including BRAFV600E), and tumor microenvironment (PDGFR-β and FGFR). Based on data from the Phase III CORRECT study, regorafenib stands as a further option for patient affected by metastatic colorectal cancer who have exhausted previous available therapies. Its multi-targeted effect might explain activity in advanced lines of treatment, when cancer cells have been heavily challenged with previous lines of therapy and potentially developed multiple mechanisms of resistance, but also makes difficult to identify predictive biomarkers. In this article we examine preclinical as well as clinical data of regorafenib in the therapy of metastatic colorectal cancer, challenges for potential markers of efficacy and its role in the treatment algorithm.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.9,
+      "reason": "The source text does not mention KRAS or any KRAS-related finding. There is no sentence in the supplied text that names or describes KRAS."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.9,
+      "reason": "The source text does not state the entity type for KRAS (e.g., gene). KRAS is not mentioned in the supplied text, so the claim that the assessed entity type is 'gene' is not supported by this source."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": "metastatic colorectal cancer",
+      "supporting_sentence": "Based on data from the Phase III CORRECT study, regorafenib stands as a further option for patient affected by metastatic colorectal cancer who have exhausted previous available therapies.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly discusses metastatic colorectal cancer, which supports the condition field (the record's 'colorectal cancer' is encompassed by the paper's focus on 'metastatic colorectal cancer')."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The paper discusses difficulty identifying predictive biomarkers, but does not make any statements supporting a 'prognostic' or 'risk' role for the assessed biomarker. The supplied sentence refers to 'predictive biomarkers', which is different from 'prognostic' or 'risk'. Evidence quote failed verbatim verification."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.9,
+      "reason": "The specific biomarker 'KRAS Exon 2 mutation' is not mentioned anywhere in the supplied text; there is no supporting sentence for this biomarker."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The source text does not describe a change type such as 'presence of' for any biomarker or mutation. No sentence in the supplied text refers to presence/absence or similar change types for the assessed biomarker."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The record value 'not_specified' is not among the allowed controlled-vocabulary values (level, expression, sequence variation, modification). The paper does not specify an aspect (e.g., sequence variation) for the biomarker, and since the allowed vocabularies do not include 'not_specified', I cannot map this field to an allowed value based on the supplied text."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this article we examine preclinical as well as clinical data of regorafenib in the therapy of metastatic colorectal cancer, challenges for potential markers of efficacy and its role in the treatment algorithm.",
+      "confidence": 0.9,
+      "reason": "The supplied text (title/abstract) is about regorafenib in metastatic colorectal cancer; the evidence string matches the topic discussed in the source text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: unsupported",
+    "assessed_entity_type: unsupported",
+    "best_biomarker_role: unsupported",
+    "biomarker: unsupported",
+    "change_type_vocab: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

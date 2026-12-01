@@ -1,0 +1,63 @@
+{
+  "record": {
+    "biomarker_id": "AN6284-1",
+    "biomarker_index": "31",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Serum ferritin",
+    "assessed_biomarker_entity_id": "PRO:PR_000050342",
+    "assessed_entity_type": "protein complex",
+    "condition": "COVID-19",
+    "condition_id": "DOID:0080600",
+    "best_biomarker_role": "prognostic",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "2276-4",
+    "evidence_source": "PubMed:32286245",
+    "evidence": "In hospitalized patients with respiratory distress, we recommend clinicians closely monitor WBC count, lymphocyte count, platelet count, IL-6 and serum ferritin as markers for potential progression to critical illness.",
+    "biomarker": "increased SFER level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein complex serum ferritin/PRO:PR_000050342",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6284-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 31,
+      "biomarker_id": "AN6284-1",
+      "field": "assessed_entity_type",
+      "current_value": "protein complex",
+      "issue": "invalid controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "assessed_entity_type",
+      "original_value": "protein complex",
+      "proposed_value": "protein",
+      "reason": "The assessed entity is 'Serum ferritin' with a PRO identifier (PRO:PR_000050342); map to the allowed controlled-vocabulary term 'protein' rather than 'protein complex'."
+    }
+  ],
+  "paper": {
+    "pmid": "32286245",
+    "pmcid": null,
+    "title": "Hematologic, biochemical and immune biomarker abnormalities associated with severe illness and mortality in coronavirus disease 2019 (COVID-19): a meta-analysis.",
+    "abstract": "Background As coronavirus disease 2019 (COVID-19) pandemic rages on, there is urgent need for identification of clinical and laboratory predictors for progression towards severe and fatal forms of this illness. In this study we aimed to evaluate the discriminative ability of hematologic, biochemical and immunologic biomarkers in patients with and without the severe or fatal forms of COVID-19. Methods An electronic search in Medline (PubMed interface), Scopus, Web of Science and China National Knowledge Infrastructure (CNKI) was performed, to identify studies reporting on laboratory abnormalities in patients with COVID-19. Studies were divided into two separate cohorts for analysis: severity (severe vs. non-severe and mortality, i.e. non-survivors vs. survivors). Data was pooled into a meta-analysis to estimate weighted mean difference (WMD) with 95% confidence interval (95% CI) for each laboratory parameter. Results A total number of 21 studies was included, totaling 3377 patients and 33 laboratory parameters. While 18 studies (n = 2984) compared laboratory findings between patients with severe and non-severe COVID-19, the other three (n = 393) compared survivors and non-survivors of the disease and were thus analyzed separately. Patients with severe and fatal disease had significantly increased white blood cell (WBC) count, and decreased lymphocyte and platelet counts compared to non-severe disease and survivors. Biomarkers of inflammation, cardiac and muscle injury, liver and kidney function and coagulation measures were also significantly elevated in patients with both severe and fatal COVID-19. Interleukins 6 (IL-6) and 10 (IL-10) and serum ferritin were strong discriminators for severe disease. Conclusions Several biomarkers which may potentially aid in risk stratification models for predicting severe and fatal COVID-19 were identified. In hospitalized patients with respiratory distress, we recommend clinicians closely monitor WBC count, lymphocyte count, platelet count, IL-6 and serum ferritin as markers for potential progression to critical illness.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [],
+  "needs_human_review": true,
+  "review_reasons": [
+    "Evidence validation failed: Invalid field validation output. Missing: ['condition'], Unexpected: [], Duplicates: []",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

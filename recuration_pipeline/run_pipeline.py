@@ -2,9 +2,11 @@ import argparse
 import json
 from collections import Counter
 
-from recuration_pipeline.config_loader import load_config
-from recuration_pipeline.record_loader import load_configured_records
-from recuration_pipeline.configured_qc import generate_qc_report
+from recuration_pipeline.record_loader import (
+    load_config,
+    load_configured_records
+)
+from recuration_pipeline.rule_checks import generate_qc_report
 from recuration_pipeline.graph_workflow import build_persistent_graph
 
 

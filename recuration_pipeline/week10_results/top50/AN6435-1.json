@@ -1,0 +1,130 @@
+{
+  "record": {
+    "biomarker_id": "AN6435-1",
+    "biomarker_index": "19",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Oxidized low-density lipoprotein",
+    "assessed_biomarker_entity_id": "NCIt:C204113",
+    "assessed_entity_type": "lipoprotein",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "54238-1",
+    "evidence_source": "PubMed:15533907",
+    "evidence": "Higher levels of serum oxLDL may increase risk of colorectal cancer. Cases included both colon and rectal cancers. Risk for colon cancer only was increased with high serum oxLDL levels after adjusting for gender, age, study area, and potential confounders.",
+    "biomarker": "increased OXLDL level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of lipoprotein oxidized low-density lipoprotein/NCIt:C204113",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6435-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 19,
+      "biomarker_id": "AN6435-1",
+      "field": "assessed_entity_type",
+      "current_value": "lipoprotein",
+      "issue": "invalid controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "assessed_entity_type",
+      "original_value": "lipoprotein",
+      "proposed_value": "lipid",
+      "reason": "Assessed entity is oxidized low-density lipoprotein (a lipoprotein particle); map to the allowed controlled vocabulary term 'lipid'."
+    }
+  ],
+  "paper": {
+    "pmid": "15533907",
+    "pmcid": null,
+    "title": "Serum oxidized low-density lipoprotein levels and risk of colorectal cancer: a case-control study nested in the Japan Collaborative Cohort Study.",
+    "abstract": "Oxidative stress plays an important role in carcinogenesis, but few epidemiologic studies have examined associations with risk of colorectal cancer. Relationships between serum levels of oxidized low-density lipoprotein (oxLDL) and oxLDL antibody (oLAB) and colorectal cancer risk were investigated in a case-control study nested in the Japan Collaborative Cohort Study for Evaluation of Cancer Risk. Serum samples and lifestyle information were collected at baseline from 39,242 men and women between 1988 and 1990. Of these, 161 incidents and deaths from colorectal cancer were identified through 1999, and 395 controls were matched for gender, age, and study area. Measurements were taken of serum oxLDL levels in 119 cases and 316 controls and serum oLAB levels in 153 cases and 376 controls. Odds ratios (95% confidence intervals) across quartiles, adjusted for confounding factors, were 1.55 (0.70-3.46), 1.90 (0.84-4.28), and 3.65 (1.50-8.92) for oxLDL (P(trend) = 0.004) and 0.98 (0.54-1.80), 0.75 (0.39-1.48), and 1.68 (0.90-3.13) for oLAB (P(trend) = 0.140). Further adjustment for serum total cholesterol and alpha-tocopherol did not materially change these associations. Odds ratio (95% confidence interval) of the highest quartile of serum oxLDL compared with the lowest quartile was 3.40 (1.09-10.58; P(trend) = 0.045). Analyses restricted to colon cancer cases and corresponding controls yielded similar relationships between serum oxLDL and oLAB levels and risk. In conclusion, higher levels of serum oxLDL may increase risk of colorectal cancer.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Relationships between serum levels of oxidized low-density lipoprotein (oxLDL) and oxLDL antibody (oLAB) and colorectal cancer risk were investigated in a case-control study nested in the Japan Collaborative Cohort Study for Evaluation of Cancer Risk.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly names 'oxidized low-density lipoprotein (oxLDL)' as the measured biomarker associated with colorectal cancer risk."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "lipid",
+      "supporting_sentence": "Relationships between serum levels of oxidized low-density lipoprotein (oxLDL) and oxLDL antibody (oLAB) and colorectal cancer risk were investigated in a case-control study nested in the Japan Collaborative Cohort Study for Evaluation of Cancer Risk.",
+      "confidence": 0.7,
+      "reason": "The paper identifies the entity as oxidized low-density lipoprotein, but the controlled vocabulary for assessed_entity_type does not include 'lipoprotein'. The closest allowed term is 'lipid'. Because the supplied field uses a non-allowed vocabulary value ('lipoprotein'), it cannot be accepted as-is; proposed rewrite uses the allowed term 'lipid'."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, higher levels of serum oxLDL may increase risk of colorectal cancer.",
+      "confidence": 0.9,
+      "reason": "The paper directly assesses and concludes an association with 'colorectal cancer' risk."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, higher levels of serum oxLDL may increase risk of colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The study investigates baseline serum oxLDL in relation to subsequent colorectal cancer incidence and concludes higher levels 'may increase risk', which supports a 'risk' biomarker role rather than merely prognostic."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, higher levels of serum oxLDL may increase risk of colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The paper's conclusion explicitly states that higher serum oxLDL levels are associated with increased colorectal cancer risk, matching the biomarker phrasing 'increased OXLDL level'."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, higher levels of serum oxLDL may increase risk of colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The source text explicitly indicates an increase ('higher levels') in oxLDL associated with increased risk, matching the controlled vocabulary value 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Relationships between serum levels of oxidized low-density lipoprotein (oxLDL) and oxLDL antibody (oLAB) and colorectal cancer risk were investigated in a case-control study nested in the Japan Collaborative Cohort Study for Evaluation of Cancer Risk.",
+      "confidence": 0.9,
+      "reason": "The paper measures 'serum levels' of oxLDL, which corresponds to the allowed aspect 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "Parts of the submitted 'evidence' text are supported but other specific claims cannot be fully verified from the abstract. Supported: the paper concludes 'higher levels of serum oxLDL may increase risk of colorectal cancer' and reports adjusted odds ratios across oxLDL quartiles showing a positive trend; it also states analyses restricted to colon cancer yielded similar relationships, and that controls were matched for gender, age, and study area. Not verifiable from the supplied text: the explicit statement 'Cases included both colon and rectal cancers' (the abstract does not provide a breakdown listing both), and the precise claim 'Risk for colon cancer only was increased with high serum oxLDL levels after adjusting for gender, age, study area, and potential confounders'—while colon-only analyses 'yielded similar relationships', the abstract does not explicitly state the adjustment details for the colon-only subgroup. Therefore the full evidence string as supplied is not fully verifiable from the abstract. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.70)",
+    "evidence: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

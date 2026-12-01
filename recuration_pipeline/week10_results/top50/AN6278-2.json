@@ -1,0 +1,117 @@
+{
+  "record": {
+    "biomarker_id": "AN6278-2",
+    "biomarker_index": "68",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Interleukin-6",
+    "assessed_biomarker_entity_id": "UPKB:P05231",
+    "assessed_entity_type": "protein",
+    "condition": "diabetes mellitus",
+    "condition_id": "DOID:9351",
+    "best_biomarker_role": "prognostic",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "26881-3",
+    "evidence_source": "PubMed:28848164",
+    "evidence": "Our study is suggestive of S100A8/A9 and IL-6 being related to a persistent diabetes status post-surgically and of different pathophysiological mechanisms being involved in the post-surgical changes in the three groups, despite similar decreases in BMI.",
+    "biomarker": "increased IL6 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein IL6/UPKB:P05231",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6278-2",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "28848164",
+    "pmcid": "PMC5644965",
+    "title": "S100A8/A9 (Calprotectin), Interleukin-6, and C-Reactive Protein in Obesity and Diabetes before and after Roux-en-Y Gastric Bypass Surgery.",
+    "abstract": "In obesity, which is a major contributor to insulin resistance and diabetes, the circulating level of S100A8/A9 (calprotectin) is elevated and declines after Roux-en-Y gastric bypass surgery (RYGB). However, studies on S100A8/A9 and the pathophysiological mechanisms in insulin resistance and diabetes are few and contradictory.\nWe studied 48 subjects who underwent RYGB, comprising a non-diabetic control group and two diabetic groups in whom diabetes either regressed or persisted, 6-12 months post-surgically. S100A8/A9, interleukin 6 (IL-6) as well as other inflammatory and diabetes-related markers were measured pre- and post-surgically.\nSignificant and similar decreases of BMI were found in all groups. S100A8/A9 and IL-6 decreased significantly in the group with diabetes remission and in the control group, but not in the group with persistent diabetes. The relative changes in S100A8/A9 and IL-6 correlated significantly (r = 0.905, p = 0.005) only in the group with persistent diabetes. In contrast, leukocyte count and C-reactive protein correlated significantly to S100A8/A9 only in the control group.\nOur study is suggestive of S100A8/A9 and IL-6 being related to a persistent diabetes status post-surgically and of different pathophysiological mechanisms being involved in the post-surgical changes in the three groups, despite similar decreases in BMI.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "S100A8/A9, interleukin 6 (IL-6) as well as other inflammatory and diabetes-related markers were measured pre- and post-surgically.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names interleukin 6 (IL-6) as one of the measured markers."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "The supplied text mentions interleukin 6 (IL-6) by name but does not state its molecular type (e.g., that it is a protein or cytokine). The record's assertation that the assessed entity type is 'protein' is not explicitly supported in the provided source text."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We studied 48 subjects who underwent RYGB, comprising a non-diabetic control group and two diabetic groups in whom diabetes either regressed or persisted, 6-12 months post-surgically.",
+      "confidence": 0.92,
+      "reason": "The paper explicitly studies diabetic groups and refers to persistent diabetes status; this supports the condition 'diabetes mellitus'."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Our study is suggestive of S100A8/A9 and IL-6 being related to a persistent diabetes status post-surgically and of different pathophysiological mechanisms being involved in the post-surgical changes in the three groups, despite similar decreases in BMI.",
+      "confidence": 0.8,
+      "reason": "The sentence states that IL-6 is related to a persistent diabetes status post-surgically, which corresponds to a prognostic role (association with outcome after surgery)."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "IL-6 level is associated with persistent diabetes post-surgically",
+      "supporting_sentence": "S100A8/A9 and IL-6 decreased significantly in the group with diabetes remission and in the control group, but not in the group with persistent diabetes.",
+      "confidence": 0.3,
+      "reason": "The record states 'increased IL6 level' as the biomarker. The paper does not explicitly state that IL-6 is increased in diabetes; it reports that IL-6 decreased after surgery in the remission and control groups but did not decrease in the persistent-diabetes group. That pattern does not directly verify the claim 'increased IL6 level' (absolute increase) as stated."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "differential",
+      "supporting_sentence": "S100A8/A9 and IL-6 decreased significantly in the group with diabetes remission and in the control group, but not in the group with persistent diabetes.",
+      "confidence": 0.45,
+      "reason": "The record lists the change as 'increased'. The source reports decreases in some groups and no decrease in the persistent-diabetes group; it does not report an overall 'increased' change for IL-6. 'Differential' better matches the reported group-specific changes."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "S100A8/A9, interleukin 6 (IL-6) as well as other inflammatory and diabetes-related markers were measured pre- and post-surgically.",
+      "confidence": 0.85,
+      "reason": "The paper describes measurement of circulating markers and explicitly refers to levels (e.g., 'the circulating level of S100A8/A9'), supporting the use of the 'level' aspect."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Our study is suggestive of S100A8/A9 and IL-6 being related to a persistent diabetes status post-surgically and of different pathophysiological mechanisms being involved in the post-surgical changes in the three groups, despite similar decreases in BMI.",
+      "confidence": 0.9,
+      "reason": "This exact sentence appears in the supplied source text. The claims within it (relation to persistent diabetes status, different mechanisms across groups, and similar decreases in BMI) are explicitly stated in the paper and are supported by the preceding sentences (e.g., reporting similar BMI decreases and group-specific changes in IL-6 and S100A8/A9)."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.20)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.30)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.45)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

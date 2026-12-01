@@ -6,7 +6,7 @@ from pathlib import Path
 from recuration_pipeline.graph_workflow import build_persistent_graph
 
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_FILE = BASE_DIR / "biomarkers_top_50.tsv"
 QC_FILE = BASE_DIR / "qc_report.csv"
 OUTPUT_DIR = BASE_DIR / "week8_results"

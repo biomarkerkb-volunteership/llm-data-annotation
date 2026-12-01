@@ -1,0 +1,131 @@
+{
+  "record": {
+    "biomarker_id": "AN5333-2",
+    "biomarker_index": "41",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:23313110",
+    "evidence": "The G12C KRAS mutation is a strong negative predictor for EGFR-TKI treatment, whereas other KRAS mutation types have not negatively predicted treatment efficacy compared with that for the wild-type KRAS genotype.",
+    "biomarker": "KRAS G12C mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::G12C sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5333-2",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 41,
+      "biomarker_id": "AN5333-2",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a KRAS G12C sequence variation (mod_type_vocab = 'sequence variation'), so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "23313110",
+    "pmcid": null,
+    "title": "The dominant role of G12C over other KRAS mutation types in the negative prediction of efficacy of epidermal growth factor receptor tyrosine kinase inhibitors in non-small cell lung cancer.",
+    "abstract": "The role of KRAS mutations in molecular targeted therapy by epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in non-small cell lung cancer (NSCLC) has not been fully understood. The present investigation is aimed at an elucidation of the role of specific KRAS mutation types in predicting outcomes of patients with advanced NSCLC receiving EGFR-TKI therapy. Initially, 448 NSCLC patients were tested for the presence of KRAS mutations, to obtain frequencies of specific KRAS mutation types. Subsequently, the clinical outcome of treatment was evaluated in a subgroup of 38 KRAS-positive patients receiving EGFR-TKI therapy. KRAS mutations were detected in 69 of 448 patients (15.4%), mostly in smokers (17.86% vs. 5.8%, P = 0.0048), and appeared more frequently in adenocarcinomas than in squamous cell NSCLC or NSCLC that is not otherwise specified (21% vs. 6.99% vs. 4.4%, P = 0.0004). The most frequent type of KRAS mutation was G12C. The progression-free survival (PFS) was doubled in a group of non-G12C patients compared with that of the G12C group (9.0 wk vs. 4.3 wk, P = 0.009). The overall survival (OS) was not significantly different between non-G12C and G12C groups (12.1 wk vs. 9.3 wk, P = 0.068). The G12C KRAS mutation is a strong negative predictor for EGFR-TKI treatment, whereas other KRAS mutation types have not negatively predicted treatment efficacy compared with that for the wild-type KRAS genotype.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The role of KRAS mutations in molecular targeted therapy by epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in non-small cell lung cancer (NSCLC) has not been fully understood.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly discusses KRAS mutations throughout, so the entity 'KRAS' is directly supported by the source text."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Initially, 448 NSCLC patients were tested for the presence of KRAS mutations, to obtain frequencies of specific KRAS mutation types.",
+      "confidence": 0.75,
+      "reason": "The text refers to 'KRAS mutations' and testing patients for their presence, which supports that KRAS is being treated as a genomic entity (gene with sequence variants). The paper does not explicitly use the word 'gene', but the context (mutations, mutation types) supports the 'gene' entity type."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": "non-small cell lung cancer",
+      "supporting_sentence": "The role of KRAS mutations in molecular targeted therapy by epidermal growth factor receptor tyrosine kinase inhibitors (EGFR-TKIs) in non-small cell lung cancer (NSCLC) has not been fully understood.",
+      "confidence": 0.95,
+      "reason": "The paper studies KRAS mutations in non-small cell lung cancer (NSCLC). It does not discuss colorectal cancer; therefore the recorded condition 'colorectal cancer' is not supported. Proposed rewrite uses the condition actually studied in the paper."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive (negative predictor of EGFR-TKI efficacy)",
+      "supporting_sentence": "The G12C KRAS mutation is a strong negative predictor for EGFR-TKI treatment, whereas other KRAS mutation types have not negatively predicted treatment efficacy compared with that for the wild-type KRAS genotype.",
+      "confidence": 0.9,
+      "reason": "The paper describes G12C as a 'strong negative predictor' of response to EGFR-TKI therapy (a predictive role). It does not present the finding as a 'risk' biomarker; per validation rule 6, prognostic/predictive associations should not be recast as 'risk' without support."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The G12C KRAS mutation is a strong negative predictor for EGFR-TKI treatment, whereas other KRAS mutation types have not negatively predicted treatment efficacy compared with that for the wild-type KRAS genotype.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly names the G12C KRAS mutation and reports its specific association with treatment outcome, directly supporting this biomarker identifier."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Initially, 448 NSCLC patients were tested for the presence of KRAS mutations, to obtain frequencies of specific KRAS mutation types.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly uses the phrase 'presence of KRAS mutations', which matches the controlled vocabulary value 'presence of'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "The most frequent type of KRAS mutation was G12C.",
+      "confidence": 0.85,
+      "reason": "The submitted value 'not_specified' is not an allowed vocabulary value (allowed: level, expression, sequence variation, modification). The paper discusses a specific mutation (G12C), which corresponds to 'sequence variation'; therefore I propose 'sequence variation' as the appropriate controlled-vocabulary rewrite."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The G12C KRAS mutation is a strong negative predictor for EGFR-TKI treatment, whereas other KRAS mutation types have not negatively predicted treatment efficacy compared with that for the wild-type KRAS genotype.",
+      "confidence": 0.95,
+      "reason": "The evidence statement matches verbatim the concluding sentence in the supplied source text and the comparative claims (G12C negative predictor; other KRAS types not negative compared with wild-type) are explicitly stated in the paper."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: low confidence (0.75)",
+    "condition: unsupported",
+    "best_biomarker_role: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

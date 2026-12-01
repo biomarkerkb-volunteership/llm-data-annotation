@@ -1,0 +1,136 @@
+{
+  "record": {
+    "biomarker_id": "BD0279-1",
+    "biomarker_index": "84",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Complement receptor type 2",
+    "assessed_biomarker_entity_id": "UPKB:P20023",
+    "assessed_entity_type": "protein",
+    "condition": "systemic lupus erythematosus",
+    "condition_id": "DOID:9074",
+    "best_biomarker_role": "risk",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "",
+    "evidence_source": "PubMed:21527715",
+    "evidence": "CR2 enhances antibody production by binding to C3d-tagged antigens, linking innate and adaptive immunity (key in autoimmune activity like lupus)",
+    "biomarker": "presence of mutation in CR2",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::presence:of:mutation:in sequence variation in protein CR2/NCBI:1380",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0279-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 88,
+      "biomarker_id": "BD0279-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Biomarker describes presence of a mutation and mod_type_vocab is 'sequence variation', so aspect pertains to a sequence variation."
+    }
+  ],
+  "paper": {
+    "pmid": "21527715",
+    "pmcid": null,
+    "title": "A crystal structure of the complex between human complement receptor 2 and its ligand C3d.",
+    "abstract": "The interaction of complement receptor 2 (CR2)--which is present on B cells and follicular dendritic cells--with its antigen-bound ligand C3d results in an enhanced antibody response, thus providing an important link between the innate and adaptive immune systems. Although a cocrystal structure of a complex between C3d and the ligand-binding domains of CR2 has been published, several aspects of this structure, including the position in C3d of the binding interface, remained controversial because of disagreement with biochemical data. We now report a cocrystal structure of a CR2(SCR1-2):C3d complex at 3.2 angstrom resolution in which the interaction interfaces differ markedly from the previously published structure and are consistent with the biochemical data. It is likely that, in the previous structure, the interaction was influenced by the presence of zinc acetate additive in the crystallization buffer, leading to a nonphysiological complex. Detailed knowledge of the binding interface now at hand gives the potential to exploit the interaction in vaccine design or in therapeutics directed against autoreactive B cells.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The interaction of complement receptor 2 (CR2)--which is present on B cells and follicular dendritic cells--with its antigen-bound ligand C3d results in an enhanced antibody response, thus providing an important link between the innate and adaptive immune systems.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names 'complement receptor 2 (CR2)' and describes its biological interaction, supporting the identification of the assessed entity."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We now report a cocrystal structure of a CR2(SCR1-2):C3d complex at 3.2 angstrom resolution in which the interaction interfaces differ markedly from the previously published structure and are consistent with the biochemical data.",
+      "confidence": 0.85,
+      "reason": "The paper reports a cocrystal structure and ligand-binding domains for CR2, which supports treating CR2 as a protein."
+    },
+    {
+      "field": "condition",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The paper does not mention systemic lupus erythematosus (or 'lupus') or any specific disease; it only refers more generally to autoreactive B cells and therapeutic potential, so the specific condition 'systemic lupus erythematosus' is not supported."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The paper describes structural interaction between CR2 and C3d and implications for vaccine design or therapeutics, but contains no data or statements establishing CR2 (or mutations in CR2) as a 'risk' biomarker or linking it to disease risk."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The record's biomarker is 'presence of mutation in CR2', but the paper does not report mutations, sequence variants, or use mutation presence as a measured biomarker; it focuses on CR2 structure and its interaction with C3d."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.7,
+      "reason": "The paper does not discuss the presence or absence of mutations or any change-type (increased/decreased/presence/absence); therefore the specific change_type 'presence of' as applied to mutations in CR2 cannot be validated from this text."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.7,
+      "reason": "The provided aspect value 'not_specified' is not among the allowed controlled vocabulary (level, expression, sequence variation, modification). The paper does not provide evidence that would justify selecting one of the allowed aspect types (e.g., it does not report sequence variation), so the aspect cannot be validated as given."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The interaction of complement receptor 2 (CR2)--which is present on B cells and follicular dendritic cells--with its antigen-bound ligand C3d results in an enhanced antibody response, thus providing an important link between the innate and adaptive immune systems.",
+      "confidence": 0.75,
+      "reason": "The paper supports that CR2 interaction with antigen-bound C3d enhances antibody responses and links innate and adaptive immunity (quoted sentence). However, the evidence statement's claim that this is 'key in autoimmune activity like lupus' (and any implication about mutations) is not stated in the paper; lupus is not mentioned and no mutation data are presented."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: unsupported",
+    "best_biomarker_role: unsupported",
+    "biomarker: unsupported",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.70)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.75)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

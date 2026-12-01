@@ -1,0 +1,115 @@
+{
+  "record": {
+    "biomarker_id": "BB1524-1",
+    "biomarker_index": "9",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Alpha-fetoprotein",
+    "assessed_biomarker_entity_id": "UPKB:P02771",
+    "assessed_entity_type": "protein",
+    "condition": "liver cancer",
+    "condition_id": "DOID:3571",
+    "best_biomarker_role": "diagnostic",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "",
+    "evidence_source": "PubMed:12717392",
+    "evidence": "DCP was more sensitive and specific than AFP for differentiating HCC from nonmalignant chronic liver disease. Four groups were studied: G1, normal healthy subjects; G2, patients with noncirrhotic chronic hepatitis; G3, patients with compensated cirrhosis; and G4, patients with histologically proven HCC. AFP levels increased progressively from G1 to G4.",
+    "biomarker": "increased AFP level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein AFP/UPKB:P02771",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BB1524-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "12717392",
+    "pmcid": null,
+    "title": "Des-gamma carboxyprothrombin can differentiate hepatocellular carcinoma from nonmalignant chronic liver disease in american patients.",
+    "abstract": "Mortality due to hepatocellular carcinoma (HCC) has not improved over the last 20 years. This is in part due to the poor performance of available tumor markers leading to delays in diagnosis. Des-gamma carboxy-prothrombin (DCP) has been reported to be more sensitive and specific for the diagnosis of HCC in Japanese patients compared with alpha-fetoprotein (AFP). We conducted a cross-sectional case control study to evaluate whether DCP is more sensitive and specific than AFP for differentiating HCC from nonmalignant liver disease in a cohort of American patients from a single referral center. Four groups were studied: G1, normal healthy subjects; G2, patients with noncirrhotic chronic hepatitis; G3, patients with compensated cirrhosis; and G4, patients with histologically proven HCC. A total of 207 subjects were enrolled. Both DCP and AFP levels increased progressively from G1 to G4, but DCP values had less overlap among the groups than AFP. ROC curve indicated that a DCP value of 125 mAU/mL yielded the best sensitivity (89%; 95% CI, 77%-95%) and specificity (95%; 95% CI, 82%-96%) for differentiating patients with HCC from those with cirrhosis and chronic hepatitis. The optimal AFP cutoff value was 11 ng/mL and was inferior to the DCP value of 125 mAU/mL, the area under the ROC curves being 0.928 versus 0.810, respectively (P =.002). In conclusion, DCP was more sensitive and specific than AFP for differentiating HCC from nonmalignant chronic liver disease. Prospective studies to evaluate the role of DCP in early HCC are underway.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Des-gamma carboxy-prothrombin (DCP) has been reported to be more sensitive and specific for the diagnosis of HCC in Japanese patients compared with alpha-fetoprotein (AFP).",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names alpha-fetoprotein (AFP) and compares it with DCP."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "protein",
+      "supporting_sentence": null,
+      "confidence": 0.45,
+      "reason": "The source text mentions AFP but does not state its molecular type (e.g., that AFP is a protein). The proposed rewrite uses an allowed controlled vocabulary value but this classification is not asserted in the supplied text."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Mortality due to hepatocellular carcinoma (HCC) has not improved over the last 20 years.",
+      "confidence": 0.9,
+      "reason": "The paper discusses hepatocellular carcinoma (HCC), which is liver cancer; the study evaluates markers for diagnosing HCC."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We conducted a cross-sectional case control study to evaluate whether DCP is more sensitive and specific than AFP for differentiating HCC from nonmalignant liver disease in a cohort of American patients from a single referral center.",
+      "confidence": 0.9,
+      "reason": "The study evaluates sensitivity and specificity of markers for differentiating/detecting HCC, supporting a diagnostic role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Both DCP and AFP levels increased progressively from G1 to G4, but DCP values had less overlap among the groups than AFP.",
+      "confidence": 0.9,
+      "reason": "The source explicitly states that AFP levels increased progressively across the study groups."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Both DCP and AFP levels increased progressively from G1 to G4, but DCP values had less overlap among the groups than AFP.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly describes AFP levels as increasing progressively (supports 'increased')."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Both DCP and AFP levels increased progressively from G1 to G4, but DCP values had less overlap among the groups than AFP.",
+      "confidence": 0.9,
+      "reason": "The paper refers to 'levels' of AFP, which matches the controlled vocabulary term 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "All factual claims in the supplied evidence (the four study groups, progressive increase in AFP levels, and the conclusion that DCP was more sensitive and specific than AFP for differentiating HCC from nonmalignant chronic liver disease) are explicitly stated in the source text. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.45)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

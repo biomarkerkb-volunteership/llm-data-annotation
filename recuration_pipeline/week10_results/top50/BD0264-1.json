@@ -1,0 +1,141 @@
+{
+  "record": {
+    "biomarker_id": "BD0264-1",
+    "biomarker_index": "21",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Homocysteine",
+    "assessed_biomarker_entity_id": "PCCID:91552",
+    "assessed_entity_type": "amino acid",
+    "condition": "homocystinuria",
+    "condition_id": "DOID:9263",
+    "best_biomarker_role": "diagnostic",
+    "specimen": "serum",
+    "specimen_id": "UBERON:0001977",
+    "loinc_code": "",
+    "evidence_source": "PubMed:20142522",
+    "evidence": "",
+    "biomarker": "increased homocysteine level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of amino acid homocysteine/PCCID:91552",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0264-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 21,
+      "biomarker_id": "BD0264-1",
+      "field": "assessed_entity_type",
+      "current_value": "amino acid",
+      "issue": "invalid controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "assessed_entity_type",
+      "original_value": "amino acid",
+      "proposed_value": "metabolite",
+      "reason": "Record identifies Homocysteine as an amino acid/small molecule (biomarker_controlled_vocab: 'Increased level of amino acid homocysteine'), so map to controlled type 'metabolite'."
+    }
+  ],
+  "paper": {
+    "pmid": "20142522",
+    "pmcid": null,
+    "title": "Inherited metabolic disorders and stroke part 2: homocystinuria, organic acidurias, and urea cycle disorders.",
+    "abstract": "Several inherited metabolic disorders have been associated with stroke particularly in newborns, children, and young adults. In part 1, we discussed the genetics, stroke pathophysiology, clinical presentation, diagnosis, and treatment of Fabry disease and mitochondrial myopathy, encephalopathy, lactic acidosis, and strokelike episodes. In part 2, we overview homocystinuria, organic acidurias, and urea cycle disorders.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.25,
+      "reason": "The supplied source text does not mention 'Homocysteine'. The paper excerpt only mentions 'homocystinuria' but provides no statement about homocysteine itself, so the entity cannot be verified from this text."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "metabolite",
+      "supporting_sentence": null,
+      "confidence": 0.6,
+      "reason": "The record lists the type as 'amino acid', which is not one of the allowed controlled-vocabulary values. The most appropriate allowed rewrite is 'metabolite'. The paper excerpt does not classify the entity, so the assignment cannot be verified from the supplied text."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In part 2, we overview homocystinuria, organic acidurias, and urea cycle disorders.",
+      "confidence": 0.9,
+      "reason": "The supplied text explicitly names 'homocystinuria' as a topic covered in part 2 of the paper."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "The excerpt gives no information that homocysteine (or any marker) functions as a 'diagnostic' biomarker for homocystinuria. No diagnostic role is stated in the provided text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "The phrase 'increased homocysteine level' does not appear in the supplied text. The excerpt does not report any biomarker measurements or state that homocysteine levels are increased in homocystinuria."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "Although 'increased' is an allowed controlled vocabulary value, the source text does not state that any biomarker value is increased; there is no supporting statement about increased levels in the excerpt."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "While 'level' is an allowed aspect value, the supplied text contains no statements about biomarker levels, so this aspect cannot be verified from the excerpt."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.15,
+      "reason": "The record's evidence field is empty and the supplied paper excerpt contains no data, numerical values, experimental conditions, or specific statements supporting the biomarker claims. Therefore there is no verifiable evidence in the provided text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "assessed_biomarker_entity: low confidence (0.25)",
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.60)",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.20)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.20)",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.20)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.20)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.15)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}
