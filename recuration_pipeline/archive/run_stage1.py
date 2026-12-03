@@ -1,6 +1,6 @@
 import pandas as pd
 
-from qc_rewrite_node import rewrite_flagged_field
+from recuration_pipeline.qc_rewrite_node import rewrite_flagged_field
 
 
 RECORDS_FILE = "recuration_pipeline/biomarkers_top_50.tsv"

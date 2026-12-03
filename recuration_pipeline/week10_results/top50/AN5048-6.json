@@ -1,0 +1,120 @@
+{
+  "record": {
+    "biomarker_id": "AN5048-6",
+    "biomarker_index": "14",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "ERBB2",
+    "assessed_biomarker_entity_id": "NCBI:2064",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:24146218",
+    "evidence": "HER2 in high-risk rectal cancer patients treated in EXPERT-C, a randomized phase II trial of neoadjuvant capecitabine and oxaliplatin (CAPOX) and chemoradiotherapy (CRT) with or without cetuximab",
+    "biomarker": "ERBB2 amplification",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of gene ERBB2/NCBI:2064",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN5048-6",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "24146218",
+    "pmcid": null,
+    "title": "HER2 in high-risk rectal cancer patients treated in EXPERT-C, a randomized phase II trial of neoadjuvant capecitabine and oxaliplatin (CAPOX) and chemoradiotherapy (CRT) with or without cetuximab.",
+    "abstract": "HER2 is an established therapeutic target in breast and gastric cancers. The role of HER2 in rectal cancer is unclear, as conflicting data on the prevalence of HER2 expression in this disease have been reported. We evaluated the prevalence of HER2 and its impact on the outcome of high-risk rectal cancer patients treated with neoadjuvant CAPOX and CRT±cetuximab in the EXPERT-C trial.\nEligible patients with available tumour tissue for HER2 analysis were included. HER2 expression was determined by immunohistochemistry (IHC) in pre-treatment biopsies and/or surgical specimens (score 0-3+). Immunostaining was scored according to the consensus panel recommendations on HER2 scoring for gastric cancer. Tumours with equivocal IHC result (2+) were tested for HER2 amplification by D-ISH. Tumours with IHC 3+ or D-ISH ratio ≥2.0 were classified as HER2+. The impact of HER2 on primary and secondary end points of the study was analysed.\nOf 164 eligible study patients, 104 (63%) biopsy and 114 (69%) surgical specimens were available for analysis. Only 3 of 104 (2.9%) and 3 of 114 (2.6%) were HER2+, respectively. In 77 patients with paired specimens, concordance for HER2 status was found in 74 (96%). Overall, 141 patients were assessable for HER2 and 6 out of 141 (4.3%) had HER2 overexpression and/or amplification. The median follow-up was 58.6 months. HER2 was not associated with a difference in the outcome for any of the study end points, including in the subset of 90 KRAS/BRAF wild-type patients treated±cetuximab.\nBased on the low prevalence of expression as recorded in the EXPERT-C trial, HER2 does not appear to represent a useful therapeutic target in high-risk rectal cancer. However, the role of HER2 as a potential predictive biomarker of resistance to anti-EGFR-based treatments and a therapeutic target in anti-EGFR refractory metastatic colorectal cancer (CRC) warrants further investigation.\nISRCTN Register: 99828560.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "HER2",
+      "supporting_sentence": "HER2 is an established therapeutic target in breast and gastric cancers.",
+      "confidence": 0.8,
+      "reason": "The paper consistently refers to the biomarker as 'HER2'. It does not use the symbol 'ERBB2' anywhere in the supplied text, so the exact entity name 'ERBB2' is not supported by the source text."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Tumours with equivocal IHC result (2+) were tested for HER2 amplification by D-ISH.",
+      "confidence": 0.85,
+      "reason": "The paper reports testing for HER2 amplification (D-ISH), which is an assessment of gene copy number and supports the 'gene' entity type."
+    },
+    {
+      "field": "condition",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "rectal cancer",
+      "supporting_sentence": "We evaluated the prevalence of HER2 and its impact on the outcome of high-risk rectal cancer patients treated with neoadjuvant CAPOX and CRT±cetuximab in the EXPERT-C trial.",
+      "confidence": 0.88,
+      "reason": "The study population is described specifically as high-risk rectal cancer patients. The supplied record lists 'colorectal cancer' (a broader term) which is not the exact condition reported for the trial participants in the supplied text."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Based on the low prevalence of expression as recorded in the EXPERT-C trial, HER2 does not appear to represent a useful therapeutic target in high-risk rectal cancer. However, the role of HER2 as a potential predictive biomarker of resistance to anti-EGFR-based treatments and a therapeutic target in anti-EGFR refractory metastatic colorectal cancer (CRC) warrants further investigation.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly concludes HER2 does not appear to be a useful therapeutic target in high-risk rectal cancer, but also suggests a potential predictive role in other contexts; this mixed conclusion means a single 'best_biomarker_role' is not unambiguously supported by the supplied text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "HER2 overexpression and/or amplification",
+      "supporting_sentence": "Overall, 141 patients were assessable for HER2 and 6 out of 141 (4.3%) had HER2 overexpression and/or amplification.",
+      "confidence": 0.85,
+      "reason": "The paper reports 'HER2 overexpression and/or amplification'. The record specifies 'ERBB2 amplification' — while amplification is part of the paper's findings, the supplied text uses 'HER2' and explicitly combines overexpression and/or amplification, so the exact phrasing 'ERBB2 amplification' is not fully supported."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of",
+      "supporting_sentence": "Overall, 141 patients were assessable for HER2 and 6 out of 141 (4.3%) had HER2 overexpression and/or amplification.",
+      "confidence": 0.78,
+      "reason": "The paper reports presence/occurrence of HER2 overexpression and/or amplification in a subset of tumors. The record's 'increased' is not the exact wording used; 'presence of' better matches the reported categorical finding of overexpression/amplification."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "expression",
+      "supporting_sentence": "HER2 expression was determined by immunohistochemistry (IHC) in pre-treatment biopsies and/or surgical specimens (score 0-3+).",
+      "confidence": 0.9,
+      "reason": "The study measures HER2 expression by IHC (and amplification by D-ISH). The record's 'level' is not the exact aspect term used in the paper; 'expression' is explicitly used and is a closer match."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "This phrasing matches the paper title and the abstract description that the analysis concerns HER2 in high-risk rectal cancer patients treated in the EXPERT-C randomized phase II trial with neoadjuvant CAPOX and CRT±cetuximab. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "condition: insufficient_evidence",
+    "best_biomarker_role: insufficient_evidence",
+    "biomarker: insufficient_evidence",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.78)",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

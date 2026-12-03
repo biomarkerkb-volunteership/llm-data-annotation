@@ -1,0 +1,134 @@
+{
+  "record": {
+    "biomarker_id": "AN5027-4",
+    "biomarker_index": "60",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "EGFR",
+    "assessed_biomarker_entity_id": "NCBI:1956",
+    "assessed_entity_type": "gene",
+    "condition": "lung non-small cell carcinoma",
+    "condition_id": "DOID:3908",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:25668228",
+    "evidence": "The T790M mutation in EGFR has been shown to confer resistance to the tyrosine kinase inhibitor erlotinib, and patients harboring this mutation that are placed on the drug are likely to relapse.",
+    "biomarker": "EGFR T790M mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::T790M sequence variation in gene EGFR/NCBI:1956",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5027-4",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 60,
+      "biomarker_id": "AN5027-4",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of the T790M sequence variation in EGFR and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "25668228",
+    "pmcid": null,
+    "title": "EGFR T790M resistance mutation in non small-cell lung carcinoma.",
+    "abstract": "Lung cancer patients carrying sensitive epidermal growth factor receptor (EGFR) mutations show dramatic responses to tyrosine kinase inhibitors (TKIs). However, the majority of patients whose disease responds to drugs eventually develop resistance to these EGFR-TKIs. The T790M gatekeeper mutation in the EGFR tyrosine kinase domain accounts for half of resistance to these drugs. In some patients, this mutation is also detected as a primary event before drug exposure, at a frequency that is highly dependent on the technique used. This review will focus on the methods that have been used to detect the T790M mutation, and its potential clinical applications both in TKI naïve patients and in patients with an acquired resistance.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Lung cancer patients carrying sensitive epidermal growth factor receptor (EGFR) mutations show dramatic responses to tyrosine kinase inhibitors (TKIs).",
+      "confidence": 0.95,
+      "reason": "The paper explicitly names and discusses EGFR (epidermal growth factor receptor)."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Lung cancer patients carrying sensitive epidermal growth factor receptor (EGFR) mutations show dramatic responses to tyrosine kinase inhibitors (TKIs).",
+      "confidence": 0.8,
+      "reason": "The text refers to EGFR mutations and the kinase domain, which supports treating EGFR as a gene (sequence with mutations)."
+    },
+    {
+      "field": "condition",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The paper title explicitly names non small-cell lung carcinoma as the condition. Evidence quote failed verbatim verification."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "predictive (resistance to EGFR-TKIs)",
+      "supporting_sentence": "The T790M gatekeeper mutation in the EGFR tyrosine kinase domain accounts for half of resistance to these drugs.",
+      "confidence": 0.7,
+      "reason": "The paper supports that T790M is associated with resistance to EGFR TKIs (a predictive role). It does not state a prognostic role or that it is a 'risk' biomarker as given; therefore the supplied 'prognostic;risk' designation is not supported."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The T790M gatekeeper mutation in the EGFR tyrosine kinase domain accounts for half of resistance to these drugs.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly discusses the EGFR T790M mutation."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In some patients, this mutation is also detected as a primary event before drug exposure, at a frequency that is highly dependent on the technique used.",
+      "confidence": 0.9,
+      "reason": "The text discusses detection/presence of the mutation (presence of the T790M mutation)."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "The T790M gatekeeper mutation in the EGFR tyrosine kinase domain accounts for half of resistance to these drugs.",
+      "confidence": 0.9,
+      "reason": "The allowed controlled-vocabulary values are {level, expression, sequence variation, modification}. The record value 'not_specified' is outside the allowed set. The paper discusses a specific mutation, which corresponds to 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "The T790M mutation in EGFR accounts for a large fraction of resistance to EGFR tyrosine kinase inhibitors and can also be detected as a primary event before drug exposure.",
+      "supporting_sentence": "However, the majority of patients whose disease responds to drugs eventually develop resistance to these EGFR-TKIs. The T790M gatekeeper mutation in the EGFR tyrosine kinase domain accounts for half of resistance to these drugs.",
+      "confidence": 0.65,
+      "reason": "Parts of the provided evidence are supported (T790M contributes substantially to resistance to EGFR TKIs and can be present before drug exposure). However, the statement specifically names erlotinib, which is not mentioned in the supplied text, and the claim that 'patients ... are likely to relapse' is not explicitly stated or quantified in the paper. Therefore the full original evidence sentence cannot be verified from this source."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: insufficient_evidence",
+    "condition: low confidence (0.50)",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.65)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

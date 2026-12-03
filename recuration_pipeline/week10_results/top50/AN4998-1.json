@@ -1,0 +1,135 @@
+{
+  "record": {
+    "biomarker_id": "AN4998-1",
+    "biomarker_index": "59",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "EGFR",
+    "assessed_biomarker_entity_id": "NCBI:1956",
+    "assessed_entity_type": "gene",
+    "condition": "cancer",
+    "condition_id": "DOID:162",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:19147750",
+    "evidence": "EGFR L858R was expressed in Ba/F3 cells which do not contain endogenous EGFR, and conferred growth factor independance to the cells. Cells were plated and treated with 1st generation EGFR inhibitors Gefitinib, Erlotinib, or the the tool compound AEE788, and IC50 values were measured. L858R EGFR cells had very low IC50 nmol/L values for all three inhibitors in comparison to other constructs (Gefitinib=12, Erlotinib=6, AEE788=6), indicating sensitivity to all three constructs.",
+    "biomarker": "EGFR L858R mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::L858R sequence variation in gene EGFR/NCBI:1956",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4998-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 59,
+      "biomarker_id": "AN4998-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "The record describes presence of the L858R sequence variation in EGFR (biomarker_controlled_vocab and mod_type_vocab indicate a sequence variation), so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "19147750",
+    "pmcid": null,
+    "title": "Functional analysis of epidermal growth factor receptor (EGFR) mutations and potential implications for EGFR targeted therapy.",
+    "abstract": "Epidermal growth factor receptor (EGFR) mutations in non-small cell lung cancer (NSCLC) might be predictive for clinical response to EGFR inhibitor treatment. However, retrospective analyses of EGFR mutations in clinical trials have shown inconclusive results and the effect of EGFR sequencing in NSCLC is still controversial. Because the vast majority of EGFR mutations described have not been functionally characterized, simple correlation of mutational status and treatment response may not provide reliable information about the predictive value of EGFR mutations. Thus, we aimed to characterize a comprehensive panel of clinically observed EGFR mutations.\nA panel of 30 EGFR mutations was cloned and characterized for kinase activity and the ability to confer growth factor independence. Interestingly, 4 of 30 EGFR mutations showed no kinase activity even after ligand stimulation and were not able to confer growth factor independence. Ba/F3 cells expressing activating EGFR mutants were then used to test the efficacy of EGFR inhibitors in a cell proliferation assay. IC(50) values were calculated for gefitinib, erlotinib, and AEE788. We show that the sensitivity of EGFR mutations toward different inhibitors varies significantly, thus establishing a comprehensive sensitivity profile for each inhibitor.\nEGFR mutations identified in NSCLC patients display distinct biological features. The variability in kinase activity, transforming potential, and sensitivity to EGFR inhibitors has to be considered in clinical studies aiming to correlate mutational status and drug response. The identification of comprehensive drug resistance profiles opens the opportunity to test alternative EGFR inhibitors in vitro.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": "EGFR",
+      "supporting_sentence": "A panel of 30 EGFR mutations was cloned and characterized for kinase activity and the ability to confer growth factor independence.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly discusses EGFR mutations and experiments performed on EGFR, supporting that the assessed entity is EGFR."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": "gene",
+      "supporting_sentence": "A panel of 30 EGFR mutations was cloned and characterized for kinase activity and the ability to confer growth factor independence.",
+      "confidence": 0.85,
+      "reason": "The paper describes cloning of EGFR mutations, which supports treating the assessed entity as a gene."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": "cancer",
+      "supporting_sentence": "Epidermal growth factor receptor (EGFR) mutations in non-small cell lung cancer (NSCLC) might be predictive for clinical response to EGFR inhibitor treatment.",
+      "confidence": 0.9,
+      "reason": "The source explicitly links EGFR mutations to non-small cell lung cancer (a cancer), supporting the condition 'cancer'."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "Epidermal growth factor receptor (EGFR) mutations in non-small cell lung cancer (NSCLC) might be predictive for clinical response to EGFR inhibitor treatment.",
+      "confidence": 0.4,
+      "reason": "The paper discusses EGFR mutations as potentially predictive of clinical response to EGFR inhibitors (i.e., predictive of drug sensitivity). It does not present evidence that EGFR (or the specific mutation) is a 'risk' biomarker (associated with risk of disease), so the assigned role 'risk' is not supported. Proposed rewrite 'predictive' aligns with the text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "EGFR mutations (activating EGFR mutants)",
+      "supporting_sentence": null,
+      "confidence": 0.2,
+      "reason": "The supplied evidence names a specific mutation (L858R), but the provided source text does not mention L858R specifically. The paper refers broadly to a panel of EGFR mutations and activating EGFR mutants but does not verify the L858R variant or its properties in the supplied text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": "presence of",
+      "supporting_sentence": "EGFR mutations identified in NSCLC patients display distinct biological features.",
+      "confidence": 0.8,
+      "reason": "The paper discusses identified EGFR mutations in patients, which supports the notion of the 'presence of' a mutation as the change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "A panel of 30 EGFR mutations was cloned and characterized for kinase activity and the ability to confer growth factor independence.",
+      "confidence": 0.6,
+      "reason": "The original value 'not_specified' is not in the allowed vocabulary (allowed: level, expression, sequence variation, modification). The paper discusses mutations (sequence variants), so 'sequence variation' is the appropriate controlled-vocabulary rewrite. The supplied value is thus unsupported because it is outside the allowed vocabulary."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Ba/F3 cells expressing activating EGFR mutants were then used to test the efficacy of EGFR inhibitors in a cell proliferation assay.",
+      "confidence": 0.25,
+      "reason": "Many factual claims in the supplied evidence cannot be verified from the provided source text. The paper does state that Ba/F3 cells expressing activating EGFR mutants were used and that IC50 values were calculated for gefitinib, erlotinib, and AEE788, but it does not (in the supplied text) mention the L858R mutation by name, does not provide per-mutation IC50 numerical values (e.g., Gefitinib=12 nmol/L, Erlotinib=6 nmol/L, AEE788=6 nmol/L), and does not state that Ba/F3 cells 'do not contain endogenous EGFR'. The paper also does not verify that L858R specifically conferred growth factor independence or that its IC50 values were 'very low' relative to other constructs. Therefore the detailed experimental claims and numerical values in the provided evidence string cannot be confirmed from the supplied source text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.40)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.20)",
+    "aspect_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: low confidence (0.60)",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.25)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

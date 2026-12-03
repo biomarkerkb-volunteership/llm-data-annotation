@@ -1,0 +1,114 @@
+{
+  "record": {
+    "biomarker_id": "BD0265-1",
+    "biomarker_index": "25",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "SAA1",
+    "assessed_biomarker_entity_id": "NCBI:6288",
+    "assessed_entity_type": "gene",
+    "condition": "pancreatic cancer",
+    "condition_id": "DOID:1793",
+    "best_biomarker_role": "monitoring",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "48498-0",
+    "evidence_source": "PubMed:16211233",
+    "evidence": "The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers.",
+    "biomarker": "increased SAA1 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of gene SAA1/NCBI:6288",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0265-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "16211233",
+    "pmcid": null,
+    "title": "Serum amyloid A as a tumor marker in sera of nude mice with orthotopic human pancreatic cancer and in plasma of patients with pancreatic cancer.",
+    "abstract": "We screened an orthotopic nude mouse model of human pancreatic cancer for candidate serum biomarkers and examined their presence in the plasma of pancreatic cancer patients. Nude mice were injected in the pancreas with L3.9pl human pancreatic cancer cells. One week later, the mice were randomized into 4 treatment groups: i) control, saline; ii) oral STI 571; iii) intraperitoneal gemcitabine; and iv) STI 571 and gemcitabine. After 1, 2, and 3 weeks of treatment, sera and tumors were collected from mice in each group as well as uninjected mice. All sera were analyzed by surface enhanced laser desorption ionization mass spectrometry using ProteinChip technology. Protein profiles were analyzed with the Biomarker Wizard software package. The concentration of candidate proteins was evaluated in mouse sera and plasma from 135 pancreatic cancer patients, 7 pancreatitis patients, and 113 healthy volunteers. The combination therapy inhibited tumor growth. A 11.7-kDa protein peak correlating with tumor weight was purified by gel filtration, separated by SDS-PAGE, and identified as mouse serum amyloid A (SAA) by amino acid sequencing and public database searches. The expression of SAA in mouse sera was confirmed by Western blotting and correlated with tumor weight. The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers (mean value: 180.1 microg/ml vs 27.9 microg/ml: P<0.01) or pancreatitis patients. For SAA used as a single tumor marker with a cut-off of 75 microg/ml, the sensitivity for pancreatic cancer was 96.5% and specificity was 31.9%. Our search for specific marker proteins to identify pancreatic cancer was unsuccessful. Although SAA is not specific for pancreatic cancer and not sensitive enough to detect stage I patients, it may be a candidate biomarker for detecting and monitoring the progressive growth of pancreatic cancer.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "serum amyloid A (SAA)",
+      "supporting_sentence": "A 11.7-kDa protein peak correlating with tumor weight was purified by gel filtration, separated by SDS-PAGE, and identified as mouse serum amyloid A (SAA) by amino acid sequencing and public database searches.",
+      "confidence": 0.86,
+      "reason": "The paper identifies and measures serum amyloid A (SAA) but does not specify the isoform SAA1. The record's entity 'SAA1' is more specific than what the paper reports, so the exact label SAA1 is not supported."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "unsupported",
+      "proposed_rewrite": "protein",
+      "supporting_sentence": "A 11.7-kDa protein peak correlating with tumor weight was purified by gel filtration, separated by SDS-PAGE, and identified as mouse serum amyloid A (SAA) by amino acid sequencing and public database searches.",
+      "confidence": 0.9,
+      "reason": "The paper reports identification and measurement of a protein (serum amyloid A) in sera/plasma; it does not report gene-level measurements. Therefore the type 'gene' is not supported by the source."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers (mean value: 180.1 microg/ml vs 27.9 microg/ml: P<0.01) or pancreatitis patients.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly studies and reports SAA levels in pancreatic cancer patients."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Although SAA is not specific for pancreatic cancer and not sensitive enough to detect stage I patients, it may be a candidate biomarker for detecting and monitoring the progressive growth of pancreatic cancer.",
+      "confidence": 0.9,
+      "reason": "The authors explicitly state that SAA 'may be a candidate biomarker for detecting and monitoring the progressive growth of pancreatic cancer,' supporting the 'monitoring' role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "increased SAA level",
+      "supporting_sentence": "The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers (mean value: 180.1 microg/ml vs 27.9 microg/ml: P<0.01) or pancreatitis patients.",
+      "confidence": 0.85,
+      "reason": "The paper supports increased SAA levels in pancreatic cancer patients versus controls, but it does not specify the isoform SAA1. Therefore 'increased SAA1 level' is not fully supported; 'increased SAA level' would be supported."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers (mean value: 180.1 microg/ml vs 27.9 microg/ml: P<0.01) or pancreatitis patients.",
+      "confidence": 0.9,
+      "reason": "The paper states SAA levels were 'significantly higher' in pancreatic cancer patients, which corresponds to 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers (mean value: 180.1 microg/ml vs 27.9 microg/ml: P<0.01) or pancreatitis patients.",
+      "confidence": 0.9,
+      "reason": "The paper reports the 'level' of SAA in plasma; this matches the controlled vocabulary term 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers (mean value: 180.1 microg/ml vs 27.9 microg/ml: P<0.01) or pancreatitis patients.",
+      "confidence": 0.9,
+      "reason": "The record's evidence statement ('The level of SAA in plasma of pancreatic cancer patients correlated with clinical stage and was significantly higher than in normal volunteers.') is a concise restatement of this sentence in the paper. Numerical values and comparison to pancreatitis patients are present in the source but the record omitted them; omission does not make the stated claims inaccurate."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "assessed_entity_type: unsupported",
+    "biomarker: insufficient_evidence"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

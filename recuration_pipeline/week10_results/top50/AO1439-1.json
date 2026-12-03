@@ -1,0 +1,131 @@
+{
+  "record": {
+    "biomarker_id": "AO1439-1",
+    "biomarker_index": "24",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "SMAD7",
+    "assessed_biomarker_entity_id": "dbSNP:rs4939827",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:17934461",
+    "evidence": "A genome-wide association study shows that common alleles of SMAD7 influence colorectal cancer risk",
+    "biomarker": "presence of rs4939827 mutation in SMAD7",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of dbSNP:rs4939827 sequence variation in gene SMAD7/NCBI:4092",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AO1439-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 24,
+      "biomarker_id": "AO1439-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a specific dbSNP sequence variation (rs4939827) in gene SMAD7, so aspect type is sequence variation."
+    }
+  ],
+  "paper": {
+    "pmid": "17934461",
+    "pmcid": null,
+    "title": "A genome-wide association study shows that common alleles of SMAD7 influence colorectal cancer risk.",
+    "abstract": "To identify risk variants for colorectal cancer (CRC), we conducted a genome-wide association study, genotyping 550,163 tag SNPs in 940 individuals with familial colorectal tumor (627 CRC, 313 advanced adenomas) and 965 controls. We evaluated selected SNPs in three replication sample sets (7,473 cases, 5,984 controls) and identified three SNPs in SMAD7 (involved in TGF-beta and Wnt signaling) associated with CRC. Across the four sample sets, the association between rs4939827 and CRC was highly statistically significant (P(trend) = 1.0 x 10(-12)).",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We evaluated selected SNPs in three replication sample sets (7,473 cases, 5,984 controls) and identified three SNPs in SMAD7 (involved in TGF-beta and Wnt signaling) associated with CRC.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names SMAD7 as the locus in which SNPs were identified that are associated with colorectal cancer."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We evaluated selected SNPs in three replication sample sets (7,473 cases, 5,984 controls) and identified three SNPs in SMAD7 (involved in TGF-beta and Wnt signaling) associated with CRC.",
+      "confidence": 0.8,
+      "reason": "The text reports SNPs in SMAD7, indicating SMAD7 is the genomic locus (gene) being interrogated."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "To identify risk variants for colorectal cancer (CRC), we conducted a genome-wide association study, genotyping 550,163 tag SNPs in 940 individuals with familial colorectal tumor (627 CRC, 313 advanced adenomas) and 965 controls.",
+      "confidence": 0.95,
+      "reason": "The study explicitly targets colorectal cancer (CRC) and reports sample counts for CRC cases and related lesions."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "To identify risk variants for colorectal cancer (CRC), we conducted a genome-wide association study, genotyping 550,163 tag SNPs in 940 individuals with familial colorectal tumor (627 CRC, 313 advanced adenomas) and 965 controls.",
+      "confidence": 0.85,
+      "reason": "The paper's stated aim is to identify 'risk variants' and reports SNP associations with CRC, supporting the label 'risk' for the biomarker role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of rs4939827",
+      "supporting_sentence": "Across the four sample sets, the association between rs4939827 and CRC was highly statistically significant (P(trend) = 1.0 x 10(-12)).",
+      "confidence": 0.5,
+      "reason": "The paper shows a strong association between rs4939827 and CRC and separately reports SNPs in SMAD7, but the supplied text does not explicitly state that rs4939827 is located in SMAD7. Therefore the specific phrasing 'in SMAD7' cannot be verified from the provided excerpt; the association of rs4939827 with CRC is supported, so a rewrite without the locus ('presence of rs4939827') is proposed."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Across the four sample sets, the association between rs4939827 and CRC was highly statistically significant (P(trend) = 1.0 x 10(-12)).",
+      "confidence": 0.7,
+      "reason": "The reported finding concerns a specific SNP (rs4939827) whose association with disease implies the presence of that variant is the relevant change; the study design (genotyping SNPs) supports 'presence of' as the change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "To identify risk variants for colorectal cancer (CRC), we conducted a genome-wide association study, genotyping 550,163 tag SNPs in 940 individuals with familial colorectal tumor (627 CRC, 313 advanced adenomas) and 965 controls.",
+      "confidence": 0.9,
+      "reason": "The submitted value 'not_specified' is not among the allowed controlled-vocabulary values. The paper describes genotyping SNPs (sequence variants), so the appropriate allowed aspect is 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We evaluated selected SNPs in three replication sample sets (7,473 cases, 5,984 controls) and identified three SNPs in SMAD7 (involved in TGF-beta and Wnt signaling) associated with CRC.",
+      "confidence": 0.85,
+      "reason": "The evidence statement that a genome-wide association study shows alleles of SMAD7 influence colorectal cancer risk is supported: the paper reports a GWAS with replication and identifies SNPs in SMAD7 associated with CRC (one SNP, rs4939827, shows a highly significant association)."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.50)",
+    "change_type_vocab: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

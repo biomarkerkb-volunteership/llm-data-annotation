@@ -1,0 +1,133 @@
+{
+  "record": {
+    "biomarker_id": "AN4675-4",
+    "biomarker_index": "89",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "ALK",
+    "assessed_biomarker_entity_id": "NCBI:238",
+    "assessed_entity_type": "gene",
+    "condition": "lung non-small cell carcinoma",
+    "condition_id": "DOID:3908",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:21575866",
+    "evidence": "CH5424802 treatment resulted in significant tumor regression in xenograft models produced from Ba/F3 cells expressing EML4-ALK or EML4-ALK with the L1196M mutation.",
+    "biomarker": "ALK EML4::ALK mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::EML4::ALK sequence variation in gene ALK/NCBI:238",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4675-4",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 94,
+      "biomarker_id": "AN4675-4",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of an EML4::ALK sequence variation and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "21575866",
+    "pmcid": null,
+    "title": "CH5424802, a selective ALK inhibitor capable of blocking the resistant gatekeeper mutant.",
+    "abstract": "Anaplastic lymphoma kinase (ALK) is a tyrosine kinase that is constitutively activated in certain cancers, following gene alterations such as chromosomal translocation, amplification, or point mutation. Here, we identified CH5424802, a potent, selective, and orally available ALK inhibitor with a unique chemical scaffold, showing preferential antitumor activity against cancers with gene alterations of ALK, such as nonsmall cell lung cancer (NSCLC) cells expressing EML4-ALK fusion and anaplastic large-cell lymphoma (ALCL) cells expressing NPM-ALK fusion in vitro and in vivo. CH5424802 inhibited ALK L1196M, which corresponds to the gatekeeper mutation conferring common resistance to kinase inhibitors, and blocked EML4-ALK L1196M-driven cell growth. Our results support the potential for clinical evaluation of CH5424802 for the treatment of patients with ALK-driven tumors.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Anaplastic lymphoma kinase (ALK) is a tyrosine kinase that is constitutively activated in certain cancers, following gene alterations such as chromosomal translocation, amplification, or point mutation.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names ALK and describes it as a gene/protein altered in cancers."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Anaplastic lymphoma kinase (ALK) is a tyrosine kinase that is constitutively activated in certain cancers, following gene alterations such as chromosomal translocation, amplification, or point mutation.",
+      "confidence": 0.85,
+      "reason": "The text refers to gene alterations of ALK, supporting classification as a gene."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Here, we identified CH5424802, a potent, selective, and orally available ALK inhibitor with a unique chemical scaffold, showing preferential antitumor activity against cancers with gene alterations of ALK, such as nonsmall cell lung cancer (NSCLC) cells expressing EML4-ALK fusion and anaplastic large-cell lymphoma (ALCL) cells expressing NPM-ALK fusion in vitro and in vivo.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly mentions nonsmall cell lung cancer (NSCLC) as an ALK-driven condition."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The paper reports drug activity against ALK-driven tumors (therapeutic/predictive context) but does not present evidence that ALK or its alterations are associated with increased risk of developing disease. Per rule 6, absence of a risk/prognostic association in the text means 'risk' is not supported."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "EML4-ALK fusion and ALK L1196M mutation",
+      "supporting_sentence": "Here, we identified CH5424802, a potent, selective, and orally available ALK inhibitor with a unique chemical scaffold, showing preferential antitumor activity against cancers with gene alterations of ALK, such as nonsmall cell lung cancer (NSCLC) cells expressing EML4-ALK fusion and anaplastic large-cell lymphoma (ALCL) cells expressing NPM-ALK fusion in vitro and in vivo.",
+      "confidence": 0.7,
+      "reason": "The paper supports the presence of the EML4-ALK fusion and specifically mentions the ALK L1196M gatekeeper mutation, but the submitted biomarker string ('ALK EML4::ALK mutation') is ambiguous/incorrectly formatted. Proposed rewrite reflects the exact alterations described in the text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Here, we identified CH5424802, a potent, selective, and orally available ALK inhibitor with a unique chemical scaffold, showing preferential antitumor activity against cancers with gene alterations of ALK, such as nonsmall cell lung cancer (NSCLC) cells expressing EML4-ALK fusion and anaplastic large-cell lymphoma (ALCL) cells expressing NPM-ALK fusion in vitro and in vivo.",
+      "confidence": 0.85,
+      "reason": "The paper refers to cancers 'expressing EML4-ALK fusion', which supports the 'presence of' this gene alteration."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "CH5424802 inhibited ALK L1196M, which corresponds to the gatekeeper mutation conferring common resistance to kinase inhibitors, and blocked EML4-ALK L1196M-driven cell growth.",
+      "confidence": 0.8,
+      "reason": "The submitted value 'not_specified' is not in the allowed vocabulary (level, expression, sequence variation, modification). The paper specifically describes a gatekeeper mutation (L1196M) and fusion, which fit 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.7,
+      "reason": "The provided evidence statement claims: (1) 'treatment resulted in significant tumor regression' — the paper states 'preferential antitumor activity' and in vivo activity but does not use the phrase 'tumor regression' or quantify significance; (2) 'xenograft models produced from Ba/F3 cells' — the excerpt does not mention xenograft model type or Ba/F3 cells; (3) it does support activity against EML4-ALK and the L1196M mutant and reports inhibition/blocking of L1196M-driven growth, but the specific experimental details and the exact claim of 'significant tumor regression in xenograft models from Ba/F3 cells' cannot be verified from the supplied text. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.70)",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

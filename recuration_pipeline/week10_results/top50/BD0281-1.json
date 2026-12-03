@@ -1,0 +1,119 @@
+{
+  "record": {
+    "biomarker_id": "BD0281-1",
+    "biomarker_index": "86",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Prostate-specific antigen",
+    "assessed_biomarker_entity_id": "UPKB:P07288",
+    "assessed_entity_type": "protein",
+    "condition": "prostate cancer",
+    "condition_id": "DOID:10283",
+    "best_biomarker_role": "diagnostic",
+    "specimen": "serum",
+    "specimen_id": "UBERON:0001977",
+    "loinc_code": "2857-1",
+    "evidence_source": "PubMed:26790878",
+    "evidence": "PSA and beyond: alternative prostate cancer biomarkers",
+    "biomarker": "increased PSA level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein KLK3/UPKB:P07288",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0281-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "26790878",
+    "pmcid": "PMC4821699",
+    "title": "PSA and beyond: alternative prostate cancer biomarkers.",
+    "abstract": "The use of biomarkers for prostate cancer screening, diagnosis and prognosis has the potential to improve the clinical management of the patients. Owing to inherent limitations of the biomarker prostate-specific antigen (PSA), intensive efforts are currently directed towards a search for alternative prostate cancer biomarkers, particularly those that can predict disease aggressiveness and drive better treatment decisions.\nA literature search of Medline articles focused on recent and emerging advances in prostate cancer biomarkers was performed. The most promising biomarkers that have the potential to meet the unmet clinical needs in prostate cancer patient management and/or that are clinically implemented were selected.\nWith the advent of advanced genomic and proteomic technologies, we have in recent years seen an enormous spurt in prostate cancer biomarker research with several promising alternative biomarkers being discovered that show an improved sensitivity and specificity over PSA. The new generation of biomarkers can be tested via serum, urine, or tissue-based assays that have either received regulatory approval by the US Food and Drug Administration or are available as Clinical Laboratory Improvement Amendments-based laboratory developed tests. Additional emerging novel biomarkers for prostate cancer, including circulating tumor cells, microRNAs and exosomes, are still in their infancy. Together, these biomarkers provide actionable guidance for prostate cancer risk assessment, and are expected to lead to an era of personalized medicine.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Owing to inherent limitations of the biomarker prostate-specific antigen (PSA), intensive efforts are currently directed towards a search for alternative prostate cancer biomarkers, particularly those that can predict disease aggressiveness and drive better treatment decisions.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names 'prostate-specific antigen (PSA)' as a biomarker."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The source text mentions PSA by name but does not state its molecular type (protein). The paper does not explicitly say that PSA is a protein, so the controlled vocabulary value 'protein' is not directly supported."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The use of biomarkers for prostate cancer screening, diagnosis and prognosis has the potential to improve the clinical management of the patients.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly concerns biomarkers for prostate cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.7,
+      "reason": "While the paper discusses biomarkers for screening, diagnosis and prognosis in general, it does not explicitly state that PSA's 'best' role is 'diagnostic' for prostate cancer. The specific assignment of 'diagnostic' to PSA is not directly supported."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.85,
+      "reason": "The source discusses PSA and the search for alternative biomarkers but does not state or provide evidence that PSA is observed as an 'increased PSA level.' The specific claim of increased level is not present."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The manuscript does not report or describe an 'increased' (or any other) change in PSA; no change-type statement is present to support this controlled-vocabulary value."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.8,
+      "reason": "The text does not specify the aspect 'level' (or other allowed aspect types) for PSA. No sentence in the source explicitly refers to PSA 'level' or 'expression' etc., so the controlled-vocabulary value 'level' is not supported."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The provided evidence string matches the paper title given in the source text. Evidence quote failed verbatim verification."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.70)",
+    "biomarker: insufficient_evidence",
+    "change_type_vocab: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "evidence: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,113 @@
+{
+  "record": {
+    "biomarker_id": "AN6320-1",
+    "biomarker_index": "88",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "Carcinoembryonic antigen-related cell adhesion molecule 5",
+    "assessed_biomarker_entity_id": "UPKB:P06731",
+    "assessed_entity_type": "protein",
+    "condition": "COVID-19",
+    "condition_id": "DOID:0080600",
+    "best_biomarker_role": "monitoring",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "",
+    "evidence_source": "PubMed:32540459",
+    "evidence": "In conclusion, the serum CEA levels were found to be increased in patients with severe or critically severe SARS-CoV-2 infection.",
+    "biomarker": "increased CEACAM5 level",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of protein CEACAM5/UPKB:P06731",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "AN6320-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "32540459",
+    "pmcid": "PMC7290182",
+    "title": "Prognostic value of carcinoembryonic antigen on outcome in patients with coronavirus disease 2019.",
+    "abstract": "",
+    "full_text": "Dear Editor,\n\nCoronavirus disease 2019(COVID-19) is an infectious disease that has spread worldwide.1 Carcinoembryonic antigen (CEA) is a known tumor marker for many common cancers2\n,\n3 and reported to be high expressed in the serum of patients with severe pneumonia.4\n,\n5 In this study, we found that CEA was highly expressed in the serum of COVID-19 patients without cancer. During the epidemic, the serum levels of CEA in 433 out of 1876 (23.08%) patients infected with COVID-19 were found to be higher than the normal level (5 ng/mL) at Jinyintan Hospital; however, no difference in alpha-fetoprotein levels was detected. Here, we aimed to summarize the clinical significance of CEA in predicting the prognosis of COVID-19 using Nomograms analysis.\n\nWe detected the serum levels of CEA in 161 patients with confirmed COVID-19 who were admitted to Jinyintan Hospital in Wuhan, China from January 24 to April 15, 2020. All patients were confirmed to be positive for COVID-19 based on typical chest computed tomography (CT) manifestations, evidence of etiology, and epidemiological history6 (excluding the presence of tumors). The clinical characteristics of these patients are shown in Table 1\n.Table 1The clinical characteristics of 161 patients infected with COVID-19.Table 1CharacteristicNumberCEA levelsP valueCRPWBCLP valueSexMale9113.55±1.220.48178.62±7.599.71±0.700.79±0.060.221*; 0.572&; 0.052#Female7014.96±1.4864.74±8.3910.33±0.851.02±0.10Age (years)<657111.99±1.130.03363.35±8.018.80±0.740.93±0.070.184*; 0.074&; 0.695#≥659016.23±1.5178.57±7.7810.79±0.750.88±0.08The admission classificationModerate4811.44±1.450.094@43.49±8.056.139±0.511.10±0.080.003*@;0.002&@;0.115#@Severe7415.38±1.630.815$79.46±8.0510.399±0.760.87±0.090.048*$;0.167&$;0.106#$Critically severe3916.01±1.940.058§111.2 ± 12.112.58±1.500.60±0.08<0.001*§;<0.001&§; <0.001#§The final classificationModerate215.82±0.160.006@41.16±10.356.57±0.811.08±0.090.472*@;0.386&@;0.697#@Severe5110.28±1.00<0.001$56.42±8.97.70±0.600.98±0.080.001*$;0.001&$;0.169#$Critically severe8918.58±1.54<0.001§98.28±8.0012.34±0.820.79±0.100.001*§;0.001&§;0.024#§Total16114.35±1.0072.11±5.649.92±0.540.90±0.06Note: Symbol * presents comparative analysis of CRP levels; Symbol & presents comparative analysis of WBC counts; Symbol # presents comparative analysis of L counts. Symbol @ presents moderate patients vs severe patients; Symbol $ presents severe patients vs critically severe patients; Symbol § presents moderate patients vs critically severe patients. P<0.05 indicates that the difference was statistically significant.\n\nThe clinical characteristics of 161 patients infected with COVID-19.\n\nNote: Symbol * presents comparative analysis of CRP levels; Symbol & presents comparative analysis of WBC counts; Symbol # presents comparative analysis of L counts. Symbol @ presents moderate patients vs severe patients; Symbol $ presents severe patients vs critically severe patients; Symbol § presents moderate patients vs critically severe patients. P<0.05 indicates that the difference was statistically significant.\n\nThe serum CEA levels and other inflammatory markers, including C-reactive protein (CRP) levels, white blood cell (WBC) count, and lymphocyte (L) count were assessed to estimate the progression of COVID-19.7, 8\n–\n9 The independent prognostic factors were performed by univariate analysis and multivariate Cox regression. Nomograms for OS probability was analyzed by the R software (Version 3.4.4). The receiver operating characteristic (ROC) curve was used to evaluate the sensitivity and specificity of CEA serum level, which used to predict the severity of pneumonia.\n\nThe ROC curves for CRP, WBC count, L%, and L count to assess disease classification and for CEA to assess disease progression are shown in Fig. 1\n(A). The area under the curve (AUC) values were evaluated for these markers, as follows (high to low): L% [0.8186(0.728–0.910)]> WBC [0.768(0.676–0.861)]> L [0.743(0.647–0.839)]> CRP [0.724(0.625–0.823)]. The AUC for CEA was 0.741(0.644–0.839). The critical value for CEA to predict severe disease type was over 7.75 ng/mL, while that for WBC, L, L%, and CRP (for disease classification) was 17.44 × 109/L, 0.545 × 109/L, 5.95%, and 156.8 mg/L, respectively. In the ROC curve analysis, moderate type was regarded as negative, while severe and critically severe type as positive. The critical values were calculated following the method of Jordan Index. In addition, when the initial level of CEA was over 29.75 ng/mL, patients were prone to respiratory failure.Fig. 1(A) The ROC curves for CRP, WBC, and L to assess disease classification and for CEA to assess disease progression. The AUC values for CRP, WBC, L, and L% were 0.724(0.625–0.823), 0.768(0.676–0.861), 0.743(0.647–0.839), and 0.8186(0.728–0.910), respectively, while the critical values were 156.8 mg/L, 17.44 × 109/L, 0.545 × 109/L, and 5.95%, respectively. The ROC curves 1–2 for CEA were analyzed to predict the progression of COVID-19. “1” is the ROC curve for CEA for disease progression from moderate to severe type, while “2” is the curve for disease progression from moderate to critically severe type. The AUC values of these curves were 0.578(0.442–0.715) and 0.741(0.644–0.839), respectively. (B) Survival curves of patients with different initial levels of CEA, WBC, L, and CRP. COVID-19 patients with initial CEA levels of over 7.75 or 29.75 ng/mL had worse outcomes than patients with lower CEA levels. Patients with L counts and L% less than 0.545 G/L and 5.95% had worse outcomes than the patients with higher L counts and L%, respectively. There was no significant difference in outcome between patients with CRP levels of over 156.5 ng/mL and patients with lower CRP levels. (C) Construction of nomogram with CEA and other significant indicators that predicted the probability of COVID-19 patients for overall survival. For using the nomogram, the value of individual patients with COVID-19 is located on each variable axis, and a line is depicted upward to determine the number of points received for each variable value. The sum of these numbers is located on the Total Point axis, and a line is drawn downward to the survival axes to predict the likelihood of 1-, 2-month survival of OS.Fig. 1\n\n(A) The ROC curves for CRP, WBC, and L to assess disease classification and for CEA to assess disease progression. The AUC values for CRP, WBC, L, and L% were 0.724(0.625–0.823), 0.768(0.676–0.861), 0.743(0.647–0.839), and 0.8186(0.728–0.910), respectively, while the critical values were 156.8 mg/L, 17.44 × 109/L, 0.545 × 109/L, and 5.95%, respectively. The ROC curves 1–2 for CEA were analyzed to predict the progression of COVID-19. “1” is the ROC curve for CEA for disease progression from moderate to severe type, while “2” is the curve for disease progression from moderate to critically severe type. The AUC values of these curves were 0.578(0.442–0.715) and 0.741(0.644–0.839), respectively. (B) Survival curves of patients with different initial levels of CEA, WBC, L, and CRP. COVID-19 patients with initial CEA levels of over 7.75 or 29.75 ng/mL had worse outcomes than patients with lower CEA levels. Patients with L counts and L% less than 0.545 G/L and 5.95% had worse outcomes than the patients with higher L counts and L%, respectively. There was no significant difference in outcome between patients with CRP levels of over 156.5 ng/mL and patients with lower CRP levels. (C) Construction of nomogram with CEA and other significant indicators that predicted the probability of COVID-19 patients for overall survival. For using the nomogram, the value of individual patients with COVID-19 is located on each variable axis, and a line is depicted upward to determine the number of points received for each variable value. The sum of these numbers is located on the Total Point axis, and a line is drawn downward to the survival axes to predict the likelihood of 1-, 2-month survival of OS.\n\nNext, we investigated the survival curves of patients with COVID-19 with different CEA levels and WBC and L counts at the time of admission, which were shown in Fig. 1(B). We found the patients with initial CEA levels of over 7.75 and 29.75 ng/mL had worse prognosis than patients with lower levels of CEA (Fig. 1(B)). Similar prognosis was reported for patients with initial WBC counts of over 17.44 × 109/L and L counts less than 0.545 × 109/L (L%<5.95%) (Fig. 1(B)). However, patients with CRP levels over 156.8 mg/L showed no significant difference in prognosis (Fig. 1(B)). The univariate and multivariate Cox regression analysis about above markers affecting Overall survival (OS) estimated that CEA, WBC and L(L%) were independent prognostic risk factors for COVID-19 patients.\n\nThe prognostic nomogram for overall survival of COVID-19 patients was depicted by independent indicators in the multivariate analysis (Fig. 1(C)). The prognostic value of CEA on outcome in patients with COVID-19 was more significant than other factors (P = 0.001). The next important indicator was WBC(P = 0.015), while L(L%) and CRP had no significant differences on the nomogram model (P>0.05). Each predictor in the nomogram was assigned a score (top scale). And the sum of these scores implied the probability of 1-, 2-months OS (bottom scale). The c-index for the nomogram of OS was 0.85(95%CI, 0.79–0.91), indicating discriminative ability of the models (Admission classification+ WBC+CEA, Fig. 1(C)).\n\nThe levels of CEA, CRP, WBC, and L were found to be associated with the severity of COVID-19. Thus, when treating patients, the changes in the levels of these indicators should be monitored. Jean Pierre and his team identified serum CEA as a prognostic marker for HIV-related pneumocystis carinii pneumonia (PCP).4 They showed that the CEA levels in patients with PCP and acute respiratory distress were increased.4 Moreover, in patients with PaO2 lower than 50 mmHg, only high concentrations of CEA (>20 ng/mL) were associated with fatal outcomes.4\n,\n5 Similarly, our results showed that the preliminary CEA levels were associated with patient outcome in COVID-19. Survival curve analysis indicated that COVID-19 patients with CEA levels higher than 20 ng/mL had worse outcomes. The predictive ability of developed nomogram also increased when CEA was incorporated and more important than other indicators. Hence, the prognostic value of initial CEA level should be under consideration as a specific marker for COVID-19 severity. Once identified, patients with high CEA levels and poor outcomes could benefit from effective treatment protocols.\n\nIn conclusion, the serum CEA levels were found to be increased in patients with severe or critically severe SARS-CoV-2 infection. Besides, the initial levels of CEA were associated with the prognosis of patients with COVID-19. Initial CEA levels of over 29.75 ng/mL predicted fatal outcomes in patients. Hence, our findings suggest that CEA may serve as a novel prognostic marker of COVID-19. Due to the limited follow-up time, the relationship between CEA levels and treatment effectiveness could not be explored. Therefore, studies with a higher follow-up duration are needed in the future.\n\nThe authors declare no conflicts of interest in this letter.",
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this study, we found that CEA was highly expressed in the serum of COVID-19 patients without cancer.",
+      "confidence": 0.85,
+      "reason": "The paper repeatedly refers to 'CEA' (carcinoembryonic antigen) and reports findings about its serum levels in COVID-19 patients, which matches the assessed biomarker entity (CEACAM5 / carcinoembryonic antigen)."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.25,
+      "reason": "The paper refers to carcinoembryonic antigen (CEA) as a tumor marker and reports serum levels, but it does not explicitly state that CEA is a 'protein'. The controlled-vocabulary field 'assessed_entity_type' requires explicit support in the source text for the chosen type."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In this study, we found that CEA was highly expressed in the serum of COVID-19 patients without cancer.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly studies CEA in patients with COVID-19 and repeatedly names the disease (COVID-19 / SARS-CoV-2 infection)."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Thus, when treating patients, the changes in the levels of these indicators should be monitored.",
+      "confidence": 0.8,
+      "reason": "The authors state that changes in CEA levels (and other indicators) should be monitored during treatment, supporting a 'monitoring' role for the biomarker."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, the serum CEA levels were found to be increased in patients with severe or critically severe SARS-CoV-2 infection.",
+      "confidence": 0.85,
+      "reason": "The paper directly reports increased serum CEA (carcinoembryonic antigen) levels in patients with severe or critically severe SARS-CoV-2 infection, which matches the asserted biomarker ('increased CEACAM5 level')."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, the serum CEA levels were found to be increased in patients with severe or critically severe SARS-CoV-2 infection.",
+      "confidence": 0.9,
+      "reason": "The source explicitly uses the term 'increased' to describe serum CEA levels in severe/critically severe patients."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The levels of CEA, CRP, WBC, and L were found to be associated with the severity of COVID-19.",
+      "confidence": 0.9,
+      "reason": "The paper discusses 'levels' of CEA (serum CEA levels) as the measured aspect, which matches the 'level' aspect vocabulary."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In conclusion, the serum CEA levels were found to be increased in patients with severe or critically severe SARS-CoV-2 infection.",
+      "confidence": 0.9,
+      "reason": "The evidence string quoted in the record matches an explicit concluding sentence in the paper asserting increased serum CEA levels in severe/critically severe SARS-CoV-2 (COVID-19) patients."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.25)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

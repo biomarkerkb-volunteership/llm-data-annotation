@@ -1,0 +1,130 @@
+{
+  "record": {
+    "biomarker_id": "AN5334-1",
+    "biomarker_index": "18",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "KRAS",
+    "assessed_biomarker_entity_id": "NCBI:3845",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:22948721",
+    "evidence": "Impact of the specific mutation in KRAS codon 12 mutated tumors on treatment efficacy in patients with metastatic colorectal cancer receiving cetuximab-based first-line therapy: a pooled analysis of three trials",
+    "biomarker": "KRAS G12D mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::G12D sequence variation in gene KRAS/NCBI:3845",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN5334-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 18,
+      "biomarker_id": "AN5334-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record's mod_type_vocab is 'sequence variation' and the biomarker is the KRAS G12D mutation, so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "22948721",
+    "pmcid": null,
+    "title": "Impact of the specific mutation in KRAS codon 12 mutated tumors on treatment efficacy in patients with metastatic colorectal cancer receiving cetuximab-based first-line therapy: a pooled analysis of three trials.",
+    "abstract": "This study investigated the impact of specific mutations in codon 12 of the Kirsten-ras (KRAS) gene on treatment efficacy in patients with metastatic colorectal cancer (mCRC).\nOverall, 119 patients bearing a KRAS mutation in codon 12 were evaluated. All patients received cetuximab-based first-line chemotherapy within the Central European Cooperative Oncology Group (CECOG), AIO KRK-0104 or AIO KRK-0306 trials.\nPatients with KRAS codon 12 mutant mCRC showed a broad range of outcome when treated with cetuximab-based first-line regimens. Patients with tumors bearing a KRAS p.G12D mutation showed a strong trend to a more favorable outcome compared to other mutations (overall survival 23.3 vs. 14-18 months; hazard ratio 0.66, range 0.43-1.03). An interaction model illustrated that KRAS p.G12C was associated with unfavorable outcome when treated with oxaliplatin plus cetuximab.\nThe present analysis suggests that KRAS codon 12 mutation may not represent a homogeneous entity in mCRC when treated with cetuximab-based first-line therapy.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "This study investigated the impact of specific mutations in codon 12 of the Kirsten-ras (KRAS) gene on treatment efficacy in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.9,
+      "reason": "The source explicitly names the Kirsten-ras (KRAS) gene and states the study investigated mutations in KRAS codon 12."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "This study investigated the impact of specific mutations in codon 12 of the Kirsten-ras (KRAS) gene on treatment efficacy in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.9,
+      "reason": "The source text explicitly refers to KRAS as a gene ('Kirsten-ras (KRAS) gene')."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "This study investigated the impact of specific mutations in codon 12 of the Kirsten-ras (KRAS) gene on treatment efficacy in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.9,
+      "reason": "The study population is explicitly described as patients with metastatic colorectal cancer (mCRC), which supports the condition 'colorectal cancer'."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "Patients with tumors bearing a KRAS p.G12D mutation showed a strong trend to a more favorable outcome compared to other mutations (overall survival 23.3 vs. 14-18 months; hazard ratio 0.66, range 0.43-1.03).",
+      "confidence": 0.7,
+      "reason": "The paper reports differential outcomes among mutations in a cohort where all patients received cetuximab-based first-line therapy, which supports a predictive association with treatment efficacy. It does not establish a general 'risk' biomarker role independent of treatment, and because all patients were treated the results cannot clearly distinguish prognostic from predictive effects. Therefore the record value 'prognostic;risk' is not fully supported; 'predictive' is a better-supported role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Patients with tumors bearing a KRAS p.G12D mutation showed a strong trend to a more favorable outcome compared to other mutations (overall survival 23.3 vs. 14-18 months; hazard ratio 0.66, range 0.43-1.03).",
+      "confidence": 0.95,
+      "reason": "The source explicitly discusses tumors bearing the KRAS p.G12D mutation and compares outcomes for that specific mutation."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Patients with tumors bearing a KRAS p.G12D mutation showed a strong trend to a more favorable outcome compared to other mutations (overall survival 23.3 vs. 14-18 months; hazard ratio 0.66, range 0.43-1.03).",
+      "confidence": 0.9,
+      "reason": "The paper describes patients 'bearing' a specific KRAS mutation, which corresponds to the 'presence of' that mutation."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "This study investigated the impact of specific mutations in codon 12 of the Kirsten-ras (KRAS) gene on treatment efficacy in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.85,
+      "reason": "The supplied value 'not_specified' is not within the allowed controlled vocabulary (level, expression, sequence variation, modification). The paper concerns specific mutations (sequence variations), so 'sequence variation' is the appropriate controlled-vocabulary term."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "This study investigated the impact of specific mutations in codon 12 of the Kirsten-ras (KRAS) gene on treatment efficacy in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.85,
+      "reason": "The evidence string (paper title) states the study focus and setting; the source text confirms the study investigated KRAS codon 12 mutations in metastatic colorectal cancer patients treated with cetuximab-based first-line regimens and lists the trials pooled, supporting the factual claims in the title."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.70)",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

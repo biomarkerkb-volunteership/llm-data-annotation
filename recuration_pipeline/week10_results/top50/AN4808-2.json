@@ -1,0 +1,131 @@
+{
+  "record": {
+    "biomarker_id": "AN4808-2",
+    "biomarker_index": "35",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRAF",
+    "assessed_biomarker_entity_id": "NCBI:673",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:23325582",
+    "evidence": "Massively parallel tumor multigene sequencing to evaluate response to panitumumab in a randomized phase III study of metastatic colorectal cancer",
+    "biomarker": "BRAF V600 mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::V600 sequence variation in gene BRAF/NCBI:673",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4808-2",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 35,
+      "biomarker_id": "AN4808-2",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of the BRAF V600 sequence variation (mod_type_vocab = 'sequence variation' and biomarker_controlled_vocab specifies V600), so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "23325582",
+    "pmcid": null,
+    "title": "Massively parallel tumor multigene sequencing to evaluate response to panitumumab in a randomized phase III study of metastatic colorectal cancer.",
+    "abstract": "To investigate whether EGF receptor (EGFR) pathway mutations predicted response to monotherapy with panitumumab, an anti-EGFR monoclonal antibody, in a randomized phase III study of metastatic colorectal cancer.\nUsing massively parallel multigene sequencing, we analyzed 320 samples for 9 genes, with multigene sequence data from 288 (90%) samples.\nMutation rates were: KRAS (45%), NRAS (5%), BRAF (7%), PIK3CA (9%), PTEN (6%), TP53 (60%), EGFR (1%), AKT1 (<1%), and CTNNB1 (2%). In the randomized study and open-label extension, 22 of 138 (16%) wild-type KRAS (codons 12/13/61) patients versus 0 of 103 mutant KRAS (codons 12/13) patients had objective responses. Of 6 mutant KRAS (codon 61) patients, 1 with a Q61H mutation achieved partial response during the extension. Among wild-type KRAS (codons 12/13/61) patients, 0 of 9 patients with NRAS mutations, 0 of 13 with BRAF mutations, 2 of 10 with PIK3CA mutations, 1 of 9 with PTEN mutations, and 1 of 2 with CTNNB1 mutations responded to panitumumab. No patients responded to best supportive care alone. Panitumumab treatment was associated with longer progression-free survival (PFS) among wild-type KRAS (codons 12/13/61) patients [HR, 0.39; 95% confidence interval (CI), 0.28-0.56]. Among wild-type KRAS patients, a treatment effect for PFS favoring panitumumab occurred in patients with wild-type NRAS (HR, 0.39; 95% CI, 0.27-0.56) and wild-type BRAF (HR, 0.37; 95% CI, 0.24-0.55) but not mutant NRAS (HR, 1.94; 95% CI, 0.44-8.44).\nThese results show the feasibility and potential clinical use of next-generation sequencing for evaluating predictive biomarkers.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Mutation rates were: KRAS (45%), NRAS (5%), BRAF (7%), PIK3CA (9%), PTEN (6%), TP53 (60%), EGFR (1%), AKT1 (<1%), and CTNNB1 (2%).",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names BRAF among the genes analyzed and reports its mutation rate, directly supporting the assessed biomarker entity 'BRAF'."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Using massively parallel multigene sequencing, we analyzed 320 samples for 9 genes, with multigene sequence data from 288 (90%) samples.",
+      "confidence": 0.9,
+      "reason": "The study describes analysis of genes using multigene sequencing, and BRAF is reported as one of those genes, supporting the entity type 'gene'."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "To investigate whether EGF receptor (EGFR) pathway mutations predicted response to monotherapy with panitumumab, an anti-EGFR monoclonal antibody, in a randomized phase III study of metastatic colorectal cancer.",
+      "confidence": 0.9,
+      "reason": "The source text explicitly states the study context as a randomized phase III study of metastatic colorectal cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "To investigate whether EGF receptor (EGFR) pathway mutations predicted response to monotherapy with panitumumab, an anti-EGFR monoclonal antibody, in a randomized phase III study of metastatic colorectal cancer.",
+      "confidence": 0.9,
+      "reason": "The paper evaluates whether pathway mutations predict response to panitumumab (a predictive biomarker role). It does not present evidence that BRAF (or the tested biomarkers) is a 'risk' biomarker. Under rule 6, predictive/treatment-response associations should not be recoded as 'risk'."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "BRAF mutation",
+      "supporting_sentence": "Among wild-type KRAS (codons 12/13/61) patients, 0 of 9 patients with NRAS mutations, 0 of 13 with BRAF mutations, 2 of 10 with PIK3CA mutations, 1 of 9 with PTEN mutations, and 1 of 2 with CTNNB1 mutations responded to panitumumab.",
+      "confidence": 0.78,
+      "reason": "The paper reports 'BRAF mutations' but does not specify the exact codon or variant (e.g., V600). The record's biomarker 'BRAF V600 mutation' is more specific than the evidence; thus the exact 'V600' designation cannot be verified. A rewrite to the unspecific 'BRAF mutation' is supported."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Mutation rates were: KRAS (45%), NRAS (5%), BRAF (7%), PIK3CA (9%), PTEN (6%), TP53 (60%), EGFR (1%), AKT1 (<1%), and CTNNB1 (2%).",
+      "confidence": 0.8,
+      "reason": "The study reports presence/absence of mutations (mutation rates and counts of patients with mutations and responses), which aligns with the controlled vocabulary term 'presence of'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "Among wild-type KRAS (codons 12/13/61) patients, 0 of 9 patients with NRAS mutations, 0 of 13 with BRAF mutations, 2 of 10 with PIK3CA mutations, 1 of 9 with PTEN mutations, and 1 of 2 with CTNNB1 mutations responded to panitumumab.",
+      "confidence": 0.85,
+      "reason": "The submitted value 'not_specified' is not an allowed value from the controlled vocabulary (allowed: level, expression, sequence variation, modification). The paper's content pertains to mutations (sequence alterations), so 'sequence variation' is the appropriate allowed-value rewrite."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "To investigate whether EGF receptor (EGFR) pathway mutations predicted response to monotherapy with panitumumab, an anti-EGFR monoclonal antibody, in a randomized phase III study of metastatic colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The source text states the study evaluated whether EGFR-pathway mutations predicted response to panitumumab in a randomized phase III metastatic colorectal cancer trial, and elsewhere explicitly describes using 'massively parallel multigene sequencing' to analyze samples (\"Using massively parallel multigene sequencing, we analyzed 320 samples for 9 genes...\"). Together these sentences verify the factual claims summarized in the evidence field."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "best_biomarker_role: unsupported",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.78)",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

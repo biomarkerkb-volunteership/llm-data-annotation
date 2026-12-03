@@ -1,0 +1,116 @@
+{
+  "record": {
+    "biomarker_id": "AN5009-3",
+    "biomarker_index": "54",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "EGFR",
+    "assessed_biomarker_entity_id": "NCBI:1956",
+    "assessed_entity_type": "gene",
+    "condition": "head and neck squamous cell carcinoma",
+    "condition_id": "DOID:5520",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:23265711",
+    "evidence": "EGFR expression level was not predicitive of response to cetuximab-containing first line regimens in recurrent or metastatic head and neck squamous cell carcinoma and KRAS-wild type colorectal carcinoma.",
+    "biomarker": "increased expression of EGFR",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased expression of gene EGFR/NCBI:1956",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "expression",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0270-2",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "23265711",
+    "pmcid": null,
+    "title": "Predictive value of epidermal growth factor receptor expression for first-line chemotherapy plus cetuximab in patients with head and neck and colorectal cancer: analysis of data from the EXTREME and CRYSTAL studies.",
+    "abstract": "The phase III EXTREME and CRYSTAL studies demonstrated that the addition of cetuximab to chemotherapy significantly improved survival in the first-line treatment of recurrent/metastatic squamous cell carcinoma of the head and neck (SCCHN) and KRAS wild-type metastatic colorectal cancer (mCRC). In advanced non-small-cell lung cancer (NSCLC), high EGFR expression was identified as a tumour biomarker that can predict survival benefit associated with the addition of cetuximab to first-line chemotherapy. We investigated whether tumour EGFR expression level was predictive of cetuximab benefit in EXTREME and CRYSTAL study patients.\nProspectively collected tumour immunohistochemistry data were used to generate an EGFR immunohistochemistry score (scale 1-300) for patients in the EXTREME and CRYSTAL studies. For each study, the association between tumour immunohistochemistry score and cetuximab benefit was investigated. The EXTREME and CRYSTAL studies are registered with Clinical Trials.gov, numbers NCT00122460 and NCT00154102, respectively.\nTumour EGFR immunohistochemistry data were available for 411 of 442 (93%) patients from the EXTREME study intention-to-treat (ITT) population and 664 of 666 (100%) patients from the ITT population of the CRYSTAL study with EGFR-expressing, KRAS wild-type disease. The distribution of immunohistochemistry scores was similar between the treatment arms of each study, but differed between studies. A clinically relevant benefit for progression-free and overall survival associated with the addition of cetuximab to chemotherapy was seen across the full score range in EXTREME study patients. Similarly, CRYSTAL study patients derived a clinical benefit across the full score range, with no meaningful association between EGFR expression level and benefit.\nThe addition of cetuximab to chemotherapy improved survival in the first-line treatment of recurrent/metastatic SCCHN and KRAS wild-type mCRC regardless of tumour EGFR expression level, indicating that in contrast to findings in NSCLC, EGFR expression level is not a clinically useful predictive biomarker in these settings.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We investigated whether tumour EGFR expression level was predictive of cetuximab benefit in EXTREME and CRYSTAL study patients.",
+      "confidence": 0.92,
+      "reason": "The paper explicitly investigates tumour EGFR (epidermal growth factor receptor) expression as the biomarker of interest."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "unsupported",
+      "proposed_rewrite": "protein",
+      "supporting_sentence": "In advanced non-small-cell lung cancer (NSCLC), high EGFR expression was identified as a tumour biomarker that can predict survival benefit associated with the addition of cetuximab to first-line chemotherapy.",
+      "confidence": 0.88,
+      "reason": "The source text discusses EGFR expression (a protein-level measure). It does not describe EGFR as a gene, so the provided type 'gene' is not supported. 'Protein' is the appropriate controlled-vocabulary type based on the text."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The phase III EXTREME and CRYSTAL studies demonstrated that the addition of cetuximab to chemotherapy significantly improved survival in the first-line treatment of recurrent/metastatic squamous cell carcinoma of the head and neck (SCCHN) and KRAS wild-type metastatic colorectal cancer (mCRC).",
+      "confidence": 0.95,
+      "reason": "The paper explicitly studies recurrent/metastatic squamous cell carcinoma of the head and neck (SCCHN), matching the specified condition."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "unsupported",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "We investigated whether tumour EGFR expression level was predictive of cetuximab benefit in EXTREME and CRYSTAL study patients.",
+      "confidence": 0.9,
+      "reason": "The paper frames EGFR expression as a predictive biomarker for cetuximab benefit, not as a prognostic or 'risk' biomarker. Therefore 'prognostic;risk' is not supported; 'predictive' is supported by the text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": "tumour EGFR expression level (no association with cetuximab benefit in these settings)",
+      "supporting_sentence": "The addition of cetuximab to chemotherapy improved survival in the first-line treatment of recurrent/metastatic SCCHN and KRAS wild-type mCRC regardless of tumour EGFR expression level, indicating that in contrast to findings in NSCLC, EGFR expression level is not a clinically useful predictive biomarker in these settings.",
+      "confidence": 0.9,
+      "reason": "The record states 'increased expression of EGFR' as the biomarker. The paper, however, reports no clinically useful predictive association between EGFR expression level and cetuximab benefit in SCCHN (and KRAS wild-type mCRC). It does not support 'increased expression' as a useful biomarker in these conditions."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "differential",
+      "supporting_sentence": "A clinically relevant benefit for progression-free and overall survival associated with the addition of cetuximab to chemotherapy was seen across the full score range in EXTREME study patients.",
+      "confidence": 0.65,
+      "reason": "The record specifies 'increased' as the change. The paper does mention 'high EGFR expression' in a different cancer (NSCLC) but, for SCCHN and KRAS wild-type mCRC, reports benefit regardless of expression level (i.e., no consistent effect of higher vs lower expression). Therefore the specific claim of 'increased' is not supported for the assessed condition. I propose 'differential' to reflect that expression across levels was examined, but note the paper finds no predictive association."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We investigated whether tumour EGFR expression level was predictive of cetuximab benefit in EXTREME and CRYSTAL study patients.",
+      "confidence": 0.93,
+      "reason": "The paper explicitly examines EGFR expression level, matching the 'expression' aspect."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": "EGFR expression level was not predictive of cetuximab benefit in first-line treatment of recurrent/metastatic squamous cell carcinoma of the head and neck (SCCHN) and KRAS wild-type metastatic colorectal cancer (mCRC).",
+      "supporting_sentence": "The addition of cetuximab to chemotherapy improved survival in the first-line treatment of recurrent/metastatic SCCHN and KRAS wild-type mCRC regardless of tumour EGFR expression level, indicating that in contrast to findings in NSCLC, EGFR expression level is not a clinically useful predictive biomarker in these settings.",
+      "confidence": 0.92,
+      "reason": "The supplied sentence from the paper supports the claim that EGFR expression level did not predict benefit from cetuximab-containing first-line regimens in the studied SCCHN and KRAS wild-type mCRC populations. The paper addresses benefit for survival endpoints; the statement in the record about 'response' is close but the paper emphasizes survival benefit irrespective of expression."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: unsupported",
+    "best_biomarker_role: unsupported",
+    "biomarker: unsupported",
+    "change_type_vocab: insufficient_evidence",
+    "change_type_vocab: low confidence (0.65)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,133 @@
+{
+  "record": {
+    "biomarker_id": "AN4808-5",
+    "biomarker_index": "77",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRAF",
+    "assessed_biomarker_entity_id": "NCBI:673",
+    "assessed_entity_type": "gene",
+    "condition": "melanoma",
+    "condition_id": "DOID:1909",
+    "best_biomarker_role": "diagnostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:21166657",
+    "evidence": "BRAF mutations are associated with melanoma arising in non-chronic sun damaged skin and with superficial spreading melanoma.",
+    "biomarker": "BRAF V600 mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::V600 sequence variation in gene BRAF/NCBI:673",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN4808-5",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 81,
+      "biomarker_id": "AN4808-5",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a V600 sequence variation in BRAF (mod_type_vocab='sequence variation' and biomarker_controlled_vocab specifies V600 sequence variation), so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "21166657",
+    "pmcid": null,
+    "title": "Frequencies of BRAF and NRAS mutations are different in histological types and sites of origin of cutaneous melanoma: a meta-analysis.",
+    "abstract": "There have been conflicting data regarding the prevalence and clinicopathological characteristics of BRAF and NRAS mutations in primary cutaneous melanoma.\nTo solve this controversy, this study used a meta-analysis to evaluate the frequencies of BRAF and NRAS mutations, and the relationship between these mutations and clinicopathological parameters of cutaneous melanoma.\nData from studies published between 1989 and 2010 were combined. The BRAF and NRAS mutations were reported in 36 and 31 studies involving 2521 and 1972 patients, respectively. The effect sizes of outcome parameters were calculated by odds ratios (OR).\nBRAF and NRAS mutations were reported in 41% and 18% of cutaneous melanomas, respectively. The mutations were associated with histological subtype and tumour site, but not with age and sex. The BRAF mutation was frequently detected in patients with superficial spreading melanoma (OR=2·021; P<0·001) and in melanomas arising in nonchronic sun-damaged skin (OR=2·043; P=0·001). In contrast, the NRAS mutation was frequently evident in patients with nodular melanoma (OR=1·894; P<0·001) and in melanomas arising in chronic sun-damaged skin (OR=1·887; P=0·018).\nThis pooled analysis shows that the incidences of BRAF and NRAS mutations in cutaneous melanomas differ according to histological type and tumour location based on the degree of sun exposure.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "BRAF and NRAS mutations were reported in 41% and 18% of cutaneous melanomas, respectively.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly reports on BRAF mutations in cutaneous melanoma, so the entity 'BRAF' is clearly the biomarker discussed."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "BRAF and NRAS mutations were reported in 41% and 18% of cutaneous melanomas, respectively.",
+      "confidence": 0.75,
+      "reason": "The paper discusses 'BRAF mutations', which indicates sequence variation in the BRAF gene; therefore classifying the assessed entity as a 'gene' is consistent with the text (the paper does not use the word 'gene' explicitly but treats BRAF as a mutated genetic locus)."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "There have been conflicting data regarding the prevalence and clinicopathological characteristics of BRAF and NRAS mutations in primary cutaneous melanoma.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly studies BRAF/NRAS mutations in (primary cutaneous) melanoma, so the condition 'melanoma' is supported."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.3,
+      "reason": "The paper reports mutation frequencies and associations with histological subtype and tumour site but does not present evidence that BRAF functions as a diagnostic biomarker for detecting melanoma nor that it confers or predicts 'risk' (no discussion of diagnostic performance, risk prediction, incidence change over time, or prognostic/risk language)."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "BRAF mutation",
+      "supporting_sentence": null,
+      "confidence": 0.25,
+      "reason": "The record specifies the BRAF V600 mutation specifically, but the supplied text refers generally to 'BRAF mutations' without specifying V600. The paper does not provide evidence limited to or naming the V600 substitution, so the more accurate rewrite supported by the text is 'BRAF mutation' (unspecified)."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "BRAF and NRAS mutations were reported in 41% and 18% of cutaneous melanomas, respectively.",
+      "confidence": 0.9,
+      "reason": "The paper reports the presence/frequency of BRAF mutations (e.g., percent of melanomas with BRAF mutations), which supports the 'presence of' change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "BRAF and NRAS mutations were reported in 41% and 18% of cutaneous melanomas, respectively.",
+      "confidence": 0.85,
+      "reason": "The record's value 'not_specified' is not consistent with the paper: the study addresses mutations (i.e., sequence variation). The appropriate controlled-vocabulary rewrite is 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "The BRAF mutation was frequently detected in patients with superficial spreading melanoma (OR=2·021; P<0·001) and in melanomas arising in nonchronic sun-damaged skin (OR=2·043; P=0·001).",
+      "confidence": 0.95,
+      "reason": "The supplied evidence text matches the paper sentence that reports BRAF mutation being frequently detected in superficial spreading melanoma and in melanomas arising in nonchronic sun-damaged skin, including effect sizes and significance."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: low confidence (0.75)",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.30)",
+    "biomarker: insufficient_evidence",
+    "biomarker: low confidence (0.25)",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

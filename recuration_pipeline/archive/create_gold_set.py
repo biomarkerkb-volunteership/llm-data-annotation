@@ -5,8 +5,7 @@ import pandas as pd
 # -------------------------------------------------
 # File paths
 # -------------------------------------------------
-
-BASE_DIR = Path(__file__).parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 DATA_FILE = BASE_DIR / "biomarkers_top_50.tsv"
 QC_FILE = BASE_DIR / "qc_report.csv"

@@ -1,0 +1,130 @@
+{
+  "record": {
+    "biomarker_id": "AV7770-1",
+    "biomarker_index": "45",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "MLH1",
+    "assessed_biomarker_entity_id": "dbSNP:rs1800734",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:17301300",
+    "evidence": "Hereditary nonpolyposis colorectal cancer results from germ-line sequence mutations in mismatch-repair genes, particularly MLH1 and MSH2",
+    "biomarker": "presence of rs1800734 mutation in MLH1",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of dbSNP:rs1800734 sequence variation in gene MLH1/NCBI:4292",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AV7770-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 45,
+      "biomarker_id": "AV7770-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "The biomarker is described as the presence of dbSNP:rs1800734 sequence variation in MLH1 and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation'."
+    }
+  ],
+  "paper": {
+    "pmid": "17301300",
+    "pmcid": null,
+    "title": "Inheritance of a cancer-associated MLH1 germ-line epimutation.",
+    "abstract": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer. By studying the families of two such persons, we found evidence that the epimutation was transmitted from a mother to her son but was erased in his spermatozoa. The affected maternal allele was inherited by three other siblings from these two families, but in those offspring the allele had reverted to the normal active state. These findings demonstrate a novel pattern of inheritance of cancer susceptibility and are consistent with transgenerational epigenetic inheritance.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly names MLH1 and describes a germ-line epimutation of an MLH1 allele, which supports MLH1 as the assessed biomarker entity."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.9,
+      "reason": "The text refers to an allele of MLH1 (a gene), so the entity type 'gene' is supported."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The paper links the MLH1 germ-line epimutation to a cancer predisposition 'typical of hereditary nonpolyposis colorectal cancer', which supports the association with colorectal cancer."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The paper states that individuals with the MLH1 germ-line epimutation 'have a predisposition for the development of cancer', which corresponds to a 'risk' biomarker role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": "germ-line epimutation (hypermethylation) of one allele of MLH1",
+      "supporting_sentence": null,
+      "confidence": 0.95,
+      "reason": "The paper describes a germ-line epimutation (hypermethylation) of MLH1; it does not mention the specific sequence variant rs1800734. The specific claim 'presence of rs1800734 mutation in MLH1' is not supported by the supplied text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.8,
+      "reason": "The paper describes the presence of hypermethylation of an MLH1 allele, which aligns with the 'presence of' change type."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "modification",
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "'not_specified' is not an allowed value for aspect_type_vocab. The paper describes hypermethylation (an epigenetic modification), so the appropriate allowed rewrite is 'modification'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "supporting_sentence": "Persons who have hypermethylation of one allele of MLH1 in somatic cells throughout the body (a germ-line epimutation) have a predisposition for the development of cancer in a pattern typical of hereditary nonpolyposis colorectal cancer.",
+      "confidence": 0.85,
+      "reason": "The supplied evidence text states that HNPCC results from 'germ-line sequence mutations in mismatch-repair genes, particularly MLH1 and MSH2' which is not present in the provided excerpt. The paper excerpt instead reports a germ-line epimutation (hypermethylation) of MLH1 and does not make the specific claim that HNPCC 'results from germ-line sequence mutations' nor does it mention MSH2 in the provided text. Therefore parts of the evidence string cannot be verified from the supplied text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "biomarker: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "evidence: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

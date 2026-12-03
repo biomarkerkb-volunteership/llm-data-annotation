@@ -1,0 +1,130 @@
+{
+  "record": {
+    "biomarker_id": "BD0262-1",
+    "biomarker_index": "15",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "PIK3CA",
+    "assessed_biomarker_entity_id": "NCBI:5290",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "prognostic;risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:23435830",
+    "evidence": "PIK3CA mutation is associated with poor survival among patients with metastatic colorectal cancer following anti-EGFR monoclonal antibody therapy: a meta-analysis",
+    "biomarker": "presence of mutation in PIK3CA",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_II::presence:of:mutation:in sequence variation in gene PIK3CA/NCBI:5290",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0262-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 15,
+      "biomarker_id": "BD0262-1",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a mutation in PIK3CA and mod_type_vocab is 'sequence variation', so aspect_type should be 'sequence variation' rather than 'not_specified'."
+    }
+  ],
+  "paper": {
+    "pmid": "23435830",
+    "pmcid": "PMC11824679",
+    "title": "PIK3CA mutation is associated with poor survival among patients with metastatic colorectal cancer following anti-EGFR monoclonal antibody therapy: a meta-analysis.",
+    "abstract": "PIK3CA mutation appears to predict a lack of response to anti-EGFR monoclonal antibody (mAb) treatment in patients with metastatic colorectal cancer (mCRC). However, the predictive value of PIK3CA mutations for survival remains inconclusive. Here, we pooled the data from published studies to estimate the association between PIK3CA mutation and survival outcomes in mCRC patients treated with anti-EGFR mAbs.\nStudies investigating the association of PIK3CA mutations with clinical survival outcomes of mCRC patients treated with anti-EGFR mAbs were systematically identified. The overall hazard ratio (HR) was estimated by using fixed effect model or random effect model according to heterogeneity between trails.\nEight studies that reported survival outcome in 839 mCRC patients were included. In unselected patients, we found that PIK3CA mutations were significantly associated with poorer PFS [8 studies, 839 patients; HR = 1.53; 95 % confidence interval (CI) 1.28-1.84; P < 0.001] and OS (5 studies; 587 patients; HR = 1.28; 95 % CI 1.05-1.56; P = 0.015). With increased predictive power in KRAS wild-type patients (3 studies; 275 patients), the overall HR for PFS was 2.44 (95 % CI 1.33-4.48; P = 0.004) and was statistically significant. We also observed a worse OS in KRAS wild-type patients with PIK3CA mutations (2 studies; 163 patients; HR = 1.37; 95 % CI 0.80-2.35; P = 0.258), although the result was not statistically significant due to small sample size.\nPIK3CA mutation is a promising predictive biomarker for poor survival in mCRC patients treated with anti-EGFR mAbs, particularly in KRAS wild-type patients.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "PIK3CA mutation appears to predict a lack of response to anti-EGFR monoclonal antibody (mAb) treatment in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.9,
+      "reason": "The paper explicitly discusses PIK3CA mutations as the biomarker under study."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "PIK3CA mutation appears to predict a lack of response to anti-EGFR monoclonal antibody (mAb) treatment in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.8,
+      "reason": "The source refers to \"PIK3CA mutation\", which indicates the gene PIK3CA is the assessed entity."
+    },
+    {
+      "field": "condition",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "metastatic colorectal cancer",
+      "supporting_sentence": "PIK3CA mutation appears to predict a lack of response to anti-EGFR monoclonal antibody (mAb) treatment in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.9,
+      "reason": "The paper specifically studies metastatic colorectal cancer (mCRC). The record's value 'colorectal cancer' is broader than the paper's tested condition (metastatic), so the exact meaning is not fully supported."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "predictive",
+      "supporting_sentence": "PIK3CA mutation is a promising predictive biomarker for poor survival in mCRC patients treated with anti-EGFR mAbs, particularly in KRAS wild-type patients.",
+      "confidence": 0.9,
+      "reason": "The paper describes PIK3CA mutation as a predictive biomarker for poor survival in patients treated with anti-EGFR mAbs. The record lists 'prognostic;risk' — while 'prognostic' (or 'predictive' in the treatment context) is supported, the 'risk' role (implying predisposition to disease) is not supported by the paper."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In unselected patients, we found that PIK3CA mutations were significantly associated with poorer PFS [8 studies, 839 patients; HR = 1.53; 95 % confidence interval (CI) 1.28-1.84; P < 0.001] and OS (5 studies; 587 patients; HR = 1.28; 95 % CI 1.05-1.56; P = 0.015).",
+      "confidence": 0.9,
+      "reason": "The paper reports associations between PIK3CA mutations (presence of mutation) and poorer survival outcomes, directly supporting the biomarker description."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In unselected patients, we found that PIK3CA mutations were significantly associated with poorer PFS [8 studies, 839 patients; HR = 1.53; 95 % confidence interval (CI) 1.28-1.84; P < 0.001] and OS (5 studies; 587 patients; HR = 1.28; 95 % CI 1.05-1.56; P = 0.015).",
+      "confidence": 0.8,
+      "reason": "The study evaluates the presence of PIK3CA mutations; 'presence of' is consistent with the reported comparisons."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "PIK3CA mutation appears to predict a lack of response to anti-EGFR monoclonal antibody (mAb) treatment in patients with metastatic colorectal cancer (mCRC).",
+      "confidence": 0.85,
+      "reason": "The paper discusses 'PIK3CA mutation' which corresponds to a sequence variation, but the record's value 'not_specified' is not among the allowed vocabulary values (level, expression, sequence variation, modification). 'sequence variation' is the appropriate allowed term."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "PIK3CA mutation is a promising predictive biomarker for poor survival in mCRC patients treated with anti-EGFR mAbs, particularly in KRAS wild-type patients.",
+      "confidence": 0.9,
+      "reason": "The evidence statement matches the paper's conclusion that PIK3CA mutation is associated with poorer survival after anti-EGFR mAb therapy (meta-analysis), including the qualifier about KRAS wild-type patients."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "condition: insufficient_evidence",
+    "best_biomarker_role: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

@@ -1,0 +1,129 @@
+{
+  "record": {
+    "biomarker_id": "AN7363-3",
+    "biomarker_index": "78",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRCA2",
+    "assessed_biomarker_entity_id": "dbSNP:rs11571833",
+    "assessed_entity_type": "gene",
+    "condition": "breast cancer",
+    "condition_id": "DOID:1612",
+    "best_biomarker_role": "risk",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:11389159",
+    "evidence": "BRCA1 and BRCA2 mutation status and cancer family history of Danish women affected with multifocal or bilateral breast cancer at a young age",
+    "biomarker": "presence of rs115 71833 mutation in BRCA2",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of dbSNP:rs11571833 sequence variation in gene BRCA2/NCBI:675",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "AN7363-3",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 82,
+      "biomarker_id": "AN7363-3",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes presence of a dbSNP sequence variation (mod_type_vocab='sequence variation' and biomarker_controlled_vocab mentions the sequence variation)."
+    }
+  ],
+  "paper": {
+    "pmid": "11389159",
+    "pmcid": "PMC1734886",
+    "title": "BRCA1 and BRCA2 mutation status and cancer family history of Danish women affected with multifocal or bilateral breast cancer at a young age.",
+    "abstract": "A small fraction of breast cancer is the result of germline mutations in the BRCA1 and BRCA2 cancer susceptibility genes. Mutation carriers frequently have a positive family history of breast and ovarian cancer, are often diagnosed at a young age, and may have a higher incidence of double or multiple primary breast tumours than breast cancer patients in general.\nTo estimate the prevalence and spectrum of BRCA1 and BRCA2 mutations in young Danish patients affected with bilateral or multifocal breast cancer and to determine the relationship of mutation status to family history of cancer.\nFrom the files of the Danish Breast Cancer Cooperative Group (DBCG), we selected 119 breast cancer patients diagnosed before the age of 46 years with either bilateral (n=59) or multifocal (n=61) disease.\nDNA from the subjects was screened for BRCA1 and BRCA2 mutations using single strand conformation analysis (SSCA) and the protein truncation test (PTT). Observed and expected cancer incidence in first degree relatives of the patients was estimated using data from the Danish Cancer Registry.\nTwenty four mutation carriers were identified (20%), of whom 13 had a BRCA1 mutation and 11 carried a BRCA2 mutation. Two mutations in BRCA1 were found repeatedly in the material and accounted for seven of the 24 (29%) mutation carriers. The mutation frequency was about equal in patients with bilateral (22%) and multifocal breast cancer (18%). The incidence of breast and ovarian cancer was greatly increased in first degree relatives of BRCA1 and BRCA2 mutation carriers, but to a much lesser degree in relatives of non-carriers. An increased risk of cancer was also noted in brothers of non-carriers.\nA relatively broad spectrum of germline mutations was observed in BRCA1 and BRCA2 and most of the mutations are present in other populations. Our results indicate that a diagnosis of bilateral and multifocal breast cancer is predictive of BRCA1 and BRCA2 mutation status, particularly when combined with information on the patients' age at diagnosis and family history of breast/ovarian cancer.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "A small fraction of breast cancer is the result of germline mutations in the BRCA1 and BRCA2 cancer susceptibility genes.",
+      "confidence": 0.9,
+      "reason": "The paper explicitly discusses BRCA2 as one of the cancer susceptibility genes implicated in breast cancer."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "A small fraction of breast cancer is the result of germline mutations in the BRCA1 and BRCA2 cancer susceptibility genes.",
+      "confidence": 0.9,
+      "reason": "The text refers to BRCA2 in the context of germline mutations in a gene (cancer susceptibility gene)."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "To estimate the prevalence and spectrum of BRCA1 and BRCA2 mutations in young Danish patients affected with bilateral or multifocal breast cancer and to determine the relationship of mutation status to family history of cancer.",
+      "confidence": 0.9,
+      "reason": "The study population and aim are explicitly about breast cancer (bilateral or multifocal) in young Danish patients."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "A small fraction of breast cancer is the result of germline mutations in the BRCA1 and BRCA2 cancer susceptibility genes.",
+      "confidence": 0.8,
+      "reason": "The paper states that germline BRCA1/BRCA2 mutations result in some breast cancers and refers to these as cancer susceptibility genes, supporting a 'risk' role. (Note: the paper focuses on mutation prevalence and family history rather than formal biomarker qualification.)"
+    },
+    {
+      "field": "biomarker",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "presence of BRCA2 mutation",
+      "supporting_sentence": "Twenty four mutation carriers were identified (20%), of whom 13 had a BRCA1 mutation and 11 carried a BRCA2 mutation.",
+      "confidence": 0.85,
+      "reason": "The paper supports the presence of BRCA2 mutations in subjects generally, but it does not mention the specific variant rs11571833 (or that exact rsID). The specific rsID claim is not present in the supplied text."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Twenty four mutation carriers were identified (20%), of whom 13 had a BRCA1 mutation and 11 carried a BRCA2 mutation.",
+      "confidence": 0.9,
+      "reason": "The paper describes identification of mutation carriers, which corresponds to the 'presence of' a mutation."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "A small fraction of breast cancer is the result of germline mutations in the BRCA1 and BRCA2 cancer susceptibility genes.",
+      "confidence": 0.8,
+      "reason": "The supplied value 'not_specified' is not in the allowed ontology. The paper discusses germline mutations (i.e., sequence variation), so 'sequence variation' is the appropriate allowed-term rewrite. The source text supports 'mutation' but does not use the supplied controlled-vocabulary value."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "From the files of the Danish Breast Cancer Cooperative Group (DBCG), we selected 119 breast cancer patients diagnosed before the age of 46 years with either bilateral (n=59) or multifocal (n=61) disease.",
+      "confidence": 0.9,
+      "reason": "The supplied evidence statement (that the paper examined BRCA1/BRCA2 mutation status and family history in Danish women with multifocal or bilateral breast cancer at a young age) matches the paper's stated study population and aims."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "biomarker: insufficient_evidence",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

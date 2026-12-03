@@ -1,0 +1,113 @@
+{
+  "record": {
+    "biomarker_id": "BD0268-1",
+    "biomarker_index": "38",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "17-Hydroxyprogesterone",
+    "assessed_biomarker_entity_id": "PCCID:6238",
+    "assessed_entity_type": "metabolite",
+    "condition": "congenital adrenal hyperplasia",
+    "condition_id": "DOID:0050811",
+    "best_biomarker_role": "diagnostic",
+    "specimen": "blood",
+    "specimen_id": "UBERON:0000178",
+    "loinc_code": "",
+    "evidence_source": "PubMed:16551734",
+    "evidence": "17-hydroxyprogesterone and 21-deoxycortisol levels are elevated in patients with congenital adrenal hyperplasia, suggesting their potential use as markers for diagnosis and monitoring.",
+    "biomarker": "Increased 17-Hydroxyprogesterone",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Increased level of metabolite 17-Hydroxyprogesterone/PCCID:6238",
+    "change_type_vocab": "increased",
+    "aspect_type_vocab": "level",
+    "mod_type_vocab": "not_specified",
+    "legacy_biomarker_id": "BD0268-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [],
+  "qc_rewrites": [],
+  "paper": {
+    "pmid": "16551734",
+    "pmcid": null,
+    "title": "Serum 21-Deoxycortisol, 17-Hydroxyprogesterone, and 11-deoxycortisol in classic congenital adrenal hyperplasia: clinical and hormonal correlations and identification of patients with 11beta-hydroxylase deficiency among a large group with alleged 21-hydroxylase deficiency.",
+    "abstract": "21-Hydroxylase deficiency (21OHD) is the most common cause of congenital adrenal hyperplasia, followed in frequency by 11beta-hydroxylase deficiency (11betaOHD). Although the relative frequency of 11betaOHD is reported as between 3 and 5% of the cases, these numbers may have been somewhat underestimated.\nIn 133 patients (89 females/44 males; 10 d-20.9 yr) with alleged classic 21OHD and five (three females/two males; 7.3-21 yr) with documented 11betaOHD, we measured serum 21-deoxycortisol (21DF), 17-hydroxyprogesterone (17OHP), and 11-deoxycortisol (S), 48 h after glucocorticoid withdrawal. We also studied 20 sex- and age-matched control subjects. Serum steroid levels were determined by RIA after HPLC purification.\nThe objectives of this study were to: 1) quantify 21DF in patients with congenital adrenal hyperplasia, 2) correlate hormonal with clinical data, and 3) identify possible misdiagnosed patients with 11betaOHD among those with 21OHD.\nIn 21OHD, 17OHP (217-100,472 ng/dl) and 21DF (<39-14,105 ng/dl) were mostly elevated and positively correlated (r = 0.7202; P < 0.001). Except for higher 17OHP in pubertal patients, 17OHP and 21DF values were similar according to sex, disease severity, or prevailing glucocorticoid dose. One additional patient with 11betaOHD was detected (1%) and also one with apparent combined 11beta- and 21OHD. S levels were elevated in 11betaOHD and normal but significantly higher in 21OHD than in controls.\nTo recognize patients with 21- and/or 11betaOHD, we recommend evaluation of 17OHP or 21DF and S. Also, 21DF may be useful to follow up pubertal patients with 21OHD. Because 1% of patients with alleged 21OHD may have 11betaOHD, its frequency seems underestimated, as per our experience in a Brazilian population.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The paper title explicitly names 17-Hydroxyprogesterone as a measured analyte. Evidence quote failed verbatim verification."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In 133 patients (89 females/44 males; 10 d-20.9 yr) with alleged classic 21OHD and five (three females/two males; 7.3-21 yr) with documented 11betaOHD, we measured serum 21-deoxycortisol (21DF), 17-hydroxyprogesterone (17OHP), and 11-deoxycortisol (S), 48 h after glucocorticoid withdrawal.",
+      "confidence": 0.8,
+      "reason": "The paper describes 17OHP among measured 'serum' steroid analytes; classifying 17-hydroxyprogesterone as a 'metabolite' aligns with its presentation as a steroid measured in serum."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "21-Hydroxylase deficiency (21OHD) is the most common cause of congenital adrenal hyperplasia, followed in frequency by 11beta-hydroxylase deficiency (11betaOHD).",
+      "confidence": 0.95,
+      "reason": "The paper explicitly concerns congenital adrenal hyperplasia and related enzyme deficiencies."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "To recognize patients with 21- and/or 11betaOHD, we recommend evaluation of 17OHP or 21DF and S.",
+      "confidence": 0.9,
+      "reason": "The authors explicitly recommend evaluating 17OHP or 21DF (and S) to recognize (i.e., diagnose) patients with these enzyme deficiencies, supporting a diagnostic role."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In 21OHD, 17OHP (217-100,472 ng/dl) and 21DF (<39-14,105 ng/dl) were mostly elevated and positively correlated (r = 0.7202; P < 0.001).",
+      "confidence": 0.95,
+      "reason": "The paper reports that 17OHP values were mostly elevated in 21OHD, which supports the biomarker entry 'Increased 17-Hydroxyprogesterone'."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In 21OHD, 17OHP (217-100,472 ng/dl) and 21DF (<39-14,105 ng/dl) were mostly elevated and positively correlated (r = 0.7202; P < 0.001).",
+      "confidence": 0.95,
+      "reason": "The source states the analyte was 'mostly elevated', which corresponds to the controlled vocabulary term 'increased'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Serum steroid levels were determined by RIA after HPLC purification.",
+      "confidence": 0.9,
+      "reason": "The paper refers to 'serum steroid levels' (including 17OHP), supporting the aspect 'level'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "In 21OHD, 17OHP (217-100,472 ng/dl) and 21DF (<39-14,105 ng/dl) were mostly elevated and positively correlated (r = 0.7202; P < 0.001).",
+      "confidence": 0.9,
+      "reason": "The factual claims in the submitted evidence are supported by the paper: the elevation is reported in the sentence quoted above, and the paper also recommends evaluation of these steroids for recognition/monitoring: \"To recognize patients with 21- and/or 11betaOHD, we recommend evaluation of 17OHP or 21DF and S.\" Both supporting sentences are copied exactly from the source text."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_biomarker_entity: insufficient_evidence",
+    "assessed_biomarker_entity: low confidence (0.50)"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}

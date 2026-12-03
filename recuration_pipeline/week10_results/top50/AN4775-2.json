@@ -1,0 +1,133 @@
+{
+  "record": {
+    "biomarker_id": "AN4775-2",
+    "biomarker_index": "47",
+    "component_index": "1",
+    "entity_index": "1",
+    "assessed_biomarker_entity": "BRAF",
+    "assessed_biomarker_entity_id": "NCBI:673",
+    "assessed_entity_type": "gene",
+    "condition": "colorectal cancer",
+    "condition_id": "DOID:9256",
+    "best_biomarker_role": "",
+    "specimen": "",
+    "specimen_id": "",
+    "loinc_code": "",
+    "evidence_source": "PubMed:27404270",
+    "evidence": "Colorectal cancers with BRAF D594G mutations exhibit similar clinicopathological features, microsatellite instability status, and prognosis as those with BRAF wild-type.",
+    "biomarker": "BRAD D594G mutation",
+    "exposure_agent": "",
+    "exposure_agent_id": "",
+    "tag": "assessed_biomarker_entity;assessed_biomarker_entity_id;best_biomarker_role;biomarker;condition",
+    "biomarker_controlled_vocab": "Presence of bmkb_I::D594G sequence variation in gene BRAF/NCBI:673",
+    "change_type_vocab": "presence of",
+    "aspect_type_vocab": "not_specified",
+    "mod_type_vocab": "sequence variation",
+    "legacy_biomarker_id": "BD0269-1",
+    "biomarker_controlled_vocab.1": "not_mapped"
+  },
+  "qc_issues": [
+    {
+      "row_number": 47,
+      "biomarker_id": "AN4775-2",
+      "field": "aspect_type_vocab",
+      "current_value": "not_specified",
+      "issue": "invalid or unresolved controlled vocabulary value"
+    }
+  ],
+  "qc_rewrites": [
+    {
+      "field": "aspect_type_vocab",
+      "original_value": "not_specified",
+      "proposed_value": "sequence variation",
+      "reason": "Record describes the presence of a D594G sequence variation in gene BRAF (biomarker_controlled_vocab and mod_type_vocab indicate a sequence variation)."
+    }
+  ],
+  "paper": {
+    "pmid": "27404270",
+    "pmcid": null,
+    "title": "Colorectal Cancer with BRAF D594G Mutation Is Not Associated with Microsatellite Instability or Poor Prognosis.",
+    "abstract": "BRAF D594G mutations in colorectal cancer patients are not clearly understood. We retrospectively investigated the clinicopathological features of colorectal cancers with BRAF D594G mutations.\nWe selected 908 colorectal cancer patients who underwent surgical resection from January 2008 to January 2013, and assessed BRAF, KRAS, microsatellite instability, and CpG island methylator phenotype (CIMP).\nWe detected BRAF D594G in 7 patients and BRAF V600E in 45 patients. The clinicopathological features of cancers with BRAF D594G mutation were similar to those with BRAF wild-type, but differed from those with BRAF V600E mutations. Regarding microsatellite instability status, 44.4% of cases with BRAF V600E mutations exhibited high microsatellite instability, compared to 14.3% of those with BRAF D594G mutations and 4.4% of those with BRAF wild-type. There were no CIMP-positive tumors in cancers with BRAF D594G mutations, whereas 67.8% of tumors with BRAF V600E mutations were CIMP-positive. In stage IV cancers, the survival rates of patients at 2 years were 8.5, 50.0, and 68.2% in the BRAF V600E mutation, BRAF D594G mutation, and BRAF wild-type groups, respectively.\nColorectal cancers with BRAF D594G mutations exhibit similar clinicopathological features, microsatellite instability status, and prognosis as those with BRAF wild-type.",
+    "full_text": null,
+    "status": "resolved",
+    "source": "cache"
+  },
+  "validation_results": [
+    {
+      "field": "assessed_biomarker_entity",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We detected BRAF D594G in 7 patients and BRAF V600E in 45 patients.",
+      "confidence": 0.95,
+      "reason": "The paper explicitly reports BRAF mutations (D594G and V600E), so the assessed entity 'BRAF' is present in the source text."
+    },
+    {
+      "field": "assessed_entity_type",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The paper describes 'BRAF D594G' and other BRAF mutations, which implies BRAF is a gene. The supplied text does not explicitly label 'BRAF' with the word 'gene', so the support is inferential from the reported mutations. No verified supporting sentence available."
+    },
+    {
+      "field": "condition",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We retrospectively investigated the clinicopathological features of colorectal cancers with BRAF D594G mutations.",
+      "confidence": 0.95,
+      "reason": "The paper repeatedly and explicitly refers to colorectal cancer and colorectal cancers with BRAF D594G mutations."
+    },
+    {
+      "field": "best_biomarker_role",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": null,
+      "supporting_sentence": null,
+      "confidence": 0.5,
+      "reason": "The record left this field empty. The paper reports prognostic comparisons (survival rates) but does not ascribe a controlled 'biomarker role' label (and per validation rule 6, prognostic association alone should not be used to assign a biomarker role). Therefore no specific biomarker role can be supported from the supplied text."
+    },
+    {
+      "field": "biomarker",
+      "judgment": "unsupported",
+      "proposed_rewrite": "BRAF D594G mutation",
+      "supporting_sentence": "We detected BRAF D594G in 7 patients and BRAF V600E in 45 patients.",
+      "confidence": 0.9,
+      "reason": "The supplied record value contains a typographical error ('BRAD' rather than 'BRAF'). The exact biomarker string in the paper is 'BRAF D594G'."
+    },
+    {
+      "field": "change_type_vocab",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "We detected BRAF D594G in 7 patients and BRAF V600E in 45 patients.",
+      "confidence": 0.9,
+      "reason": "The paper reports detection/presence of the BRAF D594G mutation in a subset of patients, which supports the controlled-vocabulary value 'presence of'."
+    },
+    {
+      "field": "aspect_type_vocab",
+      "judgment": "insufficient_evidence",
+      "proposed_rewrite": "sequence variation",
+      "supporting_sentence": "We detected BRAF D594G in 7 patients and BRAF V600E in 45 patients.",
+      "confidence": 0.85,
+      "reason": "The supplied value 'not_specified' is not in the allowed controlled-vocabulary. The paper describes specific mutations (D594G, V600E), so the appropriate allowed aspect value is 'sequence variation'."
+    },
+    {
+      "field": "evidence",
+      "judgment": "supported",
+      "proposed_rewrite": null,
+      "supporting_sentence": "Colorectal cancers with BRAF D594G mutations exhibit similar clinicopathological features, microsatellite instability status, and prognosis as those with BRAF wild-type.",
+      "confidence": 0.9,
+      "reason": "This sentence appears verbatim in the supplied source text and directly matches the record's 'evidence' claim."
+    }
+  ],
+  "needs_human_review": true,
+  "review_reasons": [
+    "assessed_entity_type: insufficient_evidence",
+    "assessed_entity_type: low confidence (0.50)",
+    "best_biomarker_role: insufficient_evidence",
+    "best_biomarker_role: low confidence (0.50)",
+    "biomarker: unsupported",
+    "aspect_type_vocab: insufficient_evidence",
+    "QC corrections proposed"
+  ],
+  "status": "human_review",
+  "confidence_threshold": 0.8
+}
