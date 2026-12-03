@@ -58,6 +58,28 @@ source text. The check is a string comparison, not a second model call.
 
 ## Layout
 
+```text
+llm-data-annotation/
+├── langgraph_templates/       # Initial LangGraph examples
+├── pubmed/                    # Literature retrieval and caching
+├── recuration_pipeline/
+│   ├── configs/               # Dataset configurations
+│   ├── controlled_vocab/      # Controlled vocabulary files
+│   ├── archive/               # Historical development scripts
+│   ├── week8_results/         # Initial batch results
+│   ├── week9_results/         # Evaluation and curator review
+│   ├── week10_results/        # Generalization and final batch results
+│   ├── record_loader.py       # Record and configuration loading
+│   ├── rule_checks.py         # Deterministic QC
+│   ├── qc_rewrite_node.py     # LLM-assisted corrections
+│   ├── validation_node.py     # Evidence validation
+│   ├── graph_workflow.py      # LangGraph workflow
+│   └── run_pipeline.py        # Batch execution
+├── requirements.txt
+├── FINAL_REPORT.md
+└── README.md
+```
+
 ```
 langgraph_templates/    week 2 scratch work, four minimal scripts
 ```
@@ -162,23 +184,94 @@ cleanly, so if something slips, it slips there and weeks 9 and 10 get shorter.
 
 ## Running the Recuration Pipeline
 
-Activate the virtual environment, install the required dependencies and set the `OPENAI_API_KEY` environment variable.
+### Setup
 
-Run from the repository root:
+Python 3.11 was used for development and testing.
+
+Create a virtual environment and install the dependencies:
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+On Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Create a `.env` file in the repository root:
+
+```text
+OPENAI_API_KEY=your_api_key
+```
+
+Do not commit API credentials.
+
+### Execution
+
+Run the following commands from the repository root.
+
+Top 50 Biomarkers:
 
 ```bash
 python -m recuration_pipeline.run_pipeline --config recuration_pipeline/configs/top50.json --limit 2
+```
 
+EDRN Biomarkers:
+
+```bash
 python -m recuration_pipeline.run_pipeline --config recuration_pipeline/configs/edrn.json --limit 5
 ```
 
-Remove `--limit` to process the entire dataset.
+Modified EDRN schema test:
 
-To add a new dataset, copy an existing configuration from `recuration_pipeline/configs/` and update the input file, delimiter, column mapping, output directory, checkpoint path and thread prefix.
+```bash
+python -m recuration_pipeline.run_pipeline --config recuration_pipeline/configs/edrn_schema_test.json --limit 5
+```
 
-The workflow was tested on the Top 50 and EDRN datasets. QC checks identified 60 issues across 96 Top 50 rows and 624 issues across 312 EDRN rows.
+Remove `--limit` to process the entire dataset. The limit applies
+to end-to-end processing; QC checks run across the full dataset.
 
-End-to-end processing was tested on selected rows. A modified five-row EDRN sample was also successfully processed using CSV format and renamed columns without changing the Python implementation.
+The pipeline skips completed JSON outputs and uses SQLite
+checkpoints to resume interrupted executions.
+
+For a fresh run, configure a new output directory, checkpoint
+path, QC report path and thread prefix. LLM calls may incur API costs.
+
+### Adding a New Dataset
+
+Copy an existing configuration from `recuration_pipeline/configs/`
+and update the input file, delimiter, column mappings, required
+fields, vocabulary paths and output settings as needed.
+
+The input columns are mapped to the standard BiomarkerKB schema.
+
+### Final Results and Evaluation
+
+- [Final research report](FINAL_REPORT.md)
+- [Week 9 evaluation](recuration_pipeline/WEEK9_EVALUATION.md)
+- [Final Top 50 batch results](recuration_pipeline/week10_results/top50/)
+- [Evaluation and curator review files](recuration_pipeline/week9_results/)
+
+The final Top 50 batch produced outputs for all 96 records.
+The EDRN dataset underwent full rule-based QC and selected
+end-to-end validation.
+
+All correction proposals remain subject to curator review.
+The pipeline does not modify the BiomarkerKB database.
 
 ## Links
 
